@@ -1,0 +1,1330 @@
+{
+  "class": "4",
+  "description": "Course modules for Class 4 students",
+  "modules": {
+    "COURSE001": [
+      {
+        "id": "MOD001_1",
+        "title": "Veda–Jñāna — Ṛta–Dharma: The Natural Order",
+        "order": 1,
+        "subModule": "1.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will learn a beautiful idea from the Vedas — **Ṛta**.\n\nIt is a small word with a big meaning.\n\n🌞 **Ṛta means the natural order of the world.**\n\nIt is the rhythm that keeps everything working smoothly:\n\n- Day comes after night\n- Seasons follow each other\n- Rivers flow in their paths\n- Plants grow toward sunlight\n- We speak truth and do our duties\n\nOur ancient rishis said:\n\n**\"When we follow the right order, everything becomes peaceful — inside us and around us.\"**\n\nLet's discover ṛta through a story!\n\n*Image suggestion: Sunrise, sunset, changing seasons, children observing nature.*"
+          },
+          {
+            "type": "text",
+            "title": "🌿 Story: The River Who Lost Her Way",
+            "content": "# Story: The River Who Lost Her Way\n\nOnce upon a time, there was a happy river named Gauri.\n\nEvery morning she flowed gently through forests, fields, and villages.\n\nAnimals drank her water.\n\nChildren played near her banks.\n\nFarmers blessed her because she helped their crops grow.\n\nOne day, Gauri thought,\n\n**\"Why should I follow the same path every day? I want to go wherever I want!\"**\n\nSo she turned away from her riverbed.\n\nShe rushed left… then right… then in circles!\n\nSuddenly…\n\n- Villages were flooded\n- Fish got stuck in muddy puddles\n- Farmers lost their plants\n- Gauri herself became slow and dirty\n\nShe cried,\n\n**\"I wanted freedom, but I brought trouble to everyone… even to myself.\"**\n\nMother Earth whispered gently,\n\n**\"Dear river, following ṛta is not a restriction. It is the path that keeps you useful, pure, and joyful.\"**\n\nGauri returned to her riverbed.\n\nAs she flowed again in her true path, everyone smiled —\n\nand Gauri sparkled with pride and peace.\n\n*Image suggestion: River flowing in a curve, happy river, flooded village, river returning to path.*"
+          },
+          {
+            "type": "text",
+            "title": "🌼 Big Idea: What is Ṛta?",
+            "content": "# Big Idea: What is Ṛta?\n\n## 1. Nature's Order\n\nThe world moves in perfect rhythm:\n\n- Sunrise & sunset\n- Changing seasons\n- Rivers flowing\n- Water cycle\n- Stars following paths\n\n*Image suggestion: Sunrise–sunset sequence, river flowing in a curve.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 EVS → \"Changing Times: day/night, seasons.\"\n\n## 2. Truth & Honesty\n\nSpeaking the truth keeps life simple and peaceful.\n\n**Truth is the order of the heart.**\n\n*Image suggestion: Child returning lost pencil, child refusing to lie.*\n\n📌 **CBSE Connection Note:**\n\nLinks with Class 4 English \"moral stories about honesty.\"\n\n## 3. Doing Our Duties\n\nJust like rivers have a path,\n\nwe also have responsibilities:\n\n- Keeping our room neat\n- Finishing homework\n- Helping at home\n- Caring for plants\n- Following school rules\n\n*Image suggestion: Kids cleaning desks, child watering a plant.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 EVS \"Family and Work.\""
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: My Ṛta Circle",
+            "content": "# My Ṛta Circle\n\n**Instructions:**\n\nGive each student a circle divided into three parts:\n\n### Nature's Order\n\nDraw one thing in nature that follows order\n\n(sunrise, tree growing, moon phases)\n\n### Truth Order\n\nWrite/draw one situation where they choose truth\n\n### Responsibility Order\n\nDraw one duty they do regularly\n\n(homework, class helper, pet care, room cleaning)\n\n*Image suggestion: A three-part circle worksheet with icons of sun, heart, and a tiny plant.*\n\n📌 **CBSE Connection Note:**\n\nSupports Class 4 EVS skill: \"Observing and relating patterns in daily life.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ001_1_1",
+            "questions": [
+              {
+                "id": "Q1_1_1",
+                "question": "Ṛta means:",
+                "options": ["A food recipe", "The natural order of the world", "A kind of flower"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_1_1",
+                "question": "Which of these follows ṛta?",
+                "options": ["Day coming after night", "Toys floating in the sky", "Rain going upward"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_1_1",
+                "question": "In the story, why did the river get into trouble?",
+                "options": ["She became too slow", "She left her natural path", "She stopped raining"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_1_1",
+                "question": "Speaking truth is:",
+                "options": ["A part of ṛta", "A game", "A dance move"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_1_1",
+                "question": "Which of these is a duty (karma)?",
+                "options": ["Sleeping all day", "Cleaning your study table", "Throwing trash anywhere"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN001_1_1",
+          "title": "Homework: Find Ṛta Around You!",
+          "description": "Write or draw any five examples of ṛta in your daily life, such as:\n\n- School bell ringing at the same time\n- Plants growing toward the sun\n- Mom boiling milk every morning\n- Your own routine (wake–study–play–sleep)\n- Birds chirping at sunrise\n\nUpload a photo of your work.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Ṛta means the natural order that keeps the world balanced.",
+            "We see ṛta in nature: day/night, seasons, rivers, plants.",
+            "Truth and honesty are also forms of ṛta.",
+            "Doing our responsibilities keeps life smooth and happy.",
+            "When we follow ṛta, we live in harmony — just like River Gauri.",
+            "These ideas come from ancient Vedic knowledge called Veda–Jñāna.",
+            "\"When we follow the right path, our life flows like a peaceful river.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD001_2",
+        "title": "Itihāsa–Purāṇa — Bhīma's Strength & Arjuna's Focus",
+        "order": 2,
+        "subModule": "1.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will meet two amazing heroes from the Mahābhārata:\n\n- **Bhīma** — strong, brave, powerful\n- **Arjuna** — calm, focused, disciplined\n\nBoth were great, but in very different ways.\n\nTheir stories teach us something very important:\n\n👉 **Strength is useful… but focus makes strength meaningful.**\n\nLet's enjoy a story about both!\n\n*Image suggestion: Bhīma and Arjuna from Mahābhārata, children showing strength and focus.*"
+          },
+          {
+            "type": "text",
+            "title": "🛡️ Part 1: Bhīma and the Giant Boulder",
+            "content": "# Part 1: Bhīma and the Giant Boulder\n\nOne day, the Pāṇḍava brothers were training in the forest.\n\nSuddenly they came across a huge boulder blocking the path.\n\nBhīma laughed,\n\n**\"This is so easy! Watch me!\"**\n\nHe pushed the boulder with all his strength…\n\nIt rolled away with a BOOM!\n\nEveryone clapped.\n\nBhīma felt proud.\n\n**\"I am the strongest!\"**\n\nBut the teacher said,\n\n**\"Strength is a gift, Bhīma. But a strong person must also learn self-control.\"**\n\nBhīma nodded slowly.\n\nHe understood the message.\n\n*Image suggestion: Bhīma pushing a large stone; other brothers watching.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 4 EVS → \"Working with muscles\" & \"Using strength safely.\""
+          },
+          {
+            "type": "text",
+            "title": "🎯 Part 2: Arjuna and the Flight of the Bird",
+            "content": "# Part 2: Arjuna and the Flight of the Bird\n\nAnother day, their teacher placed a wooden bird high on a tree.\n\nHe said:\n\n**\"Each of you will try to hit the bird's eye with your arrow.\"**\n\nYudhiṣṭhira went first.\n\n**\"What do you see?\"** the teacher asked.\n\n**\"My brothers, the tree, the sky…\"**\n\n**\"Go back. You cannot shoot.\"**\n\nThen came Nakula and Sahadeva. Same answer.\n\nFinally, Arjuna stepped forward.\n\n**\"What do you see?\"**\n\nArjuna replied,\n\n**\"I see only the eye of the bird.\"**\n\nThe arrow flew — Twang!\n\nThe bird fell.\n\nEveryone cheered.\n\n*Image suggestion: Arjuna aiming with bow; close-up of bird on branch.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 English → \"Stories of attention and learning.\""
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: Two Heroes, Two Qualities",
+            "content": "# Big Idea: Two Heroes, Two Qualities\n\n## Bhīma teaches us:\n\n- Courage\n- Physical strength\n- Protecting others\n- Energy & enthusiasm\n\n## Arjuna teaches us:\n\n- Focus\n- Calm mind\n- Practice\n- Precision\n\n👉 **Together, they show that a balanced person needs BOTH strength and focus.**\n\n*Image suggestion: Two heroes side by side, children showing both qualities.*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Strength + Focus Challenge Cards",
+            "content": "# Strength + Focus Challenge Cards\n\n**Instructions:**\n\nGive students two simple tasks:\n\n### 💪 Task 1: Strength Challenge\n\nAsk them to:\n\n- Carry 4–5 books safely\n- Or hold their arms out for 15 seconds\n- Or do 5 gentle chair-sits\n\n(Teacher chooses safe options.)\n\n### 🎯 Task 2: Focus Challenge\n\nGive them a small dot on paper.\n\nAsk them to:\n\n- Stare at the dot for 30 seconds\n- Notice their breathing\n- Try not to look away\n\n### 🧠 Reflection Question:\n\n**\"Which task was easier for you — strength or focus?\"**\n\n**\"Why do we need both?\"**\n\n*Image suggestion: Two boxes: one with books/arm exercise, one with eye-focus dot.*\n\n📌 **CBSE Connection Note:**\n\nMatches Class 4 EVS skills → \"Noticing body movements, staying attentive.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ001_1_2",
+            "questions": [
+              {
+                "id": "Q1_1_2",
+                "question": "Who was known for great physical strength?",
+                "options": ["Arjuna", "Bhīma", "Krishna"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_1_2",
+                "question": "What did Arjuna see when aiming at the bird?",
+                "options": ["The whole tree", "All his brothers", "Only the bird's eye"],
+                "correct": 2
+              },
+              {
+                "id": "Q3_1_2",
+                "question": "What quality does Bhīma teach us?",
+                "options": ["Laziness", "Courage and strength", "Forgetfulness"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_1_2",
+                "question": "What quality does Arjuna mainly show?",
+                "options": ["Anger", "Focus", "Jumping"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_1_2",
+                "question": "What do Bhīma and Arjuna together teach us?",
+                "options": ["Fighting only", "Both strength and focus matter", "Running fast"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN001_1_2",
+          "title": "Draw \"Your Hero Qualities\"",
+          "description": "Students draw themselves as a hero and write:\n\n- One Bhīma-quality they have (strength, bravery, helpfulness)\n- One Arjuna-quality they want to develop (focus, patience, practice)\n\nUpload the drawing/photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Bhīma shows strength, courage, and energy.",
+            "Arjuna shows focus, calm mind, and discipline.",
+            "Both heroes are important in their own ways.",
+            "A strong person also needs control.",
+            "A focused person also needs courage.",
+            "The Mahābhārata teaches balanced living through stories.",
+            "\"Use your strength with kindness, and your focus with purpose.\""
+          ]
+        }
+      }
+    ],
+    "COURSE002": [
+      {
+        "id": "MOD002_1",
+        "title": "Yoga–Śāstra — Breathing with Nature: Sun, Moon & Tree Breaths",
+        "order": 1,
+        "subModule": "2.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nDid you know… your breath can be your superpower?\n\nLong ago, Yoga teachers said that\n\nbreath can make you calm like the moon,\n\nbright like the sun,\n\nand steady like a tree.\n\nToday, we will learn three special breaths, inspired by nature.\n\nThese will help you:\n\n- Focus during studies\n- Calm down when upset\n- Feel fresh and energetic\n- Keep your body healthy\n\nLet's begin the journey of sun, moon, and tree breathing!\n\n*Image suggestion: Children doing breathing exercises, sun, moon, tree symbols.*"
+          },
+          {
+            "type": "text",
+            "title": "🌞 1. Sun Breath — Energy Breath (Sūrya Prāṇa)",
+            "content": "# Sun Breath — Energy Breath (Sūrya Prāṇa)\n\nOne morning, a boy named Arin felt sleepy in his math class.\n\nHis teacher said,\n\n**\"Try the Sun Breath! It fills you with warm energy.\"**\n\nShe taught him:\n\n1. Sit tall like a mountain\n2. Breathe in deeply through the nose\n3. Feel the chest expanding\n4. Smile a little\n5. Breathe out gently\n\nArin felt awake and ready.\n\n## Sun Breath gives:\n\n🌟 Energy\n\n🌟 Warmth\n\n🌟 Confidence\n\n*Image suggestion: Child sitting straight with sunshine behind.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 EVS → \"Our body and breathing.\""
+          },
+          {
+            "type": "text",
+            "title": "🌙 2. Moon Breath — Cooling Breath (Chandra Prāṇa)",
+            "content": "# Moon Breath — Cooling Breath (Chandra Prāṇa)\n\nIn the evening, Arin was upset after a small fight with his friend.\n\nHis grandma said,\n\n**\"Let's try the Moon Breath. It cools the mind and brings peace.\"**\n\nShe taught him:\n\n1. Sit comfortably\n2. Breathe in slowly\n3. Imagine the cool moonlight\n4. Breathe out even slower\n\nArin felt calm and said sorry to his friend.\n\n## Moon Breath gives:\n\n🌙 Calmness\n\n🌙 Peace\n\n🌙 Slow, steady breathing\n\n*Image suggestion: Child imagining moonlight, calm expression.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 4 English → \"Stories of emotions and friendship.\""
+          },
+          {
+            "type": "text",
+            "title": "🌳 3. Tree Breath — Steadiness Breath (Vṛkṣa Prāṇa)",
+            "content": "# Tree Breath — Steadiness Breath (Vṛkṣa Prāṇa)\n\nBefore his exam, Arin got nervous.\n\nHis father said,\n\n**\"Be like a tree. Strong roots, steady branches.\"**\n\nHe taught him:\n\n1. Stand with feet firm\n2. Hands together near heart\n3. Breathe in and imagine growing tall\n4. Breathe out and feel strong roots\n\nArin felt focused and confident.\n\n## Tree Breath gives:\n\n🌳 Balance\n\n🌳 Focus\n\n🌳 Confidence\n\n*Image suggestion: Child in simple tree pose.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 4 EVS → \"Balance and posture.\""
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Nature Breath Stations (Classroom Rotation)",
+            "content": "# Nature Breath Stations (Classroom Rotation)\n\n**Instructions:**\n\nCreate three corners in the classroom:\n\n### 🌞 Sun Corner\n\nKids sit tall\n\nDo 5 rounds of bright, warm breaths\n\nSay: **\"I am strong!\"**\n\n### 🌙 Moon Corner\n\nKids sit cross-legged\n\nSlow breath in, slower breath out\n\nSay: **\"I am peaceful.\"**\n\n### 🌳 Tree Corner\n\nKids stand like trees\n\nBreathe with balance\n\nSay: **\"I am steady.\"**\n\nStudents rotate every 1–2 minutes.\n\n*Image suggestion: Classroom with 3 labelled stations: Sun, Moon, Tree.*\n\n📌 **CBSE Connection Note:**\n\nSupports Class 4 EVS skills → \"Using body movements and safe physical activity.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ002_2_1",
+            "questions": [
+              {
+                "id": "Q1_2_1",
+                "question": "Which breath gives you energy like the sun?",
+                "options": ["Moon Breath", "Sun Breath", "Tree Breath"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_2_1",
+                "question": "Which breath helps you feel peaceful?",
+                "options": ["Sun Breath", "Moon Breath", "Running fast"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_2_1",
+                "question": "Tree Breath helps us feel:",
+                "options": ["Wobbly", "Sleepy", "Steady and balanced"],
+                "correct": 2
+              },
+              {
+                "id": "Q4_2_1",
+                "question": "What do you imagine in Moon Breath?",
+                "options": ["Loud fireworks", "Cool moonlight", "Running race"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_2_1",
+                "question": "Breathing slowly helps us:",
+                "options": ["Break things", "Become calm", "Become angry"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN002_2_1",
+          "title": "Breath Journal — 2 Days",
+          "description": "Students complete one page:\n\nTry any one breath (Sun/Moon/Tree) at home\n\nWrite or draw:\n\n- Which breath they chose\n- When they used it\n- How it made them feel\n\nUpload a photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Breath is a powerful tool to manage mind and body.",
+            "Sun Breath gives warmth and energy.",
+            "Moon Breath brings calmness and peace.",
+            "Tree Breath builds steadiness and focus.",
+            "These ideas come from Yoga–Śāstra, an ancient Indian practice.",
+            "You can use these breaths anytime — during study, play, or before sleep.",
+            "\"Breathe like the sun, moon, and tree — and your day becomes bright, calm, and steady.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD002_2",
+        "title": "Manas–Śāstra — The Three Lamps: Sattva, Rajas, Tamas in Daily Life",
+        "order": 2,
+        "subModule": "2.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nOur mind is like a room with three magical lamps.\n\nEach lamp has a different colour:\n\n- **White Lamp** — Sattva → calm, happy, clear mind\n- **Red Lamp** — Rajas → active, excited, moving mind\n- **Blue/Grey Lamp** — Tamas → slow, sleepy, confused mind\n\nEvery day, one lamp glows brighter depending on our mood.\n\nToday we will learn how to notice our lamp and choose the right one when needed.\n\nLet's begin with a story!\n\n*Image suggestion: Three different colored lamps, children showing different moods.*"
+          },
+          {
+            "type": "text",
+            "title": "🪔 Story: Tara and the Three Lamps",
+            "content": "# Story: Tara and the Three Lamps\n\nTara had three lamps on her study table —\n\na white lamp, a red lamp, and a blue lamp.\n\n## 🌼 White Lamp (Sattva)\n\nOne morning before school, Tara lit the white lamp.\n\nIt made her feel peaceful and ready to learn.\n\nShe listened carefully in class and helped a friend.\n\nThe teacher smiled:\n\n**\"You're very calm today, Tara.\"**\n\n## 🔥 Red Lamp (Rajas)\n\nAfter lunch, Tara needed to finish a drawing quickly.\n\nShe lit the red lamp.\n\nSuddenly she felt active and full of energy!\n\nShe finished her drawing with excitement.\n\nHer friends said:\n\n**\"Wow! You're so fast today!\"**\n\n## 😴 Blue Lamp (Tamas)\n\nAt night, Tara felt sleepy.\n\nHer blue lamp glowed softly.\n\nShe yawned and said,\n\n**\"My body wants rest now.\"**\n\nShe slept early and felt fresh the next day.\n\n*Image suggestion: Tara with three lamps, different moods shown.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: The Three Lamps",
+            "content": "# Big Idea: The Three Lamps\n\nWe all have Sattva, Rajas, and Tamas inside us — and all are useful.\n\n## ✔️ Sattva helps us:\n\n- Learn\n- Listen\n- Keep peace\n- Make good choices\n\n*Image suggestion: Child reading calmly or sitting peacefully.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 4 English → \"Reading and moral stories with calm moments.\"\n\n## ✔️ Rajas helps us:\n\n- Play\n- Work fast\n- Run\n- Become active when needed\n\n*Image suggestion: Children running, drawing, dancing.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 EVS → \"Body movements.\"\n\n## ✔️ Tamas helps us:\n\n- Sleep\n- Rest\n- Slow down\n- Recover\n\n*Image suggestion: Child sleeping, resting, relaxing.*\n\n📌 **CBSE Connection Note:**\n\nRelated to Class 4 EVS → \"Importance of rest and sleep.\""
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: \"Which Lamp Am I?\" — Mood Cards",
+            "content": "# \"Which Lamp Am I?\" — Mood Cards\n\n**Instructions:**\n\nGive students three colour cards:\n\n- White = Sattva\n- Red = Rajas\n- Blue = Tamas\n\nCall out situations; students raise the lamp card that matches.\n\n### Situations:\n\n- Reading a book — White\n- Playing tag — Red\n- Feeling sleepy at night — Blue\n- Doing homework — White + Red\n- Watching a peaceful sunset — White\n- Feeling bored and slow — Blue\n\n*Image suggestion: Three coloured cards with simple lamp drawings.*\n\n📌 **CBSE Connection Note:**\n\nSupports Class 4 EVS skills → \"Recognizing feelings and body states.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ002_2_2",
+            "questions": [
+              {
+                "id": "Q1_2_2",
+                "question": "Which lamp shows a calm and clear mind?",
+                "options": ["Red lamp", "White lamp", "Blue lamp"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_2_2",
+                "question": "Which lamp helps us when we need to be active?",
+                "options": ["Red lamp", "White lamp", "Blue lamp"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_2_2",
+                "question": "When do we mostly use the blue lamp?",
+                "options": ["During running", "During sleeping", "During studying"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_2_2",
+                "question": "Sattva helps us:",
+                "options": ["Fight", "Learn and stay peaceful", "Shout loudly"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_2_2",
+                "question": "Which lamp helps us rest?",
+                "options": ["Blue lamp", "Red lamp", "White lamp"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN002_2_2",
+          "title": "My Three Lamps Chart (1 Page)",
+          "description": "Students draw three lamps:\n\n- White\n- Red\n- Blue\n\nUnder each, they write two situations from their own life where they use each lamp.\n\nExample:\n\n- White: reading, solving maths\n- Red: playing, running\n- Blue: sleeping, relaxing\n\nUpload photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Our mind has three qualities: Sattva, Rajas, Tamas.",
+            "Sattva = calm, clear, peaceful.",
+            "Rajas = active, energetic, moving.",
+            "Tamas = slow, sleepy, resting.",
+            "All three are natural and useful.",
+            "We can notice our mood and choose the right lamp.",
+            "These ideas come from Manas–Śāstra, the ancient Indian science of the mind.",
+            "\"A wise person knows which lamp to use at the right time.\""
+          ]
+        }
+      }
+    ],
+    "COURSE003": [
+      {
+        "id": "MOD003_1",
+        "title": "Gaṇita–Śāstra — Magic of Zero & Place Value: Bharatiya Gaṇita Simplified",
+        "order": 1,
+        "subModule": "3.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will travel to the land of ancient Indian mathematics —\n\na place full of patterns, numbers, and a very special hero…\n\n✨ **Shoonya — the Zero!**\n\nDid you know?\n\n- Zero was first used in India\n- It changed how people counted\n- Without zero, we cannot write 10, 100, 1000, or even 2024\n\nToday we will learn how zero became a powerful place-holder\n\nand how it makes numbers grow bigger and clearer.\n\nLet's start with a fun story!\n\n*Image suggestion: Number zero character, place value charts, Indian mathematicians.*"
+          },
+          {
+            "type": "text",
+            "title": "🧮 Story: Shoonya the Explorer",
+            "content": "# Story: Shoonya the Explorer\n\nLong ago, in a kingdom of numbers,\n\nthere were digits 1 to 9 who did all the work.\n\nThey marched proudly everywhere:\n\n1, 2, 3, 4, 5, 6, 7, 8, 9.\n\nBut one tiny round number — Shoonya — felt sad.\n\n**\"I am round, empty, and nobody uses me,\"** he whispered.\n\nOne day, the king needed to write a huge number:\n\n**One hundred.**\n\nThe digits struggled.\n\n1… something… something…\n\n**\"No one can say how big it is!\"** cried the people.\n\nShoonya stepped forward bravely:\n\n**\"I can help.\"**\n\nHe stood next to 1.\n\n→ **10**\n\nThen two of him stood next to 1.\n\n→ **100**\n\nEveryone gasped.\n\n**\"You made the number bigger just by standing next to it!\"**\n\nthe queen said.\n\nShoonya smiled,\n\n**\"Yes! My emptiness has power. I hold the place for others.\"**\n\nFrom that day, Shoonya became the hero of Indian mathematics.\n\n*Image suggestion: Shoonya character, numbers 1-9, Shoonya helping make 10 and 100.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea 1: Zero is a Place-holder",
+            "content": "# Big Idea 1: Zero is a Place-holder\n\nZero makes numbers bigger by holding places:\n\n**1 → 10 → 100 → 1000**\n\n- Zero tells us the value of the digit\n- Zero shows how many tens, hundreds, thousands we have\n\n*Image suggestion: Story strip showing \"1 → 10 → 100 → 1000\" with zeroes lining up proudly.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 4 Mathematics → \"Place Value\" & \"Indian Number System.\""
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea 2: Place Value Makes Counting Easy",
+            "content": "# Big Idea 2: Place Value Makes Counting Easy\n\n**Example:**\n\nIn **406**\n\n- 4 means four hundreds\n- 0 means zero tens\n- 6 means six ones\n\nZero helps the number stay clear and correct.\n\n*Image suggestion: Place value house (hundreds–tens–ones) with zero sitting in the \"tens\" box.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 Math → \"Expanded form and value of digits.\""
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea 3: India's Gift to the World",
+            "content": "# Big Idea 3: India's Gift to the World\n\n- Zero was used in ancient India\n- It appears in our oldest math texts\n- It helped create large numbers easily\n- It changed mathematics forever!\n\n*Image suggestion: Ancient palm leaf manuscript with early numerals (child-friendly graphic).*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: \"Build a Number\" Game",
+            "content": "# \"Build a Number\" Game\n\n**Materials:**\n\n- Digit cards: 0–9\n- Place-value boxes: Hundreds | Tens | Ones\n\n**Steps:**\n\n1. Give students 3–4 sets of digit cards.\n\n2. Teacher calls out a number, e.g., 506.\n\n3. Students place:\n   - 5 in Hundreds\n   - 0 in Tens\n   - 6 in Ones\n\n4. Discuss how 0 changes the number.\n\n**Extra Challenge:**\n\nGive a wrong number like 560 and ask:\n\n**\"What happens if zero moves to a different place?\"**\n\n*Image suggestion: Three column place-value chart with removable digits.*\n\n📌 **CBSE Connection Note:**\n\nMatches Class 4 Math → \"Forming numbers using place value.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_1",
+            "questions": [
+              {
+                "id": "Q1_3_1",
+                "question": "Who is the hero of our story?",
+                "options": ["Number 5", "Shoonya (Zero)", "Number 9"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_3_1",
+                "question": "Zero helps us by:",
+                "options": ["Making noise", "Holding place in numbers", "Deleting numbers"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_3_1",
+                "question": "In 406, the 0 stands for:",
+                "options": ["Zero tens", "Zero hundreds", "Zero ones"],
+                "correct": 0
+              },
+              {
+                "id": "Q4_3_1",
+                "question": "Without zero, we cannot write:",
+                "options": ["7", "10", "3"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_3_1",
+                "question": "Zero was used first in:",
+                "options": ["India", "America", "Antarctica"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_1",
+          "title": "Place Value Detective!",
+          "description": "Students choose any big number, like:\n\n504, 1203, 7600, 9001.\n\nThey write:\n\n- Number\n- Expanded form\n- What the zero(s) represent\n\nExample:\n\n504 = 500 + 0 + 4\n\nZero shows: zero tens\n\nUpload photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Zero (Shoonya) is India's great mathematical invention.",
+            "Zero is powerful because it holds place value.",
+            "Place value helps us read and write big numbers correctly.",
+            "Moving zero to different places changes the whole number.",
+            "In numbers like 406, zero shows missing tens — but keeps the number accurate.",
+            "Ancient Indian Gaṇita shaped modern mathematics.",
+            "\"Shoonya may look small, but it makes numbers grow tall!\""
+          ]
+        }
+      },
+      {
+        "id": "MOD003_2",
+        "title": "Jala–Yantra–Śāstra — Water Matters: Rivers, Streams & Rain Paths",
+        "order": 2,
+        "subModule": "3.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will learn about something that keeps every plant, every animal, and every human alive…\n\n💧 **Water!**\n\nIn India, water is not just a resource —\n\nit is respected, protected, and celebrated.\n\nOur ancient engineers built amazing:\n\n- Stepwells\n- Tanks\n- Lakes\n- Rainwater channels\n\nAnd nature itself teaches us how water moves, flows, and gives life.\n\nLet's begin with a simple story that explains the journey of water.\n\n*Image suggestion: Rivers, streams, stepwells, children observing water.*"
+          },
+          {
+            "type": "text",
+            "title": "💧🌧️ Story: Neel's Water Adventure",
+            "content": "# Story: Neel's Water Adventure\n\nNeel lived in a small village where every summer water became scarce.\n\nOne day, his grandfather took him on a walk.\n\n**\"Let me show you something wonderful,\"** he said.\n\n## 🏞️ 1. The Rain Path\n\nThey reached a slope where rainwater used to rush down.\n\n**\"This is a rain path,\"** Dadaji explained.\n\n**\"When it rains, water flows from the hills to the streams.\"**\n\nNeel imagined tiny drops racing each other down the path.\n\n*Image suggestion: Hill slope with dotted arrows showing water flow.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 4 EVS → \"Water sources and water cycle basics.\"\n\n## 🏡 2. The Village Tank\n\nThen they reached a huge pond.\n\n**\"This is our village tank,\"** Dadaji said.\n\n**\"It stores rainwater. People long ago made this using stones and clay — a gift from ancient Indian engineers.\"**\n\nNeel saw birds drinking water and kids playing nearby.\n\n*Image suggestion: A tank/pond with steps and children around.*\n\n📌 **CBSE Connection Note:**\n\nRelates to Class 4 EVS → \"Water conservation.\"\n\n## 🏛️ 3. The Stepwell\n\nLast, they visited an old stepwell.\n\nIt had many steps going down, and the air felt cool inside.\n\n**\"This is a stepwell,\"** Dadaji whispered.\n\n**\"People used to climb down to collect cool, clean water.\"**\n\nNeel touched the stone walls.\n\n**\"They built this without machines?\"**\n\n**\"Yes,\"** Dadaji smiled.\n\n**\"With math, teamwork, and respect for water.\"**\n\n*Image suggestion: Child-friendly graphic of a stepwell.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 EVS → \"Old water systems.\""
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea 1: Water Always Finds a Path",
+            "content": "# Big Idea 1: Water Always Finds a Path\n\n- Water flows downward\n- It joins streams → rivers → seas\n- Barriers change its path\n- Clean paths = clean water\n\n*Image suggestion: Flow diagram: cloud → hill → stream → river → sea.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea 2: Traditional Indian Water Systems",
+            "content": "# Big Idea 2: Traditional Indian Water Systems\n\nAncient India had amazing water inventions:\n\n- Stepwells (Vāpi / Bāori)\n- Tanks & ponds\n- Rainwater harvesting pits\n- Canals & channels\n\nBuilt with simple tools but great knowledge!\n\n*Image suggestion: Stepwell, tank, rainwater harvesting system.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea 3: We Must Protect Water",
+            "content": "# Big Idea 3: We Must Protect Water\n\nWater is precious.\n\nWe can save it by:\n\n- Closing taps\n- Collecting rainwater\n- Not wasting water during bathing\n- Keeping rivers clean\n\n*Image suggestion: Kid turning off tap, kid watering plants carefully.*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: \"Create Your Own Rain Path\" – Mini Experiment",
+            "content": "# \"Create Your Own Rain Path\" – Mini Experiment\n\n**Materials:**\n\n- Tray or big plate\n- Sand or soil\n- Cup of water\n- Small stones\n\n**Steps:**\n\n1. Tilt the tray slightly.\n2. Make a small hill with soil.\n3. Create a path using stones.\n4. Pour water slowly.\n\n**Observe:**\n\n- How does water flow?\n- Does it change direction?\n- Where does it collect?\n\n*Image suggestion: Child pouring water on a soil slope model.*\n\n📌 **CBSE Connection Note:**\n\nMatches Class 4 EVS → \"Observing water movement.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_2",
+            "questions": [
+              {
+                "id": "Q1_3_2",
+                "question": "Water on a slope flows:",
+                "options": ["Upwards", "Sideways", "Downwards"],
+                "correct": 2
+              },
+              {
+                "id": "Q2_3_2",
+                "question": "A stepwell is:",
+                "options": ["A place to swim", "A structure with steps to collect water", "A playground"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_3_2",
+                "question": "A rain path shows:",
+                "options": ["How water flows after rain", "How birds fly", "How plants grow"],
+                "correct": 0
+              },
+              {
+                "id": "Q4_3_2",
+                "question": "Ancient Indian engineers built:",
+                "options": ["Tanks and stepwells", "Space rockets", "Trains"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_3_2",
+                "question": "To save water, we should:",
+                "options": ["Keep taps running", "Close taps when not needed", "Waste water during play"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_2",
+          "title": "Water Around Me (1 Page)",
+          "description": "Students draw or click photos of any two water sources near their home/school:\n\n- Pond\n- Lake\n- Tap\n- Handpump\n- Bucket-storage\n- Drain or stream\n- Rainwater pipe\n\nThen write:\n\n- \"Where does this water come from?\"\n- \"Is it clean or dirty?\"\n\nUpload the photo or drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Water flows in natural paths — from hills to streams to rivers.",
+            "India has ancient water systems like tanks, stepwells, and rain paths.",
+            "Water is stored, cleaned, and used wisely in traditional methods.",
+            "Water is precious and must be saved carefully.",
+            "Jala–Yantra–Śāstra teaches us science + respect for nature.",
+            "\"When we understand water, we understand life.\""
+          ]
+        }
+      }
+    ],
+    "COURSE004": [
+      {
+        "id": "MOD004_1",
+        "title": "Nāṭya–Śāstra — Facial Expressions & Mudrās (Rasa Play)",
+        "order": 1,
+        "subModule": "4.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nDid you know…\n\nyour face, eyes, and hands can tell stories even without speaking?\n\nLong ago, the Nāṭya–Śāstra taught actors how to show:\n\n- Emotions\n- Expressions\n- Gestures\n- Stories\n- Feelings\n\nToday we will learn:\n\n- 5 basic facial expressions\n- 3 simple hand mudrās\n- How to act a mini-scene with these!\n\nLet's begin our fun journey into ancient Indian drama.\n\n*Image suggestion: Children showing different facial expressions, hand gestures (mudrās), drama circle.*"
+          },
+          {
+            "type": "text",
+            "title": "🎭 1. Five Basic Expressions (Bhāvas)",
+            "content": "# Five Basic Expressions (Bhāvas)\n\nActors use their face and eyes to show different feelings.\n\nLet's learn five child-friendly expressions:\n\n## 😊 1. Hāsa (Joy)\n\nEyes brighten, cheeks lift, soft smile.\n\n**\"Yay! I am happy!\"**\n\n*Image suggestion: Child smiling with bright eyes.*\n\n## 😮 2. Adbhuta (Wonder)\n\nEyes wide, eyebrows up, mouth slightly open.\n\n**\"Wow! That's amazing!\"**\n\n*Image suggestion: Child showing surprise/wonder.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 English → \"Expressing emotions in stories.\"\n\n## 😠 3. Krodha (Anger)\n\nEyebrows down, lips tight, eyes sharp.\n\n**\"I'm upset!\"**\n\n*Image suggestion: Child making an angry face (safe, mild expression).*\n\n## 😢 4. Karuṇā (Sadness)\n\nEyes soft, mouth down a little.\n\n**\"I feel sad.\"**\n\n*Image suggestion: Child showing gentle sadness.*\n\n## 😎 5. Vīra (Courage)\n\nStrong eyes, firm jaw, confident look.\n\n**\"I can do it!\"**\n\n*Image suggestion: Child standing confidently like a hero.*\n\n📌 **CBSE Connection Note:**\n\nRelates to Art & EVS → \"Understanding feelings and body language.\""
+          },
+          {
+            "type": "text",
+            "title": "🤲 2. Three Simple Mudrās (Hand Gestures)",
+            "content": "# Three Simple Mudrās (Hand Gestures)\n\nMudrās add meaning to stories.\n\nHere are three beginner mudrās:\n\n## ✋ 1. Patāka (Open Palm)\n\nUsed for:\n\n- Stop\n- Blessing\n- River\n- Wind\n- Trees\n\n*Image suggestion: Open hand with fingers together.*\n\n## 🤏 2. Hamsāsya (Small Pinch)\n\nUsed for:\n\n- Picking flowers\n- Showing small objects\n- Holding a necklace\n\n*Image suggestion: Thumb + index touching lightly.*\n\n## 🤝 3. Anjali (Namaste Hands)\n\nUsed for:\n\n- Respect\n- Greeting\n- Prayer\n- Peace\n\n*Image suggestion: Child doing namaste.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 Arts Education → \"Gesture-based expression.\""
+          },
+          {
+            "type": "text",
+            "title": "🎬 Mini Scene Example: \"Arjun the Brave Explorer\"",
+            "content": "# Mini Scene Example: \"Arjun the Brave Explorer\"\n\n(for teacher demonstration)\n\n1. **Vīra** (courage) to start the journey\n\n2. **Adbhuta** (wonder) when he finds a glowing flower\n\n3. **Patāka mudrā** to show tall trees\n\n4. **Karuṇā** (sadness) when the flower wilts\n\n5. **Hāsa** (joy) when rain helps it bloom again\n\nKids can copy each expression and mudrā.\n\n*Image suggestion: Story sequence showing different expressions and mudrās.*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Expression & Mudrā Mirror Game",
+            "content": "# Expression & Mudrā Mirror Game\n\n**Step 1 — Mirror Partner**\n\nStudents pair up.\n\nOne student shows an expression or mudrā.\n\nThe other copies like a mirror.\n\nSwitch roles.\n\n**Step 2 — Teacher Calls Out**\n\nTeacher says a word:\n\n- Happy\n- Surprise\n- Tree\n- Prayer\n- Angry\n- Wonder\n- Wind\n\nChildren must show the correct bhāva or mudrā.\n\n**Step 3 — Mini Performance**\n\nEach pair performs a 10-second scene using:\n\n- 1 expression\n- 1 mudrā\n\n*Image suggestion: Children facing each other like mirrors.*\n\n📌 **CBSE Connection Note:**\n\nSupports NEP/CBSE → \"Arts Integrated Learning.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_1",
+            "questions": [
+              {
+                "id": "Q1_4_1",
+                "question": "Which expression shows joy?",
+                "options": ["Krodha", "Hāsa", "Karuṇā"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_4_1",
+                "question": "Which bhāva means wonder?",
+                "options": ["Adbhuta", "Vīra", "Krodha"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_4_1",
+                "question": "Patāka mudrā looks like:",
+                "options": ["A closed fist", "An open palm", "A small pinch"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_4_1",
+                "question": "Anjali mudrā is used for:",
+                "options": ["Greeting and respect", "Running", "Sleeping"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_4_1",
+                "question": "Vīra bhāva shows:",
+                "options": ["Courage", "Sadness", "Sleepiness"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_1",
+          "title": "My Expression Card",
+          "description": "Students pick any one bhāva:\n\n- Hāsa\n- Adbhuta\n- Karuṇā\n- Krodha\n- Vīra\n\nThey draw themselves showing that expression.\n\nOptional:\n\nUse one mudrā in the drawing (Patāka / Anjali / Hamsāsya).\n\nUpload the drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Nāṭya–Śāstra teaches expression through face, eyes, and hands.",
+            "We learned 5 basic expressions: Hāsa, Adbhuta, Krodha, Karuṇā, Vīra.",
+            "We learned 3 mudrās: Patāka, Hamsāsya, Anjali.",
+            "Expression + mudrā = storytelling without words.",
+            "Drama helps us understand feelings and communicate better.",
+            "\"Your face and hands are your first storytellers.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD004_2",
+        "title": "Saṃskāra–Utsava — Festivals of India: Celebration & Community Harmony",
+        "order": 2,
+        "subModule": "4.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nIndia is a land of many colours, many festivals, and many cultures.\n\nFestivals are not just fun days —\n\nthey teach us:\n\n- respect\n- sharing\n- gratitude\n- togetherness\n- harmony\n\nToday we will learn how different festivals from different states bring people closer.\n\nLet's begin with a story of one school celebrating three festivals in one month!\n\n*Image suggestion: Children celebrating different festivals, colorful decorations.*"
+          },
+          {
+            "type": "text",
+            "title": "🎉 Story: The Month of Three Festivals",
+            "content": "# Story: The Month of Three Festivals\n\nIn Class 4A, everyone was excited.\n\nTheir teacher announced:\n\n**\"This month, we will celebrate three festivals from different states!\"**\n\nLet's see what happened…\n\n## 🌾 1. Onam (Kerala) — Festival of Harvest & Flowers\n\nThe class made a beautiful pookalam (flower rangoli).\n\nMeera said,\n\n**\"These flowers make me feel peaceful!\"**\n\nTeacher added,\n\n**\"Onam celebrates harvest, happiness, and the return of King Mahabali. People wear white clothes, share meals, and make flower designs.\"**\n\n*Image suggestion: Colourful pookalam (flower rangoli).*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 EVS → \"Food and festivals of different states.\"\n\n## 👫 2. Raksha Bandhan (North India) — Festival of Bonds\n\nRiya tied a rakhi on her brother's wrist.\n\nHer mother said,\n\n**\"Rakhi is a promise of love and protection — not just for brothers and sisters, but for friends and family too.\"**\n\nThe teacher reminded them:\n\n**\"Rakhi means caring and responsibility.\"**\n\n*Image suggestion: Child tying a rakhi on sibling/friend.*\n\n## 🌾 3. Baisakhi (Punjab) — Festival of Farmers & New Year\n\nThe students danced bhangra joyfully.\n\nArnav said,\n\n**\"I love the dhol beats!\"**\n\nTeacher explained,\n\n**\"Baisakhi marks the new harvest season and the founding of the Khalsa. It is celebrated with dance, music, and gratitude.\"**\n\n*Image suggestion: Children doing simple bhangra steps.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 Social Studies → \"Agriculture and farmers.\""
+          },
+          {
+            "type": "text",
+            "title": "🌞 Other Festivals (Optional Short Mentions)",
+            "content": "# Other Festivals\n\n- **Pongal** (Tamil Nadu) — thanking the Sun\n- **Gurpurab** (Punjab) — celebrating Guru Nanak\n- **Diwali** (Pan-India) — lights, hope, joy\n- **Holi** (North India) — colours of friendship\n\n*Image suggestion: Small icons: sun (Pongal), light lamp (Diwali), colours (Holi).*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: Festivals Bring Us Together",
+            "content": "# Big Idea: Festivals Bring Us Together\n\n## Festivals teach:\n\n- Sharing food\n- Celebrating nature\n- Caring for family\n- Respecting traditions\n- Understanding diversity\n\n## Festivals help:\n\n- Build friendship\n- Increase gratitude\n- Create unity in class\n\n*Image suggestion: Children sharing food, celebrating together, showing unity.*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Festival Stations (3 Corners in Class)",
+            "content": "# Festival Stations (3 Corners in Class)\n\n**Instructions:**\n\nDivide the classroom into three creative corners:\n\n### 🌾 Onam Corner\n\nStudents make a mini paper pookalam using coloured paper circles.\n\n### 👫 Rakhi Corner\n\nStudents create a simple rakhi using thread + paper.\n\n### 🥁 Baisakhi Corner\n\nStudents learn 2 basic bhangra steps to rhythmic claps.\n\nRotate groups every 3–4 minutes.\n\n*Image suggestion: 3 station signs: flower, rakhi, dhol.*\n\n📌 **CBSE Connection Note:**\n\nSupports NEP/CBSE → \"Arts-integrated learning across regions.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_2",
+            "questions": [
+              {
+                "id": "Q1_4_2",
+                "question": "Onam is celebrated in:",
+                "options": ["Kerala", "Punjab", "Gujarat"],
+                "correct": 0
+              },
+              {
+                "id": "Q2_4_2",
+                "question": "Rakhi is tied to show:",
+                "options": ["Anger", "Care and protection", "Competition"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_4_2",
+                "question": "Baisakhi is a festival of:",
+                "options": ["Cars", "Harvest and farmers", "Snow"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_4_2",
+                "question": "Which festival uses a flower rangoli (pookalam)?",
+                "options": ["Pongal", "Onam", "Diwali"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_4_2",
+                "question": "Festivals help us learn:",
+                "options": ["Fighting", "Togetherness", "Laziness"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_2",
+          "title": "My Favourite Festival Poster",
+          "description": "Students choose one festival and create a simple poster including:\n\n- 1 picture (drawing or printed)\n- 2 lines about why they love it\n- 2 things they do during that festival\n\nUpload the photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "India celebrates many festivals from different states.",
+            "Onam teaches gratitude and joy.",
+            "Raksha Bandhan teaches care and responsibility.",
+            "Baisakhi celebrates farmers, harvest, and new beginnings.",
+            "Festivals build unity and understanding.",
+            "Saṃskāra–Utsava teaches us the cultural meaning behind celebrations.",
+            "\"When we celebrate together, we grow together.\""
+          ]
+        }
+      }
+    ],
+    "COURSE005": [
+      {
+        "id": "MOD005_1",
+        "title": "Paurāṇika Katha–Paramparā — Hitopadeśa: Think Before You Act",
+        "order": 1,
+        "subModule": "5.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will read a clever and fun story from the Hitopadeśa,\n\na famous collection of Indian tales that teach us how to:\n\n- Stay calm\n- Think wisely\n- Make good choices\n- Solve problems cleverly\n\nThe story you will read today is called:\n\n**\"The Lion and the Hare.\"**\n\nLet's see how a tiny animal used intelligence to save the whole forest!\n\n*Image suggestion: Lion and hare from the story, children thinking, wisdom symbols.*"
+          },
+          {
+            "type": "text",
+            "title": "🦁🐇 Story: The Lion & The Hare — A Lesson in Clever Thinking",
+            "content": "# Story: The Lion & The Hare — A Lesson in Clever Thinking\n\nIn a big forest lived a fierce lion named Simhaka.\n\nEvery day, Simhaka hunted many animals —\n\nfar more than he needed.\n\nThe animals lived in fear.\n\nOne day, they went to the lion and said,\n\n**\"Please don't hunt all of us. We promise to send you one animal every day for food.\"**\n\nThe lion agreed.\n\nThe next day, it was the turn of a tiny hare.\n\n**\"All the animals expect me to save them,\"** he thought.\n\n**\"I must think smart.\"**\n\nThe hare walked very slowly.\n\nSimhaka roared angrily,\n\n**\"You are late!\"**\n\n**\"Forgive me, O King,\"** the hare said calmly.\n\n**\"I was coming, but another lion stopped me! He said he is the true king.\"**\n\nThe lion was furious.\n\n**\"Take me to him at once!\"**\n\nThe hare led Simhaka to an old well.\n\n**\"There! Look inside,\"** the hare whispered.\n\nSimhaka looked into the well,\n\nsaw his own reflection,\n\nand thought it was another lion.\n\nHe roared.\n\nThe reflection roared back.\n\nSimhaka jumped into the well to attack his \"enemy\"…\n\n…and fell inside.\n\nThe forest became peaceful again.\n\nAll the animals thanked the tiny hare.\n\n*Image suggestion: Hare pointing to well, lion looking angry into the water, peaceful forest.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: Size doesn't matter — wise thinking does",
+            "content": "# Big Idea: Size doesn't matter — wise thinking does\n\nThe story teaches us:\n\n- Don't act in anger\n- Think before reacting\n- Small but clever ideas can solve big problems\n- Calm thinking is stronger than fear\n\n*Image suggestion: Hare pointing to well, lion looking angry into the water.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 English → \"Fables and moral lessons.\""
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: \"Think Before You Act\" Scenarios",
+            "content": "# \"Think Before You Act\" Scenarios\n\n**Instructions:**\n\nTeacher reads simple situations.\n\nStudents decide the wise choice.\n\n### Scenario 1\n\nYour friend accidentally pushes you.\n\nDo you:\n\na) Shout at them?\n\nb) Ask calmly what happened? ✔️\n\n### Scenario 2\n\nYou forgot homework.\n\nDo you:\n\na) Lie to the teacher?\n\nb) Tell the truth and ask for help? ✔️\n\n### Scenario 3\n\nYour toy breaks.\n\nDo you:\n\na) Cry and complain?\n\nb) Try to fix it or ask for help? ✔️\n\n### Scenario 4\n\nYou see a fight on the playground.\n\nDo you:\n\na) Join the fight?\n\nb) Call a teacher or try to calm friends? ✔️\n\n*Image suggestion: Thought bubble icons near each scenario.*\n\n📌 **CBSE Connection Note:**\n\nMatches EVS \"Working with emotions\" & English \"Speaking skills.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_1",
+            "questions": [
+              {
+                "id": "Q1_5_1",
+                "question": "Who was frightening all the animals?",
+                "options": ["Hare", "Lion", "Monkey"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_1",
+                "question": "What quality did the hare use?",
+                "options": ["Anger", "Clever thinking", "Strength"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_5_1",
+                "question": "What did the lion see in the well?",
+                "options": ["A frog", "A real enemy", "His own reflection"],
+                "correct": 2
+              },
+              {
+                "id": "Q4_5_1",
+                "question": "What is the lesson of the story?",
+                "options": ["Act quickly without thinking", "Think calmly before acting", "Always fight back"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_5_1",
+                "question": "Small ideas can:",
+                "options": ["Create trouble", "Make big solutions", "Make us sleepy"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_1",
+          "title": "Draw the Clever Hare",
+          "description": "Students draw the hare standing near the well.\n\nUnderneath, they write:\n\n**\"One wise idea can save many.\"**\n\nUpload the drawing/photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Hitopadeśa stories teach wisdom and clever decision-making.",
+            "The lion was strong, but the hare was smart and calm.",
+            "Quick anger leads to mistakes.",
+            "Thinking before acting leads to safe and wise choices.",
+            "Even small individuals can create big solutions.",
+            "Good thinking protects everyone — just like in the forest.",
+            "\"A calm mind is stronger than a strong body.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD005_2",
+        "title": "Kavya–Chandas — Rhyme & Rhythm: Ta–Ta–Dhin!",
+        "order": 2,
+        "subModule": "5.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nPoems become more fun when we feel the beat inside them.\n\nIn India, poetry and music are deeply connected through **chandas** —\n\nthe patterns of rhythm and syllables.\n\nToday we will learn:\n\n- What rhythm means\n- How to clap simple patterns\n- How to feel \"ta–ta–dhin\" like a drum\n- A short 4-beat poem to try out!\n\nLet's begin our journey into the world of rhythm and flow.\n\n*Image suggestion: Children clapping, rhythm patterns, musical notes, body percussion.*"
+          },
+          {
+            "type": "text",
+            "title": "🥁 1. What Is Rhythm?",
+            "content": "# What Is Rhythm?\n\nRhythm is the steady beat in music, poems, footsteps, and even heartbeats.\n\nWhen you clap like this:\n\n👏 — 👏 — 👏 —\n\nYou are following a rhythm.\n\n*Image suggestion: Child clapping steadily.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 4 English → \"Poems with rhythmic lines.\""
+          },
+          {
+            "type": "text",
+            "title": "🎶 2. Indian Rhythm Pattern: Ta–Ta–Dhin–Na",
+            "content": "# Indian Rhythm Pattern: Ta–Ta–Dhin–Na\n\nIndian music uses beautiful sounds to show beats:\n\n- **Ta**\n- **Dhin**\n- **Na**\n\nA simple 4-beat cycle (tāla) can go like:\n\n👉 **Ta — Ta — Dhin — Na**\n\nChildren can clap along, or tap gently on desks.\n\n*Image suggestion: Four boxes labelled Ta, Ta, Dhin, Na.*"
+          },
+          {
+            "type": "text",
+            "title": "📜 3. Mini Poem to Feel the Beat",
+            "content": "# Mini Poem to Feel the Beat\n\nAsk children to tap gently on the desk for each beat.\n\n**(Clap-Clap-Tap-Tap)**\n\n**Ta — Ta — Dhin — Na**\n\n**Stars — shine — bright — tonight**\n\n**Birds — fly — high — sky-blue**\n\nThey can try mixing sounds and words.\n\n*Image suggestion: Children tapping on desks, rhythm pattern shown.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: Poetry and Rhythm",
+            "content": "# Big Idea: Poetry and Rhythm\n\nPoetry is not only words —\n\nit is also rhythm, sound, beat, and movement.\n\nAncient Indian poets used **chandas** to make poems easy to remember and fun to recite.\n\n*Image suggestion: Ancient poetry, rhythm patterns, children reciting.*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Rhythm Circle: Ta–Ta–Dhin Game",
+            "content": "# Rhythm Circle: Ta–Ta–Dhin Game\n\n**Instructions:**\n\nStudents sit in a circle.\n\nTeacher claps the pattern once:\n\n**Ta — Ta — Dhin — Na**\n\n### Step 1\n\nChildren repeat the pattern together.\n\n### Step 2\n\nTeacher points at children one by one.\n\nEach child says one beat:\n\n- 1st child → Ta\n- 2nd child → Ta\n- 3rd child → Dhin\n- 4th child → Na\n\nNext group continues.\n\n### Step 3\n\nMix it up:\n\n- Make it softer\n- Make it louder\n- Clap it fast\n- Clap it slow\n- Say only words without clapping\n- Clap without saying words\n\n*Image suggestion: Kids in a circle clapping and saying rhythmic syllables.*\n\n📌 **CBSE Connection Note:**\n\nSupports Arts Education + English Poem Rhythm Skills."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_2",
+            "questions": [
+              {
+                "id": "Q1_5_2",
+                "question": "Rhythm means:",
+                "options": ["A type of flower", "A steady beat", "A loud noise"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_2",
+                "question": "Which of these is a rhythm sound?",
+                "options": ["Ta", "Moo", "Meow"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_5_2",
+                "question": "How many beats are in Ta–Ta–Dhin–Na?",
+                "options": ["2", "3", "4"],
+                "correct": 2
+              },
+              {
+                "id": "Q4_5_2",
+                "question": "Rhythm can be felt by:",
+                "options": ["Clapping", "Sleeping", "Shouting"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_5_2",
+                "question": "In Indian poetry, rhythm patterns are called:",
+                "options": ["Chandas", "Colours", "Stories"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_2",
+          "title": "Make Your Own 4-Beat Line",
+          "description": "Students create a mini poem with four beats.\n\nExample:\n\n- Sun — shines — on — me\n- Rain — falls — on — leaves\n\nThey tap along and write their 4-beat line.\n\nUpload a photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Rhythm is the heartbeat of music and poetry.",
+            "Indian rhythms use sounds like Ta, Dhin, Na.",
+            "A simple 4-beat tāla can be clapped easily.",
+            "Chandas is a pattern of beats in poetry.",
+            "Feeling rhythm helps with reading, speaking, and creativity.",
+            "\"Poetry dances when rhythm flows.\""
+          ]
+        }
+      }
+    ],
+    "COURSE006": [
+      {
+        "id": "MOD006_1",
+        "title": "Dharma–Nīti — Truth in Action: Small Duties, Big Impact",
+        "order": 1,
+        "subModule": "6.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will learn a powerful idea from Dharma–Nīti —\n\nthe science of doing what is right, fair, and kind.\n\nDharma is not something big or difficult.\n\nIt starts with small everyday actions:\n\n- Being honest\n- Taking responsibility\n- Helping others\n- Keeping promises\n- Doing work on time\n\nEven small duties create a big impact —\n\njust like tiny drops make a full ocean.\n\nLet's begin with a small story.\n\n*Image suggestion: Children doing morning routines, classroom helpers, decision-making scenarios.*"
+          },
+          {
+            "type": "text",
+            "title": "🌟 Story: The Three Morning Promises",
+            "content": "# Story: The Three Morning Promises\n\nIn Class 4B, the teacher gave everyone a challenge:\n\n**\"Make three small promises every morning — and keep them for one whole week!\"**\n\nLet's see what three children chose…\n\n## 🧹 1. Meera's Promise: \"I will keep my desk clean.\"\n\nEvery day, she arranged her books,\n\nkept papers neatly,\n\nand wiped her table.\n\nHer classmates said,\n\n**\"Your tidy desk helps us share space better.\"**\n\nThis is dharma of responsibility.\n\n*Image suggestion: Child cleaning desk or arranging books.*\n\n📌 **CBSE Connection Note:**\n\nConnects to EVS → \"Keeping surroundings clean.\"\n\n## 🕊️ 2. Rahul's Promise: \"I will speak the truth.\"\n\nOne day he forgot his notebook.\n\nHe felt scared…\n\nbut he told the truth.\n\nThe teacher said,\n\n**\"Thank you for being honest. Honesty builds trust.\"**\n\nThis is dharma of truthfulness (satya).\n\n*Image suggestion: Child talking honestly to teacher.*\n\n📌 **CBSE Connection Note:**\n\nLinks to English → \"Moral stories on honesty.\"\n\n## 🤝 3. Aisha's Promise: \"I will help someone every day.\"\n\nShe helped a friend who dropped her lunch.\n\nShe helped a younger child tie shoelaces.\n\nHer teacher smiled,\n\n**\"You spread kindness everywhere.\"**\n\nThis is dharma of helping (seva).\n\n*Image suggestion: Child helping another child.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: Dharma = Doing the Right Thing",
+            "content": "# Big Idea: Dharma = Doing the Right Thing\n\nDharma = doing the right thing, even in small ways.\n\n## Dharma for children includes:\n\n- Telling the truth\n- Being responsible\n- Working hard\n- Helping others\n- Being respectful\n- Keeping things clean\n- Completing homework\n\nEvery small action builds a stronger, kinder world.\n\n*Image suggestion: Children doing various good actions, happy classroom.*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Dharma Stars Chart (Weekly Classroom Activity)",
+            "content": "# Dharma Stars Chart (Weekly Classroom Activity)\n\n**Instructions:**\n\nEach child gets a sheet with 3 boxes:\n\n- Truth Star\n- Responsibility Star\n- Kindness Star\n\nTeacher calls out real-life situations and students check the star they used.\n\n### Example Situations:\n\n**You find money on floor — what is dharma?**\n\n→ Return it to the teacher. (Truth Star)\n\n**Your friend falls down — what is dharma?**\n\n→ Help them. (Kindness Star)\n\n**You make a mess while crafting — what is dharma?**\n\n→ Clean up. (Responsibility Star)\n\nStudents collect stars over the week.\n\n*Image suggestion: Simple star chart with 3 labelled stars.*\n\n📌 **CBSE Connection Note:**\n\nSupports EVS → \"Responsibility & behaviour in school.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_1",
+            "questions": [
+              {
+                "id": "Q1_6_1",
+                "question": "Dharma means:",
+                "options": ["Doing what is right", "Doing anything we want", "Sleeping all day"],
+                "correct": 0
+              },
+              {
+                "id": "Q2_6_1",
+                "question": "Meera's dharma was:",
+                "options": ["Playing games", "Keeping her desk clean", "Skipping homework"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_6_1",
+                "question": "Speaking the truth is:",
+                "options": ["Satya", "Krodha", "Tamas"],
+                "correct": 0
+              },
+              {
+                "id": "Q4_6_1",
+                "question": "Helping others shows:",
+                "options": ["Jealousy", "Kindness", "Anger"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_6_1",
+                "question": "Small good actions:",
+                "options": ["Have no effect", "Create big impact", "Make people angry"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_1",
+          "title": "🌟 My Dharma Promise (1 Page)",
+          "description": "Students write:\n\n**\"This week, I promise to…\"**\n\n(choose any ONE)\n\n- Keep my room/desk clean\n- Speak truthfully\n- Help someone daily\n- Finish homework on time\n- Be respectful to classmates\n\nDraw yourself doing that action.\n\nUpload the page/photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Dharma means doing what is right, fair, and kind.",
+            "Small actions like cleaning, helping, and telling the truth are powerful forms of dharma.",
+            "Being responsible makes classrooms and homes peaceful.",
+            "Truth builds trust.",
+            "Helping others spreads kindness.",
+            "Dharma–Nīti teaches everyday values through simple actions.",
+            "\"Little duties done every day create big goodness in the world.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD006_2",
+        "title": "Vāda–Tarka — \"I Think… Because…\": Logical Speaking for Kids",
+        "order": 2,
+        "subModule": "6.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will learn a special skill from Vāda–Tarka,\n\nthe ancient Indian science of discussion, logic, and respectful debate.\n\nGood thinkers don't just say:\n\n- \"I like this!\"\n- \"This is better!\"\n- \"You are wrong!\"\n\nInstead, they say:\n\n👉 **\"I think… because…\"**\n\nThis small sentence makes our ideas clear, calm, and respectful.\n\nLet's begin with a simple story!\n\n*Image suggestion: Children in discussion, thinking bubbles, respectful conversation.*"
+          },
+          {
+            "type": "text",
+            "title": "💬 Story: The Pencil vs Pen Debate",
+            "content": "# Story: The Pencil vs Pen Debate\n\nIn Class 4C, the teacher asked:\n\n**\"Which is better to write with — a pencil or a pen?\"**\n\nThree students had different answers.\n\n## ✏️ 1. Rina said:\n\n**\"I think pencil is better because we can erase mistakes.\"**\n\nThe teacher smiled.\n\n**\"That is a clear reason.\"**\n\n*Image suggestion: Child holding a pencil with eraser.*\n\n📌 **CBSE Connection Note:**\n\nLinks to English → \"Speaking with reasons.\"\n\n## 🖊️ 2. Aman said:\n\n**\"I think pen is better because writing looks neat and dark.\"**\n\nTeacher nodded again.\n\n**\"Good! You gave a reason.\"**\n\n*Image suggestion: Child writing with pen neatly.*\n\n## 🤝 3. Kabir added:\n\n**\"I think both are useful because we use pencil for maths and pen for notes.\"**\n\nTeacher said,\n\n**\"Wonderful! You compared both and gave reasons.\"**\n\n*Image suggestion: Pencil + pen together.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: I Think… Because…",
+            "content": "# Big Idea: I Think… Because…\n\nA good opinion has two parts:\n\n**I think…**\n\n(your idea)\n\n**Because…**\n\n(your reason)\n\n## Examples:\n\n**\"I think football is fun because it keeps us active.\"**\n\n**\"I think plants need care because they are living things.\"**\n\n*Image suggestion: Speech bubbles with \"I think… because…\" format.*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Speak With Reason – Classroom Game",
+            "content": "# Speak With Reason – Classroom Game\n\n**Instructions:**\n\nTeacher reads a question.\n\nStudents answer using **I think… because…**\n\n### Questions:\n\n- Which is better: summer or winter?\n- Which pet is easier: cat or dog?\n- Which snack is healthier: fruits or chips?\n- Which is harder: maths or drawing?\n- Should we share toys or keep them to ourselves?\n\n### Teacher reminds them:\n\n- No shouting\n- No teasing\n- Different answers are okay\n- Respectful disagreement is allowed\n\n### Example\n\n**\"I think winter is better because I can play outside without sweating.\"**\n\n**\"I think summer is better because I get to swim.\"**\n\nBoth answers are correct with reasons!\n\n*Image suggestion: Speech bubbles saying \"I think… because…\"*\n\n📌 **CBSE Connection Note:**\n\nSupports English → \"Speaking & Listening Skills.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_2",
+            "questions": [
+              {
+                "id": "Q1_6_2",
+                "question": "Good thinking means saying:",
+                "options": ["I think… because…", "You are wrong!", "I don't know"],
+                "correct": 0
+              },
+              {
+                "id": "Q2_6_2",
+                "question": "Rina liked pencil because:",
+                "options": ["It is colourful", "It can erase mistakes", "It makes noise"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_6_2",
+                "question": "Kabir said both pencil and pen are useful because:",
+                "options": ["They are expensive", "He likes them both", "Pencil is for maths, pen is for notes"],
+                "correct": 2
+              },
+              {
+                "id": "Q4_6_2",
+                "question": "In a discussion, we should:",
+                "options": ["Shout", "Listen and give reasons", "Ignore others"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_6_2",
+                "question": "A reason makes ideas:",
+                "options": ["Clear", "Confusing", "Angry"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_2",
+          "title": "✍️ Two-Reason Writing Task",
+          "description": "Students write two sentences using the format:\n\n**\"I think ___ because ___.\"**\n\nExamples they may choose:\n\n- I think reading is fun because…\n- I think plants are important because…\n- I think kindness is good because…\n- I think maths/drawing/science is interesting because…\n\nUpload the written page.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Vāda–Tarka teaches logical thinking and respectful discussion.",
+            "\"I think… because…\" helps us share ideas clearly.",
+            "Opinions are strong when supported with reasons.",
+            "It is okay to disagree — but with respect.",
+            "Listening is as important as speaking.",
+            "Good communication builds better friendships and teamwork.",
+            "\"A good mind speaks with reasons, and listens with respect.\""
+          ]
+        }
+      }
+    ],
+    "COURSE007": [
+      {
+        "id": "MOD007_1",
+        "title": "Bhārata–Khaṇḍa — Rivers of India: Ganga, Yamuna, Narmada & Kaveri",
+        "order": 1,
+        "subModule": "7.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nIndia is a land of great rivers.\n\nRivers give us:\n\n- Water to drink\n- Water for farming\n- Homes for fish and birds\n- Beautiful places to visit\n- Stories, culture, and songs\n\nToday we will learn about four important Indian rivers:\n\n- **Ganga**\n- **Yamuna**\n- **Narmada**\n- **Kaveri**\n\nLet's begin with a small, happy travel story!\n\n*Image suggestion: Map of India with rivers, river origins, cultural stories, children near rivers.*"
+          },
+          {
+            "type": "text",
+            "title": "🚣 Story: A River Journey with Grandma",
+            "content": "# Story: A River Journey with Grandma\n\nRiya visited her grandma during summer holidays.\n\nTogether they planned a \"river trip\" across India — using pictures and stories.\n\n## 🌊 1. Ganga — The Purifier (North India)\n\nGrandma showed a picture of the Ganga.\n\n**\"This river begins in the mountains and flows across North India,\"** she said.\n\nGanga gives water to millions of people.\n\nMany towns and villages celebrate her as a symbol of purity.\n\nRiya said,\n\n**\"She looks powerful and calm at the same time!\"**\n\n*Image suggestion: Ganga flowing near mountains or towns.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 4 EVS → \"Sources of water & rivers.\"\n\n## 🌊 2. Yamuna — The Gentle Sister\n\nNext, Grandma showed the Yamuna.\n\n**\"She flows near Delhi, Mathura, and Agra,\"** she explained.\n\n**\"She is known in many stories, especially with Krishna!\"**\n\nRiya smiled,\n\n**\"Yamuna looks peaceful.\"**\n\n*Image suggestion: Yamuna near Mathura/Agra.*\n\n📌 **CBSE Connection Note:**\n\nConnects to EVS → \"Maps and places of India.\"\n\n## 🌊 3. Narmada — The River of Stones\n\nThen Grandma showed the Narmada, flowing between mountains.\n\n**\"Narmada creates beautiful round stones called Narmadeshwar stones,\"** she said.\n\n**\"People say she flows straight like an arrow.\"**\n\nRiya gasped,\n\n**\"These stones look magical!\"**\n\n*Image suggestion: Narmada river with smooth stones.*\n\n## 🌊 4. Kaveri — The Life of South India\n\nFinally, Grandma showed the lovely Kaveri.\n\n**\"She flows through Karnataka and Tamil Nadu,\"** Grandma explained.\n\n**\"She helps farmers grow rice, sugarcane, bananas, and more.\"**\n\nRiya said,\n\n**\"Kaveri looks like a caring mother.\"**\n\n*Image suggestion: Kaveri river with green fields.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 EVS → \"Food and crops across states.\""
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: Rivers Are More Than Water",
+            "content": "# Big Idea: Rivers Are More Than Water\n\nRivers are not just water.\n\nThey are:\n\n- Life\n- Culture\n- Travel routes\n- Homes for fish and birds\n- Stories and songs\n- Gifts of nature we must protect\n\n*Image suggestion: Rivers with diverse life, cultural celebrations, children learning about rivers.*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Map Activity: Mark the Four Rivers",
+            "content": "# Map Activity: Mark the Four Rivers\n\n**Instructions:**\n\nGive students a simple outline map of India.\n\nAsk them to:\n\n1. Draw or trace the path of:\n   - Ganga (North → East)\n   - Yamuna (North → meets Ganga)\n   - Narmada (Central → West)\n   - Kaveri (South → East)\n\n2. Colour each river with a different colour.\n\n3. Label the states each river flows through.\n\n*Image suggestion: Simple child-friendly India map with coloured rivers.*\n\n📌 **CBSE Connection Note:**\n\nMatches Class 4 EVS → \"Reading simple maps.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ007_7_1",
+            "questions": [
+              {
+                "id": "Q1_7_1",
+                "question": "Which river flows in North India and is seen as pure?",
+                "options": ["Kaveri", "Ganga", "Narmada"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_7_1",
+                "question": "Yamuna is known for stories with:",
+                "options": ["Krishna", "Rama", "Buddha"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_7_1",
+                "question": "Narmada creates:",
+                "options": ["Diamonds", "Flat stones", "Smooth rounded stones"],
+                "correct": 2
+              },
+              {
+                "id": "Q4_7_1",
+                "question": "Kaveri flows mostly in:",
+                "options": ["West India", "South India", "Northeast India"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_7_1",
+                "question": "Rivers give us:",
+                "options": ["Fresh water", "Dry sand only", "Rainbows"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN007_7_1",
+          "title": "🚣 My Favourite River — 1 Page",
+          "description": "Students pick any one of the four rivers and write:\n\n- 1 picture (draw or paste)\n- 2 states it flows through\n- 2 things the river is famous for\n- Why they like it\n\nUpload the page/photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "India has many important rivers.",
+            "Ganga, Yamuna, Narmada, and Kaveri are four major ones.",
+            "Rivers give water for drinking, farming, and life.",
+            "Rivers are part of India's culture, songs, and stories.",
+            "We must keep rivers clean and protect them.",
+            "Rivers teach us flow, strength, and patience.",
+            "\"A river's journey gives life wherever it flows.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD007_2",
+        "title": "Nagara–Vāstu — Amazing Monuments of India: Hampi, Khajuraho & Jaipur",
+        "order": 2,
+        "subModule": "7.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nIndia is full of amazing monuments, cities, and ancient buildings.\n\nThese places are not just made of stone —\n\nthey tell stories of:\n\n- kings\n- artists\n- dancers\n- architects\n- nature\n- imagination\n\nToday, we will learn about three magical places:\n\n- **Hampi** (Karnataka)\n- **Khajuraho** (Madhya Pradesh)\n- **Jaipur** (Rajasthan)\n\nLet's travel with a little story!\n\n*Image suggestion: Hampi ruins, Khajuraho temples, Jaipur palaces, architectural patterns.*"
+          },
+          {
+            "type": "text",
+            "title": "🏰 Story: Mira's Monument Adventure",
+            "content": "# Story: Mira's Monument Adventure\n\nMira's parents took her on a \"virtual tour\" using photos and videos.\n\nThey explored three stunning Indian places.\n\n## 🏯 1. Hampi — The Stone Kingdom (Karnataka)\n\nMira's father showed her pictures of stone temples and huge boulders.\n\n**\"Hampi was once a big city of the Vijayanagara Empire,\"** he said.\n\nMira saw:\n\n- Giant stone chariot\n- Musical pillars\n- Monkeys on rocks\n- Long markets made of stone\n\nMira said,\n\n**\"It feels like the stones can talk!\"**\n\n*Image suggestion: Hampi Stone Chariot or giant boulders.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 4 EVS → \"Buildings and travel.\"\n\n## 🕍 2. Khajuraho — The Temple of Art (Madhya Pradesh)\n\nNext they saw Khajuraho, famous for its beautiful carvings.\n\nMira's mother explained,\n\n**\"These carvings show dancers, animals, stories, and daily life.\"**\n\nMira touched the picture and said,\n\n**\"It looks like the people will start dancing any moment!\"**\n\n*Image suggestion: Simple, child-safe Khajuraho carving silhouettes.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Art Education → \"Patterns and sculpture.\"\n\n## 🏰 3. Jaipur — The Pink City (Rajasthan)\n\nFinally, they explored Jaipur.\n\nMira saw:\n\n- Hawa Mahal with 953 windows\n- Amber Fort shining golden\n- City Palace\n- Beautiful pink-coloured buildings\n\nMira said,\n\n**\"Jaipur looks bright and royal!\"**\n\n*Image suggestion: Hawa Mahal or Amber Fort (child-friendly illustration).*\n\n📌 **CBSE Connection Note:**\n\nRelates to Social Studies → \"Famous cities of India.\""
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: What Monuments Teach Us",
+            "content": "# Big Idea: What Monuments Teach Us\n\nIndian monuments teach us about:\n\n- Architecture\n- Art\n- History\n- Creativity\n- Teamwork\n\nThey remind us that India has been a land of great builders and artists.\n\n*Image suggestion: Various monuments showing architecture, art, and history.*"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Make Your Own Mini Monument (Paper Craft)",
+            "content": "# Make Your Own Mini Monument (Paper Craft)\n\n**Instructions:**\n\nStudents choose one:\n\n- Hampi stone chariot\n- Khajuraho pattern\n- Jaipur pink window\n\n### Step 1\n\nTeacher gives simple shapes:\n\nrectangles, triangles, arches.\n\n### Step 2\n\nStudents arrange them on paper to create a monument.\n\n### Step 3\n\nColour it in stone-grey (Hampi), gold (Jaipur), or pattern-style (Khajuraho).\n\n*Image suggestion: Cut-and-paste shapes (arches, wheels, windows).*\n\n📌 **CBSE Connection Note:**\n\nSupports Art Integration → \"Geometry + architecture.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ007_7_2",
+            "questions": [
+              {
+                "id": "Q1_7_2",
+                "question": "Hampi is famous for:",
+                "options": ["Musical pillars", "Snow mountains", "Underwater tunnels"],
+                "correct": 0
+              },
+              {
+                "id": "Q2_7_2",
+                "question": "Khajuraho has many:",
+                "options": ["Flower gardens", "Stone carvings", "Roller coasters"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_7_2",
+                "question": "Jaipur is called:",
+                "options": ["Purple City", "Pink City", "Green City"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_7_2",
+                "question": "Which place has a stone chariot?",
+                "options": ["Hampi", "Jaipur", "Khajuraho"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_7_2",
+                "question": "Monuments teach us about:",
+                "options": ["Eating habits", "History and art", "Phone games"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN007_7_2",
+          "title": "🖼️ My Favourite Monument — 1 Page",
+          "description": "Students choose one of the 3 monuments and write:\n\n- 1 drawing/picture\n- 2 interesting features\n- 1 reason they like it\n\nUpload the photo/page.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "India has amazing monuments that show history and creativity.",
+            "Hampi teaches us about stone craft and ancient kingdoms.",
+            "Khajuraho teaches us about art, dance, and sculpture.",
+            "Jaipur teaches us about colourful architecture and royal buildings.",
+            "Monuments remind us of India's great builders and artists.",
+            "We must protect and respect these heritage sites.",
+            "\"Monuments are stories written in stone.\""
+          ]
+        }
+      }
+    ],
+    "COURSE008": [
+      {
+        "id": "MOD008_1",
+        "title": "Kṛtajñatā — The Gratitude Tree",
+        "order": 1,
+        "subModule": "8.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will learn a beautiful word:\n\n🌿 **Kṛtajñatā**\n\nIt means gratitude — saying \"thank you\" with your heart.\n\nGratitude is not just a word.\n\nIt is a feeling that makes us:\n\n- kinder\n- calmer\n- happier\n- more caring\n- more positive\n\nToday we will grow a magical plant inside us —\n\nThe Gratitude Tree.\n\nLet's begin with a story!\n\n*Image suggestion: Gratitude tree with leaves, children writing thank you notes, little seed story illustration.*"
+          },
+          {
+            "type": "text",
+            "title": "🌱 Story: The Little Seed Who Remembered",
+            "content": "# Story: The Little Seed Who Remembered\n\nIn a quiet garden, a little seed named Chinnu lived in the soil.\n\nOne day, Chinnu felt sad and whispered,\n\n**\"I wish I could grow tall and strong.\"**\n\nMother Earth replied,\n\n**\"You already have everything you need. Sun gives you warmth. Rain gives you water. Soil gives you food. Wind helps you move. Be grateful, and you will grow.\"**\n\nChinnu remembered this every day.\n\nWhen the sun shone:\n\n**\"Thank you, Sun.\"**\n\nWhen the rain fell:\n\n**\"Thank you, Rain.\"**\n\nWhen the soil held him tight:\n\n**\"Thank you, Earth.\"**\n\nSlowly… Chinnu grew into a beautiful plant.\n\nHis gratitude became his strength.\n\nThe other plants said,\n\n**\"Chinnu, you grew so well!\"**\n\nChinnu smiled,\n\n**\"I grew because I remembered to say thank you.\"**\n\n*Image suggestion: Little seed growing, sun, rain, earth, growing plant.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea: Gratitude Makes Us Grow",
+            "content": "# Big Idea: Gratitude Makes Us Grow\n\nGratitude makes us grow inside, just like Chinnu the seed.\n\n## We can show gratitude to:\n\n- Parents\n- Teachers\n- Friends\n- Nature\n- Animals\n- Books\n- Our own body\n- Our home\n\n*Image suggestion: Tree with \"thank you\" leaves for nature, teachers, family, etc.*\n\n## 💖 How do we show gratitude?\n\n### 1. With words\n\n**\"Thank you for helping me.\"**\n\n**\"Thank you for being my friend.\"**\n\n### 2. With actions\n\n- Helping others\n- Sharing\n- Being gentle\n- Completing tasks\n\n### 3. With thoughts\n\nSaying \"thank you\" in our mind.\n\n📌 **CBSE Connection Note:**\n\nConnects to EVS → \"Family and relationships.\"\n\nConnects to English → \"Poems/stories on kindness.\""
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Classroom Gratitude Tree",
+            "content": "# Classroom Gratitude Tree\n\n**Instructions:**\n\n### Step 1\n\nTeacher draws a big tree trunk on chart paper.\n\n### Step 2\n\nEach child gets two leaf cut-outs.\n\n### Step 3\n\nChildren write one thing they are grateful for on each leaf.\n\nExamples:\n\n- \"My mother wakes me with love.\"\n- \"My teacher helps me learn.\"\n- \"My friend shares lunch.\"\n- \"Trees give me air.\"\n\n### Step 4\n\nKids come one by one and stick their leaves on the tree.\n\nBy the end, the class has a beautiful gratitude tree.\n\n*Image suggestion: Chart paper tree with colourful leaves.*\n\n📌 **CBSE Connection Note:**\n\nSupports NEP → \"Life skills & socio-emotional learning.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ008_8_1",
+            "questions": [
+              {
+                "id": "Q1_8_1",
+                "question": "Kṛtajñatā means:",
+                "options": ["Anger", "Gratitude", "Running"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_8_1",
+                "question": "Chinnu the seed grew strong because he:",
+                "options": ["Ate lots of chocolates", "Complained a lot", "Remembered to say thank you"],
+                "correct": 2
+              },
+              {
+                "id": "Q3_8_1",
+                "question": "Which of these shows gratitude?",
+                "options": ["Throwing books", "Helping your friend", "Ignoring people"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_8_1",
+                "question": "We can show gratitude through:",
+                "options": ["Words", "Actions", "Thoughts", "All of these"],
+                "correct": 3
+              },
+              {
+                "id": "Q5_8_1",
+                "question": "Gratitude makes us feel:",
+                "options": ["Sad", "Happy and calm", "Angry"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN008_8_1",
+          "title": "🌼 My Gratitude Journal (1 Day)",
+          "description": "Students write 3 things they are grateful for today.\n\nThey draw 1 picture representing any one of them.\n\nExamples:\n\n- \"I am grateful for my parents.\"\n- \"I am grateful for water.\"\n- \"I am grateful for my school.\"\n\nUpload the page.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Kṛtajñatā means gratitude — saying thank you with feelings.",
+            "Gratitude makes us happier, calmer, and kinder.",
+            "We can show gratitude through words, actions, and thoughts.",
+            "The Gratitude Tree helps us see many things we appreciate.",
+            "Small acts of thanks create big joy.",
+            "Gratitude is an important part of Ātma–Saṃskāra — self-cultivation.",
+            "\"A grateful heart grows like a strong, happy tree.\""
+          ]
+        }
+      }
+    ]
+  }
+}

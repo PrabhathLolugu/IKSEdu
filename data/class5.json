@@ -1,0 +1,2527 @@
+{
+  "class": "5",
+  "description": "Course modules for Class 5 students - 20 Modules (NO REPEAT, PROGRESSION-ALIGNED)",
+  "modules": {
+    "COURSE001": [
+      {
+        "id": "8a440bed-9231-4a63-9b59-2116d4360b17",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      },
+      {
+        "id": "MOD001_1",
+        "title": "Veda\u2013J\u00f1\u0101na \u2014 Cosmic Patterns: Dawn, Dusk & Directions",
+        "order": 1,
+        "subModule": "1.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Young Seekers!",
+            "content": "# Hello Young Seekers!\n\nToday we explore a beautiful Vedic idea \u2014 **Cosmic Patterns**.\n\nOur ancient rishis observed the world with calm eyes and a curious mind. They noticed something remarkable:\n\n\ud83c\udf05 **Dawn always arrives in the East**\n\n\ud83c\udf06 **The day gently moves toward dusk in the West**\n\n\ud83c\udf43 **Seasons return in a repeating cycle**\n\n\ud83c\udf19 **The moon changes its shape in a steady rhythm**\n\nThese are not random happenings \u2014 they are patterns woven into nature.\n\nIn the Vedas, these patterns are described as **\u1e5bta**, the deeper harmony of the universe.\n\nBut in Class 5, we go one step further.\n\nWe ask:\n\n\u2728 **Why do patterns matter?**\n\n\u2728 **What can directions teach us?**\n\n\u2728 **How do natural rhythms influence our lives?**\n\nLet's begin with a story about a young boy who discovers the secret of the four directions."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf0d Story: The Boy Who Followed the Sun",
+            "content": "# Story: The Boy Who Followed the Sun\n\nLong ago, in a small village, lived a curious boy named Arin.\n\nEvery morning, Arin would run outside before anyone else was awake.\n\nHe watched the golden sun peep over the mountains.\n\nOne day he asked his grandmother,\n\n**\"Why does the sun always rise from the East? Why not from the West just once?\"**\n\nHis grandmother smiled,\n\n**\"Because the universe follows a rhythm, dear Arin. If we learn this rhythm, life becomes easier to understand.\"**\n\nArin decided to test this idea.\n\n\ud83e\udded **He faced East at sunrise**\n\nThe warm light touched his face. He felt alert and hopeful.\n\n\ud83e\udded **He faced South at noon**\n\nWarm winds blew, making him feel active and energetic.\n\n\ud83e\udded **He faced West at dusk**\n\nThe colours softened. He felt calm inside.\n\n\ud83e\udded **He faced North at night**\n\nA cool breeze brushed past him. He felt quiet and reflective.\n\nArin realised something:\n\n**\"Each direction carries its own mood, its own energy.\"**\n\nSoon he noticed more patterns:\n\n- Trees leaned toward sunlight\n- Birds began chirping at the same hour every day\n- The shadows grew longer as evening approached\n\nArin understood what his grandmother meant:\n\n**\"When we notice the world's patterns, we understand ourselves better.\"**\n\nFrom that day on, Arin guided his younger friends using the sun's path.\n\nThey played, planned, rested, and created their routines with greater clarity.\n\n\ud83c\udf1e **BIG IDEA:**\n\nLearning nature's rhythms helps us bring rhythm into our own lives.\n\n*Image suggestion: Boy watching sunrise, compass with directions, sun path diagram.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Cosmic Patterns in the Vedic View",
+            "content": "# Big Concepts: Cosmic Patterns in the Vedic View\n\n## 1. Directions and Energy\n\nIn the Vedic worldview, directions are not just points on a map \u2014\n\nthey represent qualities of time and space.\n\n- **East (Purva)**: new beginnings, freshness\n- **South (Dakshina)**: warmth, activity\n- **West (Paschima)**: calmness, reflection\n- **North (Uttara)**: stillness, clarity\n\n*Image suggestion: Compass with sunrise, sun-at-noon, sunset, night symbols.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nAligns with Class 5 EVS \u2014 \"Maps and Directions.\"\n\n## 2. Patterns in Nature\n\nEverything in nature moves with purpose:\n\n- The sun's journey\n- The moon's phases\n- The tide's rise and fall\n- The wind's direction during seasons\n- The migration of birds\n\nThese patterns help farmers sow seeds, sailors navigate, and all of us set routines.\n\n*Image suggestion: Sun-path diagram (East \u2192 South \u2192 West).*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects to Class 5 Science \u2014 \"Earth's Rotation & Revolution.\"\n\n## 3. Patterns Within Us\n\nJust as nature has rhythms, our bodies and minds have rhythms too:\n\n- Times when we feel most alert\n- Times when we feel sleepy\n- Times when we learn best\n- Times when we need rest\n\nThe Vedic thinkers believed:\n\n**\"When we align our habits with cosmic patterns, life becomes smoother and happier.\"**\n\n*Image suggestion: Child's daily routine cycle (wake\u2013study\u2013play\u2013sleep).*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLinks to Class 5 Health & Wellness \u2014 \"Understanding the Body's Needs.\""
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1e Activity: The \"Follow the Sun\" Exploration",
+            "content": "# Activity: The \"Follow the Sun\" Exploration\n\n**Instructions:**\n\nEach child creates a Sun Observation Chart for three days.\n\n**Columns:**\n\n1. Time of Day\n2. Where is the Sun? (East/South/West)\n3. Shadow length\n4. How do I feel at this time? (alert / tired / calm / excited)\n\nAfter 3 days, students discuss:\n\n- \"Which part of the day makes you feel energetic?\"\n- \"When do you concentrate best?\"\n- \"How do morning and evening feel different?\"\n\n*Image suggestion: A simple 4-column chart with sun icons.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nStrengthens observation and data recording skills (EVS competency)."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ001_1_1",
+            "questions": [
+              {
+                "id": "Q1_1_1",
+                "question": "In the Vedic view, the East is connected with:",
+                "options": [
+                  "Rest and silence",
+                  "Beginnings and freshness",
+                  "Cold breezes"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_1_1",
+                "question": "Arin understood directions by:",
+                "options": [
+                  "Running around randomly",
+                  "Watching how the sun moved across the sky",
+                  "Using a mobile compass"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_1_1",
+                "question": "Which of the following is NOT a natural pattern?",
+                "options": [
+                  "Sunrise",
+                  "Season cycle",
+                  "A traffic jam"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q4_1_1",
+                "question": "Why do patterns matter in our life?",
+                "options": [
+                  "They make everything surprising",
+                  "They help us plan, understand, and stay balanced",
+                  "They stop us from learning new things"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q5_1_1",
+                "question": "Which direction is linked with calmness in the story?",
+                "options": [
+                  "West",
+                  "North",
+                  "South"
+                ],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN001_1_1",
+          "title": "My Personal Rhythm Journal",
+          "description": "Students write/draw 5 personal rhythms they noticed about themselves, such as:\n\n- \"I think clearly in the morning.\"\n- \"I feel creative in the evening.\"\n- \"I'm most energetic after fruit or a nap.\"\n- \"I read best in quiet corners.\"\n- \"I get sleepy when the sky becomes orange.\"\n\nUpload a clear photo of the journal page.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Nature moves in beautiful and reliable patterns.",
+            "The Vedic thinkers recognised these patterns as part of \u1e5bta, the universal harmony.",
+            "Directions \u2014 East, West, North, South \u2014 have unique qualities.",
+            "Observing the sun, shadows, seasons, and winds helps us understand time and ourselves.",
+            "When we connect our daily habits with natural rhythms, life feels smoother and more meaningful.",
+            "\"The universe has its own rhythm. When we listen to it, we find our own.\""
+          ]
+        }
+      },
+      {
+        "id": "2c3abf86-cf85-4622-a201-2e4dd31ed7e9",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      },
+      {
+        "id": "MOD001_2",
+        "title": "Itih\u0101sa\u2013Pur\u0101\u1e47a \u2014 Stories of Wise Women: G\u0101rg\u012b, S\u0101vitr\u012b, Sulabh\u0101",
+        "order": 2,
+        "subModule": "1.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Thoughtful Learners!",
+            "content": "# Hello Thoughtful Learners!\n\nIn this module, we meet three remarkable women from ancient Bharat \u2014 **G\u0101rg\u012b, S\u0101vitr\u012b, and Sulabh\u0101**.\n\nThese women were:\n\n- **Fearless in thought**\n- **Clear in speech**\n- **Wise in judgment**\n- **Strong in character**\n\nThey lived hundreds of years apart, yet all of them showed that wisdom is not limited by age, gender, or background.\n\nToday, we explore:\n\n\u2728 **How G\u0101rg\u012b questioned without fear**\n\n\u2728 **How S\u0101vitr\u012b combined courage with devotion**\n\n\u2728 **How Sulabh\u0101 taught a king the meaning of inner freedom**\n\nTheir stories inspire us to think deeply and act wisely.\n\nLet's begin."
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udcd8 Story 1: G\u0101rg\u012b \u2014 The Girl Who Questioned the Universe",
+            "content": "# Story 1: G\u0101rg\u012b \u2014 The Girl Who Questioned the Universe\n\nG\u0101rg\u012b V\u0101chaknav\u012b was a young philosopher in the time of King Janaka.\n\nDuring a great debate, wise scholars gathered to discuss the nature of reality.\n\nEveryone was nervous \u2014 except G\u0101rg\u012b.\n\nShe stood up confidently and asked Y\u0101j\u00f1avalkya, the greatest scholar of the court:\n\n**\"On what is the world woven?**\n\n**And what holds that together?**\n\n**And what holds that?\"**\n\nHer questions went deeper and deeper.\n\nShe wasn't trying to defeat anyone \u2014 she wanted to understand truth.\n\nY\u0101j\u00f1avalkya finally said,\n\n**\"G\u0101rg\u012b, you ask questions that test the limits of thought.\"**\n\n\ud83c\udf1f **Big Idea:**\n\nG\u0101rg\u012b teaches us that asking questions is itself a form of courage.\n\n*Image suggestion: G\u0101rg\u012b in debate hall, asking questions confidently.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects with Class 5 English \u2014 inquiry-based learning, reasoning skills."
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udcd8 Story 2: S\u0101vitr\u012b \u2014 The Princess Who Spoke to the Lord of Death",
+            "content": "# Story 2: S\u0101vitr\u012b \u2014 The Princess Who Spoke to the Lord of Death\n\nS\u0101vitr\u012b was a princess known for her strength and intelligence.\n\nShe chose a simple woodsman, Satyav\u0101n, as her husband \u2014 even after learning he would die within a year.\n\nOn the fateful day, Satyav\u0101n collapsed in the forest.\n\nYama, the Lord of Death, appeared to take his soul.\n\nBut S\u0101vitr\u012b followed him with calm determination.\n\nYama said, **\"Turn back, S\u0101vitr\u012b. No one walks this path.\"**\n\nS\u0101vitr\u012b replied, **\"If you walk the path of truth and dharma, I will walk with you.\"**\n\nImpressed by her wisdom and steady mind, Yama granted her three boons.\n\nUsing brilliant presence of mind, she asked for:\n\n1. Her father-in-law's eyesight\n2. Her people's prosperity\n3. A hundred sons for herself and her husband\n\nYama smiled \u2014 he had to return Satyav\u0101n's life so the third boon could come true.\n\n\ud83c\udf1f **Big Idea:**\n\nS\u0101vitr\u012b teaches us presence of mind, patience, and the power of calm reasoning even in crisis.\n\n*Image suggestion: S\u0101vitr\u012b walking with Yama, calm and determined.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLinks to Class 5 Moral Education \u2014 courage, responsibilities, family values."
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udcd8 Story 3: Sulabh\u0101 \u2014 The Woman Who Was Free Inside",
+            "content": "# Story 3: Sulabh\u0101 \u2014 The Woman Who Was Free Inside\n\nSulabh\u0101 was a travelling philosopher.\n\nShe once visited King Janaka, famed for wisdom.\n\nBut the king was proud and believed only he truly understood liberation.\n\nSulabh\u0101 asked him, **\"O King, are you free?\"**\n\nJanaka replied, **\"Of course. I rule a kingdom!\"**\n\nSulabh\u0101 smiled gently:\n\n**\"Freedom does not come from ruling others; it comes from not being ruled by our own doubts and desires.\"**\n\nShe explained that:\n\n- A calm mind is the highest strength\n- A free mind sees all beings with equality\n- Pride is the heaviest chain\n\nHer clarity humbled the king.\n\n\ud83c\udf1f **Big Idea:**\n\nSulabh\u0101 teaches us the difference between outer success and inner freedom.\n\n*Image suggestion: Sulabh\u0101 speaking calmly with King Janaka.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects with Class 5 Social Science \u2014 equality, humility, leadership."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: What These Three Stories Teach Us",
+            "content": "# Big Concepts: What These Three Stories Teach Us\n\n## 1. Courage of Thought (G\u0101rg\u012b)\n\n- Asking sincere questions\n- Challenging assumptions\n- Thinking deeply\n\n*Image suggestion: Question mark, lightbulb, thinking child.*\n\n## 2. Courage of Heart (S\u0101vitr\u012b)\n\n- Staying calm in difficulty\n- Choosing wisdom over fear\n- Using intelligence to solve problems\n\n*Image suggestion: Heart symbol, calm face, problem-solving.*\n\n## 3. Courage of Character (Sulabh\u0101)\n\n- Being honest with oneself\n- Remaining humble\n- Understanding real freedom\n\n*Image suggestion: Mirror reflection, humble gesture, free bird.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nAll three stories connect to Class 5 Value Education \u2014 different forms of courage and wisdom."
+          },
+          {
+            "type": "text",
+            "title": "\ud83e\udde0 Activity: \"My Kind of Courage\" Reflection Card",
+            "content": "# Activity: \"My Kind of Courage\" Reflection Card\n\n**Instructions:**\n\nStudents create three mini-cards:\n\n### Card 1 \u2014 Courage of Thought\n\nA question they want to explore (science, nature, life).\n\n### Card 2 \u2014 Courage of Heart\n\nA situation where staying calm helped them.\n\n### Card 3 \u2014 Courage of Character\n\nOne quality they choose to practise (honesty, humility, responsibility).\n\n*Image suggestion: Three small illustrated cards with symbols (lamp, lotus, heart).*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nEncourages self-awareness and values education."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ001_1_2",
+            "questions": [
+              {
+                "id": "Q1_1_2",
+                "question": "G\u0101rg\u012b's strength was her:",
+                "options": [
+                  "Ability to lift heavy objects",
+                  "Courage to ask deep questions",
+                  "Skill in archery"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_1_2",
+                "question": "Why did S\u0101vitr\u012b follow Yama?",
+                "options": [
+                  "She was curious",
+                  "She wanted to challenge him",
+                  "She loved Satyav\u0101n and stayed calm with wisdom"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q3_1_2",
+                "question": "Sulabh\u0101 taught King Janaka that freedom means:",
+                "options": [
+                  "Ruling a kingdom",
+                  "Controlling others",
+                  "Being free from pride and doubt"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q4_1_2",
+                "question": "Which quality do all three women share?",
+                "options": [
+                  "Fearlessness",
+                  "Anger",
+                  "Jealousy"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q5_1_2",
+                "question": "Which of these shows courage of heart?",
+                "options": [
+                  "Shouting in fear",
+                  "Staying patient during a difficult time",
+                  "Ignoring everyone"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN001_1_2",
+          "title": "Write a Short Paragraph: \"The Woman Who Inspired Me Most\"",
+          "description": "Choose G\u0101rg\u012b, S\u0101vitr\u012b, or Sulabh\u0101, and write a 6\u20138 sentence paragraph on:\n\n- Which quality you admire\n- What you learned from her story\n- How you can apply that quality in school or home\n\nUpload a clear photo of your handwritten work.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Ancient India celebrated wise and courageous women.",
+            "G\u0101rg\u012b showed courage through questioning.",
+            "S\u0101vitr\u012b showed courage through calmness and intelligence.",
+            "Sulabh\u0101 showed courage through inner freedom and humility.",
+            "These stories help us understand different forms of strength: thought, heart, and character.",
+            "Real wisdom is not loud \u2014 it is steady, clear, and kind."
+          ]
+        }
+      },
+      {
+        "id": "f14c2505-9145-49aa-a53a-957ddb928e3b",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-29T21:58:08Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      }
+    ],
+    "COURSE002": [
+      {
+        "id": "8a440bed-9231-4a63-9b59-2116d4360b17",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      },
+      {
+        "id": "MOD002_1",
+        "title": "\u0100yurveda\u2013Siddh\u0101nta \u2014 Food as Energy: Warm, Cool & Neutral Foods",
+        "order": 1,
+        "subModule": "2.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Explorers of Health!",
+            "content": "# Hello Explorers of Health!\n\nDid you know that according to \u0100yurveda, food is not just something we eat \u2014 it is a source of energy, mood, and balance?\n\nA thousand years before modern nutrition science, our Indian knowledge systems understood that:\n\n\ud83c\udf72 **Food can warm the body**\n\n\ud83c\udf49 **Food can cool the body**\n\n\ud83c\udf3e **Some foods keep us steady and balanced**\n\nThese qualities are not about temperature alone.\n\nThey are about how food affects our mind, digestion, and energy levels.\n\nIn Class 5, we take our first step into this fascinating science.\n\nLet's explore how food speaks a language of its own \u2014 the language of warmth, coolness, and balance."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf21\ufe0f Warm, Cool & Neutral Foods \u2014 What Do They Mean?",
+            "content": "# Warm, Cool & Neutral Foods \u2014 What Do They Mean?\n\n## Warm Foods (U\u1e63\u1e47a)\n\n- Give energy quickly\n- Improve circulation\n- Make the body feel active\n\n**Examples:** ginger, pepper, jaggery, warm milk, ghee.\n\n## Cool Foods (\u015a\u012bta)\n\n- Bring calmness\n- Reduce heat and irritation\n- Help the mind feel relaxed\n\n**Examples:** cucumber, coconut water, curd, mint, melons.\n\n## Neutral Foods (Madhya)\n\n- Stay balanced throughout the year\n- Neither heat nor cool the body too much\n\n**Examples:** rice, wheat, dal, apples, bananas.\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects with Class 5 EVS \u2014 \"Food we eat: sources and effects.\""
+          },
+          {
+            "type": "text",
+            "title": "\ud83e\udde0 Story: The Three Bowls of Energy",
+            "content": "# Story: The Three Bowls of Energy\n\nIn the village of Rituvan lived three friends \u2014 Anya, Kavya, and Rohan.\n\nAll three loved playing football, but their energy levels were very different.\n\nOne hot afternoon, they decided to play a match.\n\n\ud83e\udd75 **Anya felt too warm and tired**\n\nShe had eaten a bowl of spicy fried food.\n\nHer body felt heavy and overheated.\n\n\ud83d\ude0c **Kavya felt calm and refreshed**\n\nShe had coconut water and cucumbers before the game.\n\nHer body stayed cool and light.\n\n\u2696\ufe0f **Rohan felt steady and energetic**\n\nHe had eaten dal and rice \u2014 simple foods that kept him balanced.\n\nTheir teacher explained:\n\n**\"Food is like fuel.\n\nChoose the right fuel for the weather, and your body works like a well-tuned machine.\"**\n\nThis simple idea is the heart of \u0100yurveda's understanding of food.\n\n*Image suggestion: Three children with different foods, showing different energy levels.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Class 5 Level Explanation",
+            "content": "# Big Concepts: Class 5 Level Explanation\n\n## 1. Food as Fuel\n\nDifferent foods influence our:\n\n- Energy levels\n- Mood\n- Digestion\n- Focus in class\n\n- **Warm foods** boost action.\n- **Cool foods** calm the mind.\n- **Neutral foods** keep us steady.\n\n*Image suggestion: Food pyramid with warm/cool/neutral sections.*\n\n## 2. Food and Seasons (\u1e5atu-\u0100h\u0101ra)\n\n\u0100yurveda recommends that we eat according to the season:\n\n- **Summer:** More cool foods (mint, water-rich fruits)\n- **Winter:** More warm foods (ghee, nuts)\n- **Rainy Season:** Balanced foods to keep digestion strong\n\n*Image suggestion: Plate divided into warm/cool/neutral sections with seasonal icons.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLinks with Class 5 EVS \u2014 \"Seasons and health.\"\n\n## 3. How Food Affects the Mind\n\nYes \u2014 food affects how we think and feel:\n\n- **Warm foods** \u2192 make us active\n- **Cool foods** \u2192 help us calm down\n- **Neutral foods** \u2192 support stable focus\n- **Sugary/junky foods** \u2192 quick energy but quick tiredness\n\nThis helps children understand why they feel a certain way after certain foods.\n\n*Image suggestion: Child's face showing different moods after different foods.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83e\udd57 Activity: My Food-Weather Diary (2 Days)",
+            "content": "# Activity: My Food-Weather Diary (2 Days)\n\n**Instructions:**\n\nStudents create a small chart:\n\n| Meal | What I Ate | Warm / Cool / Neutral | Weather Today | How I Felt (energetic/calm/tired) |\n|------|------------|----------------------|----------------|-----------------------------------|\n|      |            |                      |                |                                   |\n\nThey fill this for 2 days.\n\nThen discuss:\n\n- \"Did warm food make me more active?\"\n- \"Did cool food make me calmer?\"\n- \"Which foods help me focus in class?\"\n\n*Image suggestion: Simple diary table with sun/cloud icons.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds self-observation & health awareness."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ002_2_1",
+            "questions": [
+              {
+                "id": "Q1_2_1",
+                "question": "Cool foods help the body by:",
+                "options": [
+                  "Making it overactive",
+                  "Bringing calmness and balance",
+                  "Raising body heat"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_2_1",
+                "question": "Which of these is a warm food?",
+                "options": [
+                  "Mint",
+                  "Ginger",
+                  "Cucumber"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_2_1",
+                "question": "Why did Anya feel tired during the game?",
+                "options": [
+                  "She didn't sleep",
+                  "She ate spicy fried food that overheated her body",
+                  "She forgot her water bottle"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q4_2_1",
+                "question": "Neutral foods are useful because:",
+                "options": [
+                  "They work well in most seasons",
+                  "They make us sleepy",
+                  "They stop digestion"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q5_2_1",
+                "question": "Which statement is TRUE according to Ayurveda?",
+                "options": [
+                  "Food only affects the stomach",
+                  "Food affects body, mood, and energy",
+                  "Food has no relationship with seasons"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN002_2_1",
+          "title": "Draw & Label: \"My Ideal Season Plate\"",
+          "description": "Students choose one season \u2014 summer, winter, or monsoon \u2014\n\nand draw a plate with foods that suit that season.\n\n**For example:**\n\n- **Summer** \u2192 coconut water, melons, cucumbers\n- **Winter** \u2192 nuts, ghee, warm milk\n- **Monsoon** \u2192 rice, dal, steamed veggies\n\nUpload a clear photo of your drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "\u0100yurveda explains that foods have qualities: warm (u\u1e63\u1e47a), cool (\u015b\u012bta), and neutral (madhya).",
+            "Food affects our energy, mood, digestion, and focus.",
+            "Eating according to seasons helps the body stay healthy.",
+            "Balanced meals help children stay active in games and attentive in class.",
+            "Choosing the right foods is the first step to caring for our own well-being.",
+            "\"Food is not just fuel \u2014 it is your body's way of finding balance.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD002_2",
+        "title": "Yoga\u2013Manas\u2013\u015a\u0101stra \u2014 Mind Garden: Thoughts as Seeds",
+        "order": 2,
+        "subModule": "2.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Mindful Learners!",
+            "content": "# Hello Mindful Learners!\n\nToday, we explore one of the most beautiful ideas from Yoga and Indian psychology:\n\n\ud83e\udde0 **\"The mind is like a garden.\"**\n\n- Every thought is a seed\n- Every feeling is a sprout\n- Every action is a fruit\n\nSome seeds grow into flowers \u2014 joy, courage, kindness.\n\nSome seeds grow into weeds \u2014 anger, fear, confusion.\n\nIn Class 5, you are old enough to notice what grows inside your mind.\n\nLearning to take care of your \"mind garden\" is a powerful skill for life.\n\nLet us begin with a story that shows how thoughts shape our day."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf31 Story: The Two Seeds Inside Arnav's Mind",
+            "content": "# Story: The Two Seeds Inside Arnav's Mind\n\nArnav woke up late one morning.\n\nHe rushed through brushing, skipped breakfast, and left his room messy.\n\nBefore entering school, two tiny seeds popped up in his mind:\n\n\ud83c\udf3f **Seed 1 (Good Thought):**\n\n**\"I can still make today a good day.\"**\n\n\ud83c\udf11 **Seed 2 (Worry Thought):**\n\n**\"Everything is going wrong. I'll mess up again.\"**\n\nDuring assembly:\n\nWhen the teacher asked a question,\n\n\ud83c\udf11 the worry seed whispered: **\"Don't try. You'll be wrong.\"**\n\nBut the other seed gently said,\n\n\ud83c\udf3f **\"Give it a try. You know this.\"**\n\nArnav listened to the good seed.\n\nHe raised his hand and answered correctly.\n\nSuddenly the worry seed grew smaller.\n\nThroughout the day:\n\n- He helped a friend with maths \ud83c\udf3f\n- He apologised when he accidentally pushed someone \ud83c\udf3f\n- He cleaned his desk during lunch \ud83c\udf3f\n\nBy evening, his mind garden had more flowers than weeds.\n\nArnav realised something important:\n\n**\"The seed I water is the seed that grows.\"**\n\n*Image suggestion: Child with thought bubbles showing good and worry thoughts, garden with flowers and weeds.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Yoga\u2013Manas\u2013\u015a\u0101stra",
+            "content": "# Big Concepts: Yoga\u2013Manas\u2013\u015a\u0101stra\n\n## 1. Thoughts Are Seeds\n\nA thought is tiny, but it grows into:\n\n- A feeling\n- A mood\n- A habit\n- A behaviour\n\n*Image suggestion: Seed \u2192 sprout \u2192 plant \u2192 fruit diagram.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects with Class 5 EVS \u2014 growth cycles & habits.\n\n## 2. Sattva, Rajas & Tamas \u2014 As Mind-Garden Qualities\n\nAt Class 5 level, we introduce these gently:\n\n### Sattva (clarity):\n\nThoughts that feel light, honest, peaceful\n\n(flowers)\n\n### Rajas (restlessness):\n\nThoughts that feel busy, excited, distracted\n\n(fast-growing vines)\n\n### Tamas (dullness):\n\nThoughts that feel heavy, lazy, confused\n\n(weeds)\n\nEvery child experiences all three \u2014 they are natural, not \"good or bad.\"\n\nThe goal is balance.\n\n*Image suggestion: Three sections showing flowers (sattva), vines (rajas), weeds (tamas).*\n\n## 3. The Power of Self-Talk\n\nWhat we say to ourselves shapes our mind-garden:\n\n\ud83c\udf3f **\"I can try again.\"**\n\n\ud83c\udf3f **\"Let me take a deep breath.\"**\n\n\ud83c\udf3f **\"I made a mistake, but I can correct it.\"**\n\nThese are sattvic thoughts.\n\n*Image suggestion: Child with thought bubbles \u2014 \"Calm,\" \"Try again,\" \"Focus.\"*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLinks to Class 5 Health & Wellness \u2014 emotional regulation."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf38 Activity: Grow Your Mind Garden (Worksheet/Notebook)",
+            "content": "# Activity: Grow Your Mind Garden (Worksheet/Notebook)\n\n**Instructions:**\n\nStudents draw a simple garden:\n\n### \ud83c\udf3c Flowers = Helpful Thoughts\n\n**Examples:**\n\n- \"I can improve.\"\n- \"I will listen carefully.\"\n- \"I choose kindness.\"\n\n### \ud83c\udf3f Vines = Excited Thoughts\n\n**Examples:**\n\n- \"I want to do everything at once!\"\n- \"I am too restless to sit.\"\n\n### \ud83c\udf11 Weeds = Unhelpful Thoughts\n\n**Examples:**\n\n- \"I'm not good at anything.\"\n- \"Why even try?\"\n\n**Task:**\n\nChildren write 3 thoughts from each category from their own experience last week.\n\n*Image suggestion: Garden with flowers, vines, weeds.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nEncourages emotional literacy (NEP Life Skills)."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ002_2_2",
+            "questions": [
+              {
+                "id": "Q1_2_2",
+                "question": "In the story, which thought helped Arnav have a better day?",
+                "options": [
+                  "\"Everything will go wrong.\"",
+                  "\"I can still make today a good day.\"",
+                  "\"I should skip school.\""
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_2_2",
+                "question": "Sattva means:",
+                "options": [
+                  "Restlessness",
+                  "Clarity and peace",
+                  "Laziness"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_2_2",
+                "question": "\"Weeds\" in the mind-garden represent:",
+                "options": [
+                  "Helpful thoughts",
+                  "Natural but unhelpful thoughts",
+                  "Exercise routines"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q4_2_2",
+                "question": "A helpful self-talk example is:",
+                "options": [
+                  "\"I can try again.\"",
+                  "\"I won't even try.\"",
+                  "\"I'm too bored.\""
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q5_2_2",
+                "question": "Thoughts grow into:",
+                "options": [
+                  "Furniture",
+                  "Feelings and habits",
+                  "Plants only"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN002_2_2",
+          "title": "2-Day Reflection: Which Seeds Did I Water?",
+          "description": "For two days, students write:\n\n- One flower thought they used\n- One vine thought they noticed\n- One weed thought they want to replace\n- A short sentence on what they would like to \"grow\" next week\n\nUpload a clear photo of the notes.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "The mind is like a garden filled with different kinds of thoughts.",
+            "Sattva, rajas, and tamas are natural qualities of the mind.",
+            "Thoughts grow into feelings, moods, and habits.",
+            "We can choose which thoughts to \"water.\"",
+            "Positive self-talk helps create a peaceful and focused mind.",
+            "\"A wise gardener notices every seed, and chooses which ones to help grow.\""
+          ]
+        }
+      },
+      {
+        "id": "f14c2505-9145-49aa-a53a-957ddb928e3b",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-29T21:58:08Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      }
+    ],
+    "COURSE003": [
+      {
+        "id": "8a440bed-9231-4a63-9b59-2116d4360b17",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      },
+      {
+        "id": "MOD003_1",
+        "title": "Ga\u1e47ita\u2013\u015a\u0101stra \u2014 Patterns Everywhere: Mandalas, Kolams & Geometry",
+        "order": 1,
+        "subModule": "3.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Pattern Detectives!",
+            "content": "# Hello Pattern Detectives!\n\nToday we explore something magical about mathematics \u2014 it is not only found in textbooks, but in art, nature, architecture, and even in daily life.\n\nAncient Indian mathematicians observed shapes and rhythms everywhere and expressed them through:\n\n\ud83c\udfa8 **Mandalas** (circular geometric patterns)\n\n\ud83c\udf38 **Kolams/Rangolis** (symmetric designs drawn daily)\n\n\ud83d\udd3a **Simple geometric forms** (triangles, circles, grids)\n\nThese patterns were not drawn just for decoration \u2014 they were expressions of:\n\n\u2728 **order**\n\n\u2728 **harmony**\n\n\u2728 **balance**\n\nBy learning to see patterns, we learn to think like mathematicians \u2014 calm, precise, and creative.\n\nLet's start with a story about a grandmother who taught math without ever opening a book!"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf3c Story: The Circle in Grandmother's Courtyard",
+            "content": "# Story: The Circle in Grandmother's Courtyard\n\nEvery morning, Meera watched her grandmother draw a beautiful kolam outside the house.\n\nIt always began the same way:\n\n1. 1 dot\n2. then a circle of 4 dots\n3. then 8\n4. then 12\n5. increasing outward like ripples in a pond.\n\nOne day Meera asked,\n\n**\"Paati, how do you always make it so perfect?\"**\n\nGrandmother smiled,\n\n**\"The secret is simple \u2014 follow the pattern.\"**\n\nShe explained:\n\n- Each dot must be equally spaced\n- Each curve must connect dots gently\n- Each loop must mirror another loop opposite it\n- The whole kolam should look balanced from all sides\n\nMeera realised \u2014 her grandmother was doing geometry!\n\nTriangles, squares, circles, and grids appeared without rulers.\n\nCurves repeated with symmetry.\n\nPatterns grew step by step.\n\nThat evening Meera told her mother,\n\n**\"Paati doesn't just draw kolams\u2026 she teaches math with rice flour!\"**\n\nHer mother smiled,\n\n**\"In our culture, knowledge often hides inside everyday beauty.\"**\n\n*Image suggestion: Grandmother drawing kolam, geometric patterns emerging.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Ga\u1e47ita\u2013\u015a\u0101stra",
+            "content": "# Big Concepts: Ga\u1e47ita\u2013\u015a\u0101stra\n\n## 1. Patterns = Order + Repetition + Balance\n\nPatterns appear when something repeats with a purpose:\n\n- shapes\n- colours\n- lines\n- dots\n\nAncient Indian designs used patterns to represent harmony in the universe.\n\n*Image suggestion: Simple kolam grid with symmetry.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLinks to Class 5 Math \u2014 \"Patterns,\" \"Symmetry.\"\n\n## 2. Symmetry (Sama-chakra)\n\nSymmetry means both sides match.\n\n**For example:**\n\nIf you fold a butterfly picture in the middle, both wings look the same.\n\nMany mandalas and kolams show **radial symmetry** \u2014 repeating around a centre.\n\n*Image suggestion: Mandala with rotational symmetry.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nSupports Class 5 Math \u2014 \"Line symmetry,\" \"Rotational symmetry.\"\n\n## 3. Geometry in Everyday Art\n\nMandalas and kolams use:\n\n- **Circles** (for wholeness)\n- **Triangles** (for stability)\n- **Squares** (for order)\n- **Dots** (for starting points)\n- **Grids** (for planning)\n\nIndian mathematicians used these forms to explore early geometry long before modern tools.\n\n*Image suggestion: Various geometric shapes used in kolams and mandalas.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udfa8 Activity: Create Your Own Symmetry Pattern",
+            "content": "# Activity: Create Your Own Symmetry Pattern (Compass/Freehand)\n\n**Instructions:**\n\nStudents will:\n\n1. Draw a circle in the centre (with a compass or a round object).\n2. Draw 4, 6, or 8 equal sections like slices of a pizza.\n3. Create repeating shapes in each slice:\n   - triangles\n   - curves\n   - petals\n   - dots\n4. Colour with light, repeating tones.\n\n**Discussion:**\n\n- \"Which parts of your pattern repeat?\"\n- \"How many lines of symmetry does your design have?\"\n- \"What makes a pattern feel balanced?\"\n\n*Image suggestion: Simple mandala template divided into equal sectors.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds visual reasoning and spatial awareness."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_1",
+            "questions": [
+              {
+                "id": "Q1_3_1",
+                "question": "Kolams and mandalas are connected to mathematics because they:",
+                "options": [
+                  "Use only bright colours",
+                  "Contain repeated and symmetrical patterns",
+                  "Are drawn on the floor"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_3_1",
+                "question": "Symmetry means:",
+                "options": [
+                  "Both sides match or mirror each other",
+                  "Only colours repeat",
+                  "Shapes change randomly"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q3_3_1",
+                "question": "A pattern is formed when:",
+                "options": [
+                  "We do something once",
+                  "Something repeats in an organised way",
+                  "Shapes are drawn without thinking"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q4_3_1",
+                "question": "Which shape is often used as the centre of a mandala?",
+                "options": [
+                  "Triangle",
+                  "Circle",
+                  "Hexagon"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q5_3_1",
+                "question": "Meera realised her grandmother was doing geometry because she:",
+                "options": [
+                  "Used rice flour",
+                  "Drew designs with symmetry and spacing",
+                  "Drew animals"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_1",
+          "title": "Draw & Upload: \"My Kolam with Hidden Shapes\"",
+          "description": "Students create a small kolam design using:\n\n- dots\n- curves\n- triangles\n- lines\n\nThey must mark:\n\n- 2 lines of symmetry\n- 3 repeating shapes\n\nUpload a clear photo of the finished design.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Mathematics lives in nature, art, and cultural traditions.",
+            "Patterns are made of repetition, symmetry, and balance.",
+            "Kolams and mandalas are examples of geometric art.",
+            "Geometry shapes like circles, triangles, and grids create beautiful designs.",
+            "Ancient Indians used everyday art to express mathematical ideas.",
+            "\"When we train our eyes to see patterns, we begin to think like mathematicians.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD003_2",
+        "title": "Jyoti\u1e63a\u2013Ga\u1e47ita \u2014 The Sky Clock: Shadow, Time & Directions",
+        "order": 2,
+        "subModule": "3.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Sky-Watchers!",
+            "content": "# Hello Sky-Watchers!\n\nToday, we learn how ancient India measured time long before clocks, watches, or mobile phones existed.\n\nOur ancestors used:\n\n- the \u2728 **Sun**,\n- the \ud83c\udf13 **movement of shadows**, and\n- the \ud83e\udded **four directions**\n\nto understand time and space with surprising accuracy.\n\nThis science is called **Jyoti\u1e63a\u2013Ga\u1e47ita** \u2014 the mathematics of the sky.\n\n**Did you know?**\n\nYour own shadow is like a natural clock hand.\n\nIt moves slowly across the ground, telling us:\n\n- where the sun is,\n- what direction we're facing,\n- and what time of day it might be.\n\nLet's explore how the sky becomes a giant classroom \u2014 if we learn to read it."
+          },
+          {
+            "type": "text",
+            "title": "\u2600\ufe0f Story: The Day Maya Followed Her Shadow",
+            "content": "# Story: The Day Maya Followed Her Shadow\n\nOne morning, Maya's class was taken outside for a special activity.\n\nTheir teacher drew a small circle on the ground and told everyone:\n\n**\"Stand here and look at your shadow.\"**\n\nIn the morning, Maya's shadow stretched long across the field, pointing towards the West.\n\nAfter lunch, her shadow had shrunk and moved towards the East.\n\nBy late afternoon, it grew long again \u2014 but in the East.\n\nMaya was amazed.\n\nHer teacher explained:\n\n**\"The sun seems to move across the sky from East to West.\n\nYour shadow always points opposite to the sun.\"**\n\nMaya looked up and said,\n\n**\"So the sky is like a giant clock\u2026 and the sun is the hour hand!\"**\n\nHer teacher smiled:\n\n**\"That is exactly how ancient Indians measured time \u2014 using shadows.\"**\n\n*Image suggestion: Child observing shadow at different times of day, sun position diagram.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Jyoti\u1e63a\u2013Ga\u1e47ita",
+            "content": "# Big Concepts: Jyoti\u1e63a\u2013Ga\u1e47ita\n\n## 1. Shadow as a Natural Clock\n\nWhen the Sun is in the:\n\n- **East (morning):** shadow points West, long\n- **South (midday):** shadow becomes short\n- **West (evening):** shadow points East, long again\n\nThe changing shadow gives clues about:\n\n- time of day\n- direction\n- Sun's position\n\n*Image suggestion: Three stick-figure shadows at morning, noon, evening.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects to Class 5 Science \u2014 \"Earth's Rotation.\"\n\n## 2. Directions and the Sun's Journey\n\nIn the Indian tradition:\n\n- **East (Purva):** sunrise\n- **South (Dakshina):** sun at highest point\n- **West (Paschima):** sunset\n- **North (Uttara):** coolest, shadow-based orientation at night\n\nThis helped farmers, travellers, sailors, and students navigate without any instruments.\n\n*Image suggestion: Compass showing sun's path across the sky.*\n\n## 3. Early Indian Timekeeping\n\nBefore mechanical clocks, people used:\n\n- **Gnomons** (simple shadow sticks)\n- **Water clocks** (ghati-yantra)\n- **Sun-based measurements**\n\nA sun-shadow stick is called a **\u015ba\u1e45ku**, and using it was part of ancient mathematical training.\n\n*Image suggestion: Simple stick on ground with shadow line.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nSupports \"Observation & Measurement Skills.\""
+          },
+          {
+            "type": "text",
+            "title": "\u2600\ufe0f Activity: Build Your Own Shadow Clock",
+            "content": "# Activity: Build Your Own Shadow Clock\n\n**Instructions:**\n\nStudents will:\n\n1. Place a straight stick (pencil/dowel) vertically in soft ground.\n2. Mark where the shadow lands at three different times:\n   - morning\n   - noon\n   - late afternoon\n3. Observe:\n   - The direction of each shadow\n   - The length of each shadow\n   - How the shadow \"moves\" during the day\n\n**Discussion:**\n\n- \"Which time had the shortest shadow?\"\n- \"How did the direction change?\"\n- \"Why does the shadow always point opposite to the sun?\"\n\n*Image suggestion: Stick with shadow marks labelled A (morning), B (noon), C (evening).*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds observation and measurement skills."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_2",
+            "questions": [
+              {
+                "id": "Q1_3_2",
+                "question": "Maya's shadow pointed West in the morning because:",
+                "options": [
+                  "The sun was in the South",
+                  "The sun was in the East",
+                  "The sun was behind her at night"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_3_2",
+                "question": "At noon, the shadow is:",
+                "options": [
+                  "Longest",
+                  "Shortest",
+                  "Disappears completely"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_3_2",
+                "question": "A shadow clock works because:",
+                "options": [
+                  "Clouds move fast",
+                  "The sun appears to move across the sky",
+                  "The wind changes direction"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q4_3_2",
+                "question": "Which direction is linked with sunset?",
+                "options": [
+                  "East",
+                  "West",
+                  "South"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q5_3_2",
+                "question": "Ancient Indians measured time using:",
+                "options": [
+                  "Mobile phones",
+                  "Shadow sticks and water clocks",
+                  "Alarms"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_2",
+          "title": "Shadow Observation Chart",
+          "description": "Students draw a simple chart with:\n\n- Time of observation\n- Direction of shadow\n- Length of shadow (long/medium/short)\n- A short sentence describing what they noticed\n\nUpload a clear photo of the completed chart.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Ancient Indians used the Sun and shadows to measure time.",
+            "Shadows change length and direction as the sun moves across the sky.",
+            "Morning shadows are long and point West; evening shadows are long and point East.",
+            "Noon shadows are the shortest.",
+            "Directions \u2014 East, West, North, South \u2014 can be understood through observing the sun.",
+            "\"The sky is a giant classroom. When we look up, nature becomes our teacher.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD003_3",
+        "title": "Kr\u0325\u1e63i\u2013V\u1e5bk\u1e63a\u2013\u015a\u0101stra \u2014 Soil Story: Layers, Texture & Living Soil",
+        "order": 3,
+        "subModule": "3.3",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Young Earth Scientists!",
+            "content": "# Hello Young Earth Scientists!\n\nToday we explore something we often walk on, play on, and grow food in\u2014\n\nbut rarely think about:\n\n\ud83c\udf0d **Soil \u2014 the living skin of the Earth!**\n\nIn Indian agricultural knowledge (Kr\u0325\u1e63i\u2013\u015a\u0101stra), soil is not seen as \"dirt.\"\n\nIt is described as something:\n\n- **alive**\n- **nurturing**\n- **layered**\n- **full of tiny ecosystems**\n\nAncient farmers studied soil just as carefully as modern scientists.\n\nThey observed:\n\n\u2728 **colour**\n\n\u2728 **smell**\n\n\u2728 **moisture**\n\n\u2728 **texture**\n\n\u2728 **what grows well in each soil**\n\nLet's begin by meeting a curious character named \"Lal Mati\"\u2014Red Soil himself!"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf3e Story: The Three Friends in the Field",
+            "content": "# Story: The Three Friends in the Field\n\nIn the village of Bhoomi-van lived three friends:\n\n- **Lal Mati** (Red Soil)\n- **Kaali Mati** (Black Soil)\n- **Paali Mati** (Sandy Soil)\n\n\ud83c\udf0b **Lal Mati**\n\nStrong and gritty.\n\nLoved growing peanuts and groundnuts.\n\nHe said proudly,\n\n**\"I may be tough, but I give crops strong roots!\"**\n\n\ud83c\udf11 **Kaali Mati**\n\nSoft, deep, and fertile.\n\nPerfect for cotton, sugarcane, and wheat.\n\nHe said with a smile,\n\n**\"I hold water like a sponge. Plants love staying with me.\"**\n\n\ud83c\udfdc\ufe0f **Paali Mati**\n\nLight and loose.\n\nFound near rivers and beaches.\n\nShe said cheerfully,\n\n**\"I drain water fast, so vegetables grow quickly here.\"**\n\nOne day a young farmer asked,\n\n**\"Who is the best soil among you?\"**\n\nAll three replied together,\n\n**\"We are all best\u2014for the right plants!\"**\n\nThe farmer realised soil isn't \"good or bad.\"\n\nEach type has strengths when matched with the right seeds.\n\n*Image suggestion: Three different soil types with their characteristic crops.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Kr\u0325\u1e63i\u2013V\u1e5bk\u1e63a\u2013\u015a\u0101stra",
+            "content": "# Big Concepts: Kr\u0325\u1e63i\u2013V\u1e5bk\u1e63a\u2013\u015a\u0101stra\n\n## 1. Soil Has Layers\n\nJust like cake has layers, soil does too:\n\n### Topsoil (A Layer)\n\n- Dark, rich, full of nutrients\n- Where most roots grow\n\n### Subsoil (B Layer)\n\n- Harder, less organic matter\n- Stores minerals\n\n### Parent Rock (C Layer)\n\n- Solid or broken rock\n- Soil forms from this over thousands of years\n\n*Image suggestion: Soil profile diagram showing layers.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects to Class 5 EVS \u2014 \"Soil and Rocks.\"\n\n## 2. Soil Has Texture\n\nTexture = how soil feels.\n\n- **Sandy Soil:** rough, loose\n- **Clay Soil:** sticky, holds water\n- **Loamy Soil:** perfect mix of sand + clay + organic matter (best for most plants)\n\nThis is why farmers choose soil based on crop needs.\n\n*Image suggestion: Three soil types with texture descriptions.*\n\n## 3. Soil Is Alive!\n\nHealthy soil is full of life:\n\n- earthworms\n- insects\n- fungi\n- friendly bacteria\n- plant roots\n\nThey help make soil fertile\u2014this is the idea behind Indian composting traditions.\n\n*Image suggestion: Cross-section of soil showing living organisms.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nSupports \"Microorganisms and soil health.\""
+          },
+          {
+            "type": "text",
+            "title": "\ud83e\udeb1 Activity: Explore Soil Texture (Classroom Mini-Experiment)",
+            "content": "# Activity: Explore Soil Texture (Classroom Mini-Experiment)\n\n**Instructions:**\n\nStudents collect small samples of soil from:\n\n- garden\n- roadside\n- park\n- potted plant\n\n**Steps:**\n\n1. Rub soil gently between fingers.\n2. Observe:\n   - Does it feel rough / smooth / sticky / powdery?\n3. Add a few drops of water.\n4. Try to roll it into a small ball.\n   - If it cracks \u2192 sandy\n   - If it stays smooth \u2192 clay\n   - If it stays firm but not sticky \u2192 loamy\n\n**Record in a table:**\n\n| Soil type | Texture | Colour | Best crops (from story/lesson) |\n|-----------|---------|--------|--------------------------------|\n|           |         |        |                                |\n\n*Image suggestion: Simple soil texture chart.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds observation and classification skills."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_3",
+            "questions": [
+              {
+                "id": "Q1_3_3",
+                "question": "The topmost soil layer, rich in nutrients, is called:",
+                "options": [
+                  "Parent rock",
+                  "Topsoil (A Layer)",
+                  "Hard layer"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_3_3",
+                "question": "Which soil holds the most water?",
+                "options": [
+                  "Sandy",
+                  "Clay",
+                  "Loamy"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_3_3",
+                "question": "Lal Mati (Red Soil) is best for:",
+                "options": [
+                  "Rice",
+                  "Peanuts",
+                  "Cotton"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q4_3_3",
+                "question": "Soil is considered \"alive\" because:",
+                "options": [
+                  "It can breathe",
+                  "It contains insects, worms, and friendly microbes",
+                  "It talks like humans"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q5_3_3",
+                "question": "The best soil for most plants is:",
+                "options": [
+                  "Sandy",
+                  "Clay",
+                  "Loamy"
+                ],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_3",
+          "title": "Draw a Soil Profile Diagram",
+          "description": "Students draw a vertical soil slice showing:\n\n- topsoil\n- subsoil\n- parent rock\n- roots and worms\n- labels and colours\n\nUpload a clear photo of the drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Soil is a living, layered, and dynamic part of Earth.",
+            "Different soils (red, black, sandy, loamy) support different crops.",
+            "Soil has layers: topsoil \u2192 subsoil \u2192 parent rock.",
+            "Texture affects water-holding and plant growth.",
+            "Healthy soil needs organic matter and small living organisms.",
+            "\"Just like people, every soil has its own strength \u2014 and its own perfect work to do.\""
+          ]
+        }
+      },
+      {
+        "id": "f14c2505-9145-49aa-a53a-957ddb928e3b",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-29T21:58:08Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      }
+    ],
+    "COURSE004": [
+      {
+        "id": "8a440bed-9231-4a63-9b59-2116d4360b17",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      },
+      {
+        "id": "MOD004_1",
+        "title": "N\u0101\u1e6dya\u2013\u015a\u0101stra \u2014 Navarasa for Kids: Understanding 9 Emotions",
+        "order": 1,
+        "subModule": "4.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Expressive Learners!",
+            "content": "# Hello Expressive Learners!\n\nIn this module, we explore one of the most enchanting ideas from Bharata Muni's N\u0101\u1e6dya\u2013\u015a\u0101stra \u2014 the concept of Rasa.\n\n\ud83c\udfad **Rasa means \"flavour\" or \"essence of experience.\"**\n\nJust like food has flavours, stories and emotions have flavours too.\n\nThere are nine major emotions described in the N\u0101\u1e6dya\u2013\u015a\u0101stra.\n\nTogether, they are called **Navarasa** \u2014 the nine emotional worlds we all visit every day.\n\nIn Class 5, you are old enough to understand your feelings more clearly.\n\nSo today, we learn to identify, express, and respect these emotions \u2014 in ourselves and others.\n\nLet's begin with a short story set in a school theatre club."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udfad Story: The Day the Theatre Club Found Nine Colours",
+            "content": "# Story: The Day the Theatre Club Found Nine Colours\n\nThe Class 5 theatre club was preparing a short play.\n\nBut something felt incomplete \u2014 the actors were reading lines without emotion.\n\nTheir teacher, Ms. Radhika, brought a colourful box to class.\n\n**\"Inside this box,\"** she said, **\"are nine colours of human experience.\"**\n\nShe pulled out nine small cards, each with a symbol.\n\nShe handed one card to each student:\n\n\u2764\ufe0f **1. \u015a\u1e5b\u1e45g\u0101ra \u2014 Love, affection**\n\nGiven to Aarushi \u2014 she softened her voice and smiled warmly.\n\n\ud83d\ude04 **2. H\u0101sya \u2014 Joy, laughter**\n\nGiven to Riaan \u2014 who instantly made silly faces.\n\n\ud83d\ude31 **3. Bhay\u0101naka \u2014 Fear**\n\nGiven to Mehul \u2014 he widened his eyes and stepped back dramatically.\n\n\ud83d\ude21 **4. Raudra \u2014 Anger**\n\nGiven to Tara \u2014 she clenched her fists and frowned fiercely.\n\n\ud83d\ude22 **5. Karu\u1e47a \u2014 Sorrow**\n\nGiven to Noor \u2014 she lowered her eyes and spoke quietly.\n\n\ud83d\ude32 **6. Adbhuta \u2014 Wonder**\n\nGiven to Ishan \u2014 his eyebrows shot up in amazement.\n\n\ud83e\udd22 **7. B\u012bbhatsa \u2014 Disgust**\n\nGiven to Samar \u2014 he scrunched his nose in displeasure.\n\n\ud83d\udcaa **8. V\u012bra \u2014 Courage**\n\nGiven to Dhruv \u2014 he stood tall with confident eyes.\n\n\ud83c\udf3f **9. \u015a\u0101nta \u2014 Peace**\n\nGiven to Aanya \u2014 she breathed deeply and smiled calmly.\n\nSuddenly, the room transformed.\n\nThe play became alive, colourful, and powerful.\n\nMs. Radhika said,\n\n**\"These nine emotions live inside every one of us.\n\nUnderstanding them helps us understand the world.\"**\n\n*Image suggestion: Nine children showing different emotions, colourful cards.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: N\u0101\u1e6dya\u2013\u015a\u0101stra",
+            "content": "# Big Concepts: N\u0101\u1e6dya\u2013\u015a\u0101stra\n\n## 1. Navarasa \u2014 The Nine Emotional Worlds\n\nHere are the nine rasas with simple explanations for Class 5:\n\n| Rasa | Meaning | How It Feels |\n|------|---------|--------------|\n| \u015a\u1e5b\u1e45g\u0101ra | Love, affection | warmth, kindness |\n| H\u0101sya | Joy | laughter, fun |\n| Bhay\u0101naka | Fear | worry, alertness |\n| Raudra | Anger | heat, tension |\n| Karu\u1e47a | Sorrow | heaviness, tears |\n| Adbhuta | Wonder | surprise, curiosity |\n| B\u012bbhatsa | Disgust | \"yuck,\" rejection |\n| V\u012bra | Courage | strength, bravery |\n| \u015a\u0101nta | Peace | calmness, clarity |\n\nThese emotions appear in:\n\n- stories\n- movies\n- music\n- dance\n- daily life\n\n*Image suggestion: Nine small face icons each showing a rasa.*\n\n## 2. Emotions Are Natural\n\nThe N\u0101\u1e6dya\u2013\u015a\u0101stra teaches that no emotion is \"bad.\"\n\nEach has a purpose:\n\n- Fear protects\n- Anger sets boundaries\n- Joy connects\n- Sorrow teaches empathy\n- Courage strengthens\n- Peace heals\n\nLearning to recognise emotions is the first step in managing them.\n\n\ud83d\udccc **CBSE Connection Note:**\n\nSupports Life Skills Education \u2014 \"Emotional Awareness.\"\n\n## 3. Emotions Show on the Face and Body\n\nEach rasa has:\n\n- facial expression\n- body posture\n- tone of voice\n\nThis is why drama, dance, and storytelling teach emotional literacy.\n\n*Image suggestion: Children showing different body postures and expressions.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udfad Activity: Rasa Freeze Game",
+            "content": "# Activity: Rasa Freeze Game\n\n**Steps:**\n\n1. Teacher calls out a rasa (e.g., H\u0101sya!).\n2. Students freeze in a matching expression.\n3. Repeat with different rasas.\n4. Then choose a short line like:\n   - \"I found a treasure!\"\n   - \"Where were you?\"\n   - \"I can't believe it!\"\n5. Students speak the line in three different rasas.\n\n**Purpose:**\n\nStudents experience how emotion changes meaning, tone, and posture.\n\n*Image suggestion: Kids in \"freeze\" poses showing various emotions.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds confidence, expression, communication."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_1",
+            "questions": [
+              {
+                "id": "Q1_4_1",
+                "question": "Adbhuta means:",
+                "options": [
+                  "Anger",
+                  "Disgust",
+                  "Wonder or amazement"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q2_4_1",
+                "question": "When a student stands tall with brave eyes, they are showing:",
+                "options": [
+                  "Karu\u1e47a",
+                  "V\u012bra",
+                  "\u015a\u0101nta"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_4_1",
+                "question": "Which emotion helps us understand others' pain?",
+                "options": [
+                  "H\u0101sya",
+                  "Karu\u1e47a",
+                  "Raudra"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q4_4_1",
+                "question": "The N\u0101\u1e6dya\u2013\u015a\u0101stra describes emotions as:",
+                "options": [
+                  "Food flavours",
+                  "Natural expressions of human experience",
+                  "Bad habits"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q5_4_1",
+                "question": "If someone scrunches their nose and says \"Ew!\", which rasa is it?",
+                "options": [
+                  "B\u012bbhatsa",
+                  "Bhay\u0101naka",
+                  "\u015a\u1e5b\u1e45g\u0101ra"
+                ],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_1",
+          "title": "Draw & Label: \"My Rasa Wheel\"",
+          "description": "Students draw a circle divided into nine slices like a pizza.\n\nIn each slice they write:\n\n- rasa name\n- a small icon/emotion face\n- one example from real life\n  (e.g., \"V\u012bra \u2014 speaking in front of class\")\n\nUpload a photo of the completed wheel.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "The N\u0101\u1e6dya\u2013\u015a\u0101stra explains nine major emotions called Navarasa.",
+            "Every human feels all nine emotions \u2014 they are natural and necessary.",
+            "Each rasa has a facial expression, posture, and tone.",
+            "Understanding emotions builds empathy, confidence, and communication skills.",
+            "Art forms like dance and drama teach emotional intelligence.",
+            "\"When you learn to recognise your emotions, you learn to understand yourself.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD004_2",
+        "title": "G\u0101ndharva\u2013Vidy\u0101 \u2014 Journey of a Raga: Mood & Time",
+        "order": 2,
+        "subModule": "4.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Melody Explorers!",
+            "content": "# Hello Melody Explorers!\n\nIn this module, we step into the musical world of G\u0101ndharva\u2013Vidy\u0101 \u2014 the ancient Indian knowledge tradition of music and sound.\n\nIn Indian music:\n\n- Notes are alive,\n- Melodies have moods,\n- And time of day shapes the character of a raga.\n\nYou may have heard songs that make you feel calm, joyful, energetic, or thoughtful.\n\nThis is because music carries **rasa** \u2014 emotional flavour \u2014 just like stories do.\n\nToday, we learn how Indian ragas create moods and why certain ragas are sung in the morning, evening, or night.\n\nLet's begin with a story about three friends who listened to the same tune but felt very different things!"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udfb6 Story: The Tune That Changed With Time",
+            "content": "# Story: The Tune That Changed With Time\n\nOne day, three classmates \u2014 Rhea, Kabir, and Anaya \u2014 attended a school music workshop.\n\nThe teacher played a soft, gentle tune on the flute.\n\nRhea whispered,\n\n**\"This feels like morning sunshine\u2026 peaceful and bright.\"**\n\nLater that afternoon, the teacher played the same tune again.\n\nBut this time Kabir said,\n\n**\"It feels different now \u2014 like a calm evening.\"**\n\nAt night, the tune was played once more in the auditorium.\n\nAnaya said,\n\n**\"Now it feels quiet and dreamy\u2026 like the sky before sleep.\"**\n\nTheir teacher smiled:\n\n**\"Music changes with time because we change with time.\n\nA raga meets the mind differently in the morning, afternoon, and night.\"**\n\nThis is the magic of Indian ragas.\n\n*Image suggestion: Three children listening to music at different times of day, musical notes flowing.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: G\u0101ndharva\u2013Vidy\u0101",
+            "content": "# Big Concepts: G\u0101ndharva\u2013Vidy\u0101\n\n## 1. What Is a Raga?\n\nA raga is not just a tune.\n\nIt is a set of musical rules + a mood + a time of day.\n\nA raga includes:\n\n- specific notes (swaras)\n- a way to rise and fall\n- a mood (rasa)\n- a recommended time to be sung\n\n**Examples:**\n\n- Morning ragas feel fresh and peaceful\n- Evening ragas feel calm and reflective\n- Night ragas feel deep and soothing\n\n*Image suggestion: Musical notes arranged in patterns, clock showing different times.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects to Class 5 Art Education \u2014 \"Listening and responding to music.\"\n\n## 2. Mood in Music (Rasa & Sound)\n\nRagas create different feelings:\n\n- Happy / bright \u2192 H\u0101sya\n- Calm / peaceful \u2192 \u015a\u0101nta\n- Brave / strong \u2192 V\u012bra\n- Mysterious / deep \u2192 Adbhuta\n\nJust like colours in a painting, notes in a raga create emotional colours in the mind.\n\n*Image suggestion: A colour wheel showing emotions + musical notes.*\n\n## 3. Time and Music (Samaya R\u012bti)\n\nIndian music links sound with nature's rhythms.\n\n- Morning air is cool \u2192 soft notes feel clearer\n- Afternoon sun is warm \u2192 stronger notes feel energising\n- Evening light is gentle \u2192 smoother notes feel calming\n- Night is quiet \u2192 deep notes feel meditative\n\nThis is why ragas are called \"living melodies.\"\n\n*Image suggestion: Sun path across sky with different ragas for each time.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udfa7 Activity: Mood\u2013Music Listening Experiment",
+            "content": "# Activity: Mood\u2013Music Listening Experiment\n\n**Instructions:**\n\nTeacher plays three short instrumental clips\n\n(e.g., flute, sitar, violin \u2014 no lyrics).\n\nStudents write:\n\n1. \"This sounds like\u2026 morning / afternoon / evening.\"\n2. Emotion felt: joy, peace, wonder, courage, etc.\n3. Draw one small symbol:\n   - \u2600\ufe0f morning\n   - \ud83c\udf07 evening\n   - \ud83c\udf19 night\n\n**Discussion:**\n\n- Did everyone feel the same emotion?\n- Why did some students feel something different?\n- How does music \"paint\" emotions?\n\n*Image suggestion: Three symbols (sunrise, sunset, moon) with music notes.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds observational and listening skills."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_2",
+            "questions": [
+              {
+                "id": "Q1_4_2",
+                "question": "A raga is:",
+                "options": [
+                  "A random tune",
+                  "A melody with rules, mood, and time",
+                  "A musical instrument"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_4_2",
+                "question": "Morning ragas often feel:",
+                "options": [
+                  "Heavy",
+                  "Peaceful and fresh",
+                  "Scary"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_4_2",
+                "question": "Why does a tune sound different at different times of day?",
+                "options": [
+                  "Our mind and environment change",
+                  "The instrument changes",
+                  "The notes disappear at night"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q4_4_2",
+                "question": "Music creates emotions because:",
+                "options": [
+                  "Notes can express feelings",
+                  "Music controls the weather",
+                  "Music tells jokes"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q5_4_2",
+                "question": "Evening ragas are usually:",
+                "options": [
+                  "soft and calming",
+                  "too loud",
+                  "only for festivals"
+                ],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_2",
+          "title": "Draw a \"Mood Landscape\" for Music",
+          "description": "Students choose one music clip (from class or their home).\n\nThey listen quietly and draw:\n\n- colours\n- shapes\n- a scene or landscape\n\nthat matches the emotion of the music.\n\nUpload a clear photo of the drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "G\u0101ndharva\u2013Vidy\u0101 is the ancient Indian science of music.",
+            "A raga is a melody with rules, mood, and a time to be sung.",
+            "Music can express emotions like joy, peace, courage, or wonder.",
+            "The same tune feels different at morning, afternoon, and night.",
+            "Listening to ragas helps build emotional sensitivity and appreciation of sound.",
+            "\"Music is a journey. Each raga is a different path through the landscape of the mind.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD004_3",
+        "title": "\u015ailpa\u2013\u015a\u0101stra \u2014 Temple Animals: Simha, Hamsa, Nandi",
+        "order": 3,
+        "subModule": "4.3",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Young Art Explorers!",
+            "content": "# Hello Young Art Explorers!\n\nIn this module, we step into the world of \u015ailpa\u2013\u015a\u0101stra, the ancient science of art, sculpture, and design.\n\nHave you ever noticed that old temples are full of animals carved in stone?\n\nNot just for decoration \u2014\n\nthese animals hold deep meanings, values, and stories.\n\nToday, we discover three special temple animals:\n\n\ud83e\udd81 **Simha** \u2014 the lion of courage\n\n\ud83e\udda2 **Hamsa** \u2014 the swan of purity and wisdom\n\n\ud83d\udc02 **Nandi** \u2014 the bull of patience and strength\n\nEach of them teaches us something about how to live with confidence, clarity, and calmness.\n\nLet's begin with a story of a curious girl who visited an ancient temple."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udfdb\ufe0f Story: Tanvi and the Three Guardians",
+            "content": "# Story: Tanvi and the Three Guardians\n\nTanvi loved exploring old temples.\n\nOne winter morning, she visited an ancient stone temple with her grandfather.\n\nAs they entered the courtyard, Tanvi noticed three statues:\n\n\ud83e\udd81 **1. Simha \u2014 The Lion**\n\nStanding tall at the entrance\n\nIts eyes wide\n\nIts mouth open in a protective roar\n\n**\"Why a lion?\"** she asked.\n\nHer grandfather replied,\n\n**\"Simha guards the temple. He teaches us fearlessness and courage to face challenges.\"**\n\n\ud83e\udda2 **2. Hamsa \u2014 The Swan**\n\nCarved gracefully on a pillar\n\nIts long neck curved elegantly\n\n**\"What does a swan teach?\"** Tanvi wondered.\n\n**\"Hamsa symbolises purity,\"** her grandfather said.\n\n**\"It reminds us to choose what is right and leave behind what is harmful \u2014\n\njust as a swan is said to separate milk from water.\"**\n\nTanvi whispered, **\"So Hamsa teaches wisdom.\"**\n\n\ud83d\udc02 **3. Nandi \u2014 The Bull**\n\nCalm, strong, seated perfectly still\n\nFacing the main shrine\n\n**\"And this peaceful one?\"** Tanvi asked.\n\n**\"Nandi represents patience, devotion, and steady strength.\n\nHe never rushes, never shows anger \u2014 he waits with faith.\"**\n\nTanvi looked at all three animals again.\n\n**\"It's like they are silent teachers,\"** she said.\n\nHer grandfather nodded:\n\n**\"Exactly. Temples teach through stories carved in stone.\"**\n\n*Image suggestion: Temple courtyard with three animal sculptures, child observing them.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: \u015ailpa\u2013\u015a\u0101stra",
+            "content": "# Big Concepts: \u015ailpa\u2013\u015a\u0101stra\n\n## 1. Art in Ancient India Has Meaning\n\nTemple sculptures express:\n\n- values\n- emotions\n- wisdom\n- natural forces\n- qualities of good living\n\nThey are not random decorations.\n\n*Image suggestion: Various temple sculptures showing different expressions.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLinks with Class 5 Art & Culture \u2014 \"Symbols in heritage sites.\"\n\n## 2. The Three Animals and Their Symbolism\n\n### \ud83e\udd81 Simha (Lion) \u2014 Courage & Protection\n\n- Found at entrances\n- Guards the temple\n- Symbolises strength of character\n- Teaches: **\"Face difficulties with courage.\"**\n\n*Image suggestion: Lion statue at temple entrance.*\n\n### \ud83e\udda2 Hamsa (Swan) \u2014 Purity & Wise Choice\n\n- Linked with Sarasvati (goddess of knowledge)\n- Represents clarity, intelligence, and discrimination\n- Teaches: **\"Choose what is good for your mind.\"**\n\n*Image suggestion: Swan carving on pillar.*\n\n### \ud83d\udc02 Nandi (Sacred Bull) \u2014 Patience & Devotion\n\n- Companion of Lord Shiva\n- Always calm and steady\n- Symbolises trust and faith\n- Teaches: **\"Act with patience and stay committed.\"**\n\n*Image suggestion: Nandi statue facing shrine.*\n\n## 3. Why Temples Use Animal Motifs\n\nAncient artists believed:\n\n- Animals express qualities humans must learn\n- Children understand stories better through animals\n- Sculpture can teach silently\n\n*Image suggestion: Three coloured icons of lion, swan, bull.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udfa8 Activity: Create a \"Temple Guardian Badge\"",
+            "content": "# Activity: Create a \"Temple Guardian Badge\"\n\n**Instructions:**\n\nStudents choose one animal \u2014 Simha, Hamsa, or Nandi \u2014 and design a badge.\n\nThe badge must include:\n\n1. the animal\n2. one word (courage / purity / patience)\n3. a symbol (lotus, shield, light, etc.)\n4. a short motto (e.g., \"Stay Brave\", \"Choose Wisely\", \"Be Steady\")\n\n*Image suggestion: Circular badge template.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nSupports creativity and cultural understanding."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_3",
+            "questions": [
+              {
+                "id": "Q1_4_3",
+                "question": "Simha is placed at temple entrances because it represents:",
+                "options": [
+                  "laziness",
+                  "courage and protection",
+                  "dancing"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_4_3",
+                "question": "Hamsa teaches us:",
+                "options": [
+                  "How to roar",
+                  "Purity and wise choice",
+                  "Running fast"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_4_3",
+                "question": "Which animal symbolises patience and devotion?",
+                "options": [
+                  "Simha",
+                  "Hamsa",
+                  "Nandi"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q4_4_3",
+                "question": "Why did ancient artists carve animals in temples?",
+                "options": [
+                  "To fill empty space",
+                  "To scare children",
+                  "To teach values through symbols"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q5_4_3",
+                "question": "Nandi's calm posture shows:",
+                "options": [
+                  "he is sleepy",
+                  "steady strength and faith",
+                  "he wants to run"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_3",
+          "title": "Illustrate: \"A Value I Need Right Now\"",
+          "description": "Students choose one animal based on the value they want to practise:\n\n- **Courage** \u2192 Simha\n- **Calmness/Purity** \u2192 Hamsa\n- **Patience/Devotion** \u2192 Nandi\n\nThey draw the animal and write:\n\n- Why they chose it\n- Where they will apply this value (school/home/activity/sports)\n\nUpload a clear photo of the drawing + writing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "\u015ailpa\u2013\u015a\u0101stra is the ancient science of art and sculpture in India.",
+            "Temple animals carry deep meanings and teach values.",
+            "Simha stands for courage and protection.",
+            "Hamsa stands for purity and wise choices.",
+            "Nandi stands for patience, devotion, and steady strength.",
+            "Ancient temples teach through symbols carved in stone.",
+            "\"When we look closely, every sculpture becomes a silent teacher.\""
+          ]
+        }
+      },
+      {
+        "id": "f14c2505-9145-49aa-a53a-957ddb928e3b",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-29T21:58:08Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      }
+    ],
+    "COURSE005": [
+      {
+        "id": "8a440bed-9231-4a63-9b59-2116d4360b17",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      },
+      {
+        "id": "MOD005_1",
+        "title": "Paur\u0101\u1e47ika Katha\u2013Parampar\u0101 \u2014 Tenali Rama: Clever Ways of Thinking",
+        "order": 1,
+        "subModule": "5.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Clever Thinkers!",
+            "content": "# Hello Clever Thinkers!\n\nToday we meet one of India's most loved characters \u2014 **Tenali Rama**, the witty poet from the court of King Krishnadevaraya.\n\nTenali Rama was known for:\n\n- lightning-fast thinking,\n- unusual solutions to difficult problems,\n- and using humour to reveal truth.\n\nHis stories are not just funny \u2014 they teach us:\n\n\u2728 **how to think differently,**\n\n\u2728 **how to stay calm under pressure,**\n\n\u2728 **and how to solve problems with a cool mind.**\n\nIn this module, we explore two classic Tenali Rama stories, each carrying a lesson on creativity and intelligence.\n\nLet's begin!"
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udcd8 Story 1: Tenali Rama and the Weight of Intelligence",
+            "content": "# Story 1: Tenali Rama and the Weight of Intelligence\n\nOne day, King Krishnadevaraya received a strange gift \u2014\n\na huge, beautiful mango from a neighbouring kingdom.\n\nThe king declared:\n\n**\"This mango is precious.\n\nIt will be given to the wisest minister.\"**\n\nAll the ministers began praising themselves loudly.\n\nBut Tenali Rama quietly weighed the mango on a balance scale.\n\nHe then wrote a note and placed it beside the fruit.\n\nWhen the king read the note, he burst out laughing:\n\n**\"Wisdom cannot be weighed,\n\nbut mangoes can.\n\nPlease give this mango to the person\n\nwho is least likely to argue about it.\"**\n\nEveryone understood the message:\n\n- Real wisdom is quiet\n- Loudness doesn't equal intelligence\n- Arguments don't prove wisdom\n\nThe king happily gave the mango to Tenali Rama \u2014 for his mango-level cleverness.\n\n*Image suggestion: Tenali weighing mango, balance scale, king laughing.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udcd8 Story 2: Tenali and the Greedy Priest",
+            "content": "# Story 2: Tenali and the Greedy Priest\n\nA priest in Vijayanagara claimed he could talk to the gods.\n\nHe told villagers,\n\n**\"Offer me gifts, and I will send your wishes straight to heaven.\"**\n\nPeople began giving him fruits, clothes, and money.\n\nWhen Tenali heard this, he came up with a plan.\n\nHe filled a basket with old sandals, broken pots, and worn-out cloth.\n\nHe placed it before the priest and said loudly,\n\n**\"These are my humble offerings.\n\nPlease tell the gods to return them with blessings.\"**\n\nThe priest stared in shock.\n\n**\"No! I cannot give the gods such junk!\"**\n\nTenali smiled:\n\n**\"Then why do you accept gifts from others in their name?\"**\n\nThe crowd realised they were being fooled.\n\nThe priest ran away in embarrassment.\n\n**Lesson learned:**\n\n- Cleverness can expose dishonesty\n- Truth needs no shouting \u2014 only clarity\n\n*Image suggestion: Tenali with basket of junk, priest looking shocked, crowd watching.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: V\u0101\u1e45maya\u2013Parampar\u0101",
+            "content": "# Big Concepts: V\u0101\u1e45maya\u2013Parampar\u0101\n\n## 1. Clever Thinking = Creative Thinking\n\nTenali Rama's brilliance lay in:\n\n- thinking outside the box\n- staying calm under pressure\n- using simple ideas to solve complex problems\n\n*Image suggestion: Tenali holding a scroll with a clever expression.*\n\n## 2. Humour Can Teach Truth\n\nInstead of arguing or fighting,\n\nTenali used:\n\n- wit\n- humour\n- light-hearted questions\n\nHe made people think instead of feel scared.\n\n*Image suggestion: Tenali with a smile, people thinking.*\n\n## 3. Wisdom Is Not Loud\n\nTenali shows that:\n\n- Quiet confidence > loud boasting\n- Questions > assumptions\n- Presence of mind > memorised answers\n\n*Image suggestion: Contrast between loud ministers and quiet Tenali.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLinks with Class 5 English \u2014 \"Character-based stories and moral reasoning.\""
+          },
+          {
+            "type": "text",
+            "title": "\ud83e\udde0 Activity: Tenali's Challenge: \"Solve It Differently!\"",
+            "content": "# Activity: Tenali's Challenge: \"Solve It Differently!\"\n\n**Instructions:**\n\nGive students two simple riddles or classroom problems, for example:\n\n- **\"How can you divide three cookies equally among four friends?\"**\n- **\"How can you cross a puddle without stepping inside it?\"**\n\nStudents must:\n\n1. find an unusual solution,\n2. draw or write it,\n3. and explain why their solution is clever.\n\nEncourage imaginative answers \u2014 just like Tenali!\n\n*Image suggestion: Lightbulb icons around a doodle of Tenali.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nSupports critical thinking & lateral thinking."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_1",
+            "questions": [
+              {
+                "id": "Q1_5_1",
+                "question": "Tenali Rama solved problems mainly using:",
+                "options": [
+                  "Anger",
+                  "Clever thinking and humour",
+                  "Magic"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_1",
+                "question": "Why did Tenali weigh the mango?",
+                "options": [
+                  "To steal it",
+                  "To confuse everyone",
+                  "To show that wisdom cannot be weighed"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q3_5_1",
+                "question": "In the second story, Tenali brought junk to the priest because:",
+                "options": [
+                  "He wanted to make the priest angry",
+                  "He wanted to prove the priest was dishonest",
+                  "He didn't have better gifts"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q4_5_1",
+                "question": "Tenali teaches us that:",
+                "options": [
+                  "shouting makes you wise",
+                  "funny people cannot be intelligent",
+                  "calm, creative thinking leads to good solutions"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q5_5_1",
+                "question": "Which is a Tenali-style solution?",
+                "options": [
+                  "Doing things the usual way",
+                  "Giving up quickly",
+                  "Finding a new or unexpected method"
+                ],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_1",
+          "title": "Write Your Own 6-Line Tenali Tale",
+          "description": "Students write a very short Tenali-style story that includes:\n\n- a problem\n- a clever idea\n- a humorous twist\n- a simple moral\n\n**Example starter prompt:**\n\n\"Tenali Rama was once asked to fix a problem in the market\u2026\"\n\nUpload a clear photo of the handwritten story.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Tenali Rama is a symbol of clever, creative, and humorous thinking.",
+            "His stories teach us to question loudly held assumptions.",
+            "True intelligence is calm, practical, and imaginative.",
+            "Humour can reveal truth gently and effectively.",
+            "We can solve many daily problems by thinking differently.",
+            "\"A clever mind sees possibilities where others see problems.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD005_2",
+        "title": "Bh\u0101\u1e63\u0101\u2013Vy\u0101kara\u1e47a \u2014 Word-Building: Dh\u0101tu \u2192 Verb \u2192 Sentence",
+        "order": 2,
+        "subModule": "5.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Language Explorers!",
+            "content": "# Hello Language Explorers!\n\nToday we step into a fascinating part of Indian language science \u2014 **Vy\u0101kara\u1e47a**, the study of how words are formed.\n\nIn many Indian languages (Sanskrit, Hindi, Kannada, Marathi, Odia, Bengali, Telugu, Tamil),\n\nwords grow from tiny roots called **dh\u0101tus**.\n\nA dh\u0101tu is like a seed of meaning.\n\nFrom one dh\u0101tu, many words can grow \u2014 just like many branches grow from one tree trunk.\n\nUnderstanding dh\u0101tus helps us:\n\n- build vocabulary faster\n- guess meanings of new words\n- see connections across Indian languages\n- appreciate the intelligence behind our language traditions\n\nLet's begin with a simple story of a boy who discovered the \"secret of word seeds.\""
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf31 Story: Vedant and the Seed-Words",
+            "content": "# Story: Vedant and the Seed-Words\n\nVedant loved reading, but he often struggled with long Sanskrit and Hindi words.\n\nOne day, his mother showed him a small notebook.\n\nInside it were three words:\n\n- **gam** \u2014 to go\n- **pa\u1e6dh** \u2014 to read\n- **sev** \u2014 to serve/help\n\nShe said,\n\n**\"These are dh\u0101tus \u2014 word seeds.\n\nWatch how many words grow from each seed.\"**\n\nShe wrote:\n\n**From gam (to go):**\n\n- gami \u2192 one who walks\n- gama\u1e47a \u2192 going, journey\n- agaman \u2192 arrival\n- nirgama\u1e47a \u2192 exit\n\nVedant's eyes widened. **\"Each looks different but means something about going!\"**\n\nThen she wrote:\n\n**From pa\u1e6dh (to read/study):**\n\n- pa\u1e6dhaka \u2192 reader\n- p\u0101\u1e6dha \u2192 lesson\n- pa\u1e6dhya \u2192 something worth reading\n- pa\u1e6dhanti \u2192 they read\n\nVedant smiled, **\"So reading words becomes easier if I know the dh\u0101tu!\"**\n\nFinally:\n\n**From sev (to serve/help):**\n\n- sev\u0101 \u2192 service\n- sevaka \u2192 helper\n- sevyam \u2192 worth serving\n- upasev\u0101 \u2192 attending to\n\nVedant whispered,\n\n**\"Dh\u0101tus are like superpowers.\n\nIf I know the root, I can understand many words!\"**\n\n*Image suggestion: Boy with notebook, word tree growing from roots, various word branches.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Bh\u0101\u1e63\u0101\u2013Vy\u0101kara\u1e47a",
+            "content": "# Big Concepts: Bh\u0101\u1e63\u0101\u2013Vy\u0101kara\u1e47a\n\n## 1. What Is a Dh\u0101tu?\n\nA dh\u0101tu is a root word that expresses an action.\n\n**Examples:**\n\n- **gam** \u2192 to go\n- **pa\u1e6dh** \u2192 to read\n- **sev** \u2192 to serve\n- **likh** \u2192 to write\n- **khel** \u2192 to play\n- **jal** \u2192 to move quickly\n\n*Image suggestion: Root words with action symbols.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nSupport for Class 5 English/Hindi vocabulary building.\n\n## 2. How Words Grow from Dh\u0101tus\n\nA dh\u0101tu can grow by adding:\n\n- prefixes (upasarga)\n- suffixes (pratyaya)\n- gender or number changes\n- tense changes\n\nSo one root can create:\n\n- verbs\n- nouns\n- adjectives\n- names of action\n\nThis helps us understand new words even if we haven't seen them before.\n\n*Image suggestion: Word tree showing how one root branches into many words.*\n\n## 3. Word Families (Varga / Word-Groups)\n\nJust like a family shares one surname,\n\na word family shares one dh\u0101tu.\n\nUnderstanding the dh\u0101tu connects different languages:\n\n- Sanskrit: gam\n- Hindi: gaman, \u0101gamana\n- Bengali: g\u00f4mono\n- Marathi: gaman\n- Kannada/Telugu/Tamil: similar cognates or loan-structures\n\nLanguage becomes a network \u2014 not memorisation.\n\n*Image suggestion: Map showing word connections across languages.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udd24 Activity: \"Grow Your Word Tree!\"",
+            "content": "# Activity: \"Grow Your Word Tree!\"\n\n**Instructions:**\n\nStudents choose one dh\u0101tu from the list below:\n\n- **likh** (write)\n- **khel** (play)\n- **jal** (move fast)\n- **vac** (speak)\n- **d\u0101** (give)\n\n**Steps:**\n\n1. Draw a tree trunk \u2014 write the dh\u0101tu.\n2. Draw branches \u2014 each branch is a new word from that dh\u0101tu:\n   - verbs\n   - nouns\n   - adjectives\n3. Add small leaves with meanings.\n4. Colour the tree creatively.\n\n**Example:**\n\nRoot: **likh** (to write)\n\nBranches: likhit, lekh, lekhak, lekhani, likhati, likhan\n\n*Image suggestion: Word tree diagram with trunk + branches + leaves.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nStrengthens word formation and creativity."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_2",
+            "questions": [
+              {
+                "id": "Q1_5_2",
+                "question": "A dh\u0101tu is:",
+                "options": [
+                  "A long sentence",
+                  "A root word that holds basic meaning",
+                  "A musical instrument"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_2",
+                "question": "From the dh\u0101tu pa\u1e6dh, we get:",
+                "options": [
+                  "pa\u1e6dhanti (they read)",
+                  "p\u0101n\u012b (water)",
+                  "phal (fruit)"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q3_5_2",
+                "question": "Which is a word from the root sev?",
+                "options": [
+                  "sev\u0101",
+                  "kh\u0101n\u0101",
+                  "khel"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q4_5_2",
+                "question": "Dh\u0101tu helps us because:",
+                "options": [
+                  "It makes words funny",
+                  "It helps build or guess meanings of new words",
+                  "It removes letters"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q5_5_2",
+                "question": "What is a \"word family\"?",
+                "options": [
+                  "Words that share no relation",
+                  "Words that come from the same root",
+                  "Words of the same colour"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_2",
+          "title": "Find 5 Root-Based Words from Daily Life",
+          "description": "Students pick one root (their choice) and write:\n\n- **root:** e.g., khel\n- **five related words:**\n  - khelna (to play)\n  - khiladi (player)\n  - khelghar (playhouse)\n  - khelkud (sport/play)\n  - khelon\u0101 (toy)\n- **one sentence using any of the words**\n\nUpload a clear photo of your work.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Dh\u0101tus are root words that hold basic meaning.",
+            "Many Indian languages build words from dh\u0101tus.",
+            "One dh\u0101tu can create a whole family of words.",
+            "Understanding dh\u0101tus helps in vocabulary, comprehension, and language comparison.",
+            "\"Words grow like trees \u2014 from a seed of meaning into many branches.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD005_3",
+        "title": "Loka\u2013S\u0101hitya \u2014 Folk Tales Across India",
+        "order": 3,
+        "subModule": "5.3",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Story Travellers!",
+            "content": "# Hello Story Travellers!\n\nToday we enter one of the most colourful worlds of Indian knowledge \u2014\n\n**Loka\u2013S\u0101hitya**, the tradition of folk tales.\n\nFolk tales are:\n\n- stories told by grandparents, villagers, travellers\n- passed down for hundreds of years\n- full of wisdom, humour, bravery, and magic\n- shaped by rivers, forests, deserts, and mountains\n\nEvery region of India has its own flavours of storytelling:\n\n\ud83c\udf04 **Ladakh**\n\n\ud83c\udf3e **Punjab**\n\n\ud83c\udf34 **Kerala**\n\n\ud83c\udf33 **Jharkhand**\n\n\u26f0\ufe0f **Nagaland**\n\n\ud83c\udf0a **West Bengal**\n\nand many more.\n\nToday, we explore three folk tales from different corners of India \u2014 each with its own unique value."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udfd4\ufe0f Folk Tale 1: Ladakh \u2014 \"The Clever Shepherd Boy\"",
+            "content": "# Folk Tale 1: Ladakh \u2014 \"The Clever Shepherd Boy\"\n\nIn the cold valleys of Ladakh, a shepherd boy named Tashi guarded his goats.\n\nOne day, a snow leopard began circling the flock.\n\nTashi did not panic.\n\nHe banged two metal bowls together and shouted loudly.\n\nThe echo bounced across the mountains \u2014\n\nthe leopard, confused by the loud echoing sound, ran away.\n\nThe villagers praised Tashi for his:\n\n- quick thinking\n- courage\n- understanding of mountains and sound\n\n**Value:**\n\nPresence of mind in danger\n\n*Image suggestion: Shepherd boy in mountains, snow leopard, metal bowls.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf43 Folk Tale 2: Assam \u2014 \"The Bamboo Cutter and the Storm Spirit\"",
+            "content": "# Folk Tale 2: Assam \u2014 \"The Bamboo Cutter and the Storm Spirit\"\n\nIn a small Assamese village, a humble bamboo cutter lived with his daughter.\n\nOne monsoon night, a fierce storm spirit approached their home,\n\nroaring through the fields.\n\nInstead of hiding, the bamboo cutter placed a strong bamboo flute outside.\n\nWhen the storm winds blew through it, they created a beautiful, calming sound.\n\nThe storm spirit softened and moved away peacefully.\n\nThe villagers said:\n\n**\"Even storms listen to wisdom.\"**\n\n**Value:**\n\nCalmness can tame even the strongest force\n\n*Image suggestion: Bamboo cutter, storm spirit, bamboo flute, peaceful scene.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf34 Folk Tale 3: Tamil Nadu \u2014 \"The Palm Tree That Couldn't Bend\"",
+            "content": "# Folk Tale 3: Tamil Nadu \u2014 \"The Palm Tree That Couldn't Bend\"\n\nIn a coastal village near Kanyakumari, there stood a tall palm tree who refused to bend.\n\n**\"When the wind blows, I will stand straight,\"** he said proudly.\n\nOne day, a cyclone arrived.\n\nThe strong trees bent gently\u2026\n\nbut the proud palm tree stood stiff \u2014 and snapped.\n\nThe next morning, the wise old banyan tree said,\n\n**\"Strength is useful, but flexibility keeps you alive.\"**\n\n**Value:**\n\nHumility & adaptability\n\n*Image suggestion: Palm tree standing stiff, cyclone, banyan tree, broken palm.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Loka\u2013S\u0101hitya",
+            "content": "# Big Concepts: Loka\u2013S\u0101hitya\n\n## 1. Folk Tales Reflect the Land\n\nStories grow from:\n\n- climate\n- landscape\n- animals\n- local culture\n- daily life\n\n- **Ladakh's tale** uses mountains and echo.\n- **Assam's tale** uses bamboo and monsoon winds.\n- **Tamil Nadu's tale** uses storms and palm trees.\n\n*Image suggestion: Map of India showing different regions with their story elements.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects to Class 5 SST \u2014 \"Regional diversity of India.\"\n\n## 2. Folk Tales Carry Values\n\nEvery folk tale hides a message:\n\n- cleverness\n- patience\n- flexibility\n- kindness\n- courage\n\nThese values come from daily challenges faced by each community.\n\n*Image suggestion: Values written around story characters.*\n\n## 3. Folk Tales Preserve Culture\n\nThey protect:\n\n- wisdom of elders\n- local humour\n- unique traditions\n- simple solutions to big problems\n\nThey help us understand how different people think, live, and imagine.\n\n*Image suggestion: Map of India with tiny story icons.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf0d Activity: \"Story From My Region\" Sharing Circle",
+            "content": "# Activity: \"Story From My Region\" Sharing Circle\n\n**Instructions:**\n\nStudents bring one folk tale from their family or region.\n\nThey share:\n\n1. Story name\n2. State/region\n3. Main characters\n4. Lesson\n5. What they liked about it\n\nOptional: bring a picture, small prop, or drawing related to the story.\n\n*Image suggestion: Children sitting in a circle with story cards.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nEncourages cultural literacy and speaking skills."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_3",
+            "questions": [
+              {
+                "id": "Q1_5_3",
+                "question": "Tashi scared the snow leopard using:",
+                "options": [
+                  "A stick",
+                  "Metal bowls and mountain echoes",
+                  "Magic"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_3",
+                "question": "The storm spirit softened when it heard:",
+                "options": [
+                  "People shouting",
+                  "A bamboo flute's calming sound",
+                  "Thunder"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_5_3",
+                "question": "The palm tree broke because it:",
+                "options": [
+                  "Bent too much",
+                  "Was too short",
+                  "Refused to bend and be flexible"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q4_5_3",
+                "question": "Folk tales reflect:",
+                "options": [
+                  "The landscape and culture of a region",
+                  "Modern machines",
+                  "Only city life"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q5_5_3",
+                "question": "A message in the Tamil Nadu story is:",
+                "options": [
+                  "Stand stiff always",
+                  "Flexibility and humility are strengths",
+                  "Storms are fun"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_3",
+          "title": "Illustrated \"Mini-Map of India's Folk Tales\"",
+          "description": "Students draw a simple India map outline and place:\n\n- **Ladakh** \u2192 shepherd story (draw a goat or mountain)\n- **Assam** \u2192 bamboo flute (draw bamboo)\n- **Tamil Nadu** \u2192 palm tree (draw coastline)\n\nThen they write one sentence of value from each story.\n\nUpload a photo of the completed mini-map.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Loka\u2013S\u0101hitya means folk literature \u2014 stories passed from generation to generation.",
+            "Folk tales reflect the geography and culture of each region.",
+            "Ladakh's tale teaches presence of mind.",
+            "Assam's story teaches calm thinking.",
+            "Tamil Nadu's story teaches flexibility and humility.",
+            "Folk tales keep alive the wisdom and imagination of communities.",
+            "\"Every region has a story, and every story carries a little piece of its people.\""
+          ]
+        }
+      },
+      {
+        "id": "f14c2505-9145-49aa-a53a-957ddb928e3b",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-29T21:58:08Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      }
+    ],
+    "COURSE006": [
+      {
+        "id": "8a440bed-9231-4a63-9b59-2116d4360b17",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      },
+      {
+        "id": "MOD006_1",
+        "title": "Dharma\u2013N\u012bti \u2014 Courage to Speak Up: Doing the Right Thing",
+        "order": 1,
+        "subModule": "6.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Responsible Citizens!",
+            "content": "# Hello Responsible Citizens!\n\nToday we explore a powerful idea from Dharma\u2013N\u012bti \u2014 the science of values, duties, and ethical action.\n\nSometimes, doing the right thing is easy.\n\nBut many times, doing the right thing requires:\n\n\ud83d\udcaa **courage**\n\n\ud83e\udde0 **clear thinking**\n\n\u2764\ufe0f **honesty**\n\n\ud83e\udd1d **care for others**\n\nThis module teaches the courage to speak up when something is unfair, unkind, or unsafe \u2014 even if it feels difficult.\n\nLet us begin with a story about a quiet boy who found his voice at the right moment."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf92 Story: Aarav and the Missing Lunch Box",
+            "content": "# Story: Aarav and the Missing Lunch Box\n\nAarav was a shy boy in Class 5.\n\nOne afternoon, he saw a group of older students taking a younger child's lunchbox and teasing him.\n\nAarav felt nervous.\n\nHis mind whispered two thoughts:\n\n**\"Stay quiet\u2026 what if they laugh at me?\"**\n\n**\"This is wrong\u2026 someone needs to help.\"**\n\nHe remembered something his grandmother once told him:\n\n**\"Dharma is not only what you do for yourself.\n\nIt is what you do for others when they need you.\"**\n\nAarav took a deep breath.\n\nHe walked up to the older boys and said calmly:\n\n**\"Please don't do that.\n\nHe hasn't eaten yet. Give it back.\"**\n\nThe boys were surprised.\n\nThey grumbled a bit but returned the lunchbox.\n\nThe younger child smiled with relief.\n\nAarav felt nervous\u2026 but proud.\n\nThat day, Aarav discovered something important:\n\n**Courage is not the absence of fear.\n\nCourage is choosing what is right, even when you feel afraid.**\n\n*Image suggestion: Shy boy approaching older students, lunchbox being returned, relief on younger child's face.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Dharma\u2013N\u012bti",
+            "content": "# Big Concepts: Dharma\u2013N\u012bti\n\n## 1. What Is Dharma?\n\nDharma means:\n\n- fairness\n- kindness\n- duty\n- doing what is right\n- standing up for truth\n- protecting someone who needs help\n\nDharma keeps society balanced and peaceful.\n\n*Image suggestion: Balance scale, helping hands, fairness symbols.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLinks with Class 5 EVS \u2192 \"Rights and Responsibilities.\"\n\n## 2. Speaking Up Is a Skill\n\nSpeaking up doesn't mean:\n\n- shouting\n- fighting\n- blaming\n\nIt means:\n\n- calm words\n- firm tone\n- clear message\n- thoughtful action\n\nDharma requires voice + wisdom.\n\n*Image suggestion: Child speaking calmly, firm but respectful posture.*\n\n## 3. Not Speaking Up Also Has Consequences\n\nIf we stay silent when:\n\n- someone is bullied,\n- someone is treated unfairly,\n- someone is hurt,\n\nthen the wrong action grows stronger.\n\nSilence can support the wrong side \u2014 even unintentionally.\n\n*Image suggestion: Contrast between speaking up and staying silent.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udde3\ufe0f Activity: \"Right Thing, Right Way\" Role-Play",
+            "content": "# Activity: \"Right Thing, Right Way\" Role-Play\n\n**Instructions:**\n\nTeacher gives 3 situations:\n\n1. A classmate being teased\n2. Someone lying to cover up a mistake\n3. A friend breaking a rule that may cause harm\n\nStudents work in small groups to role-play:\n\n- what is happening\n- how to speak up respectfully\n- how to stay calm\n- what might happen after\n\n*Image suggestion: Children acting in pairs with speech bubbles.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds confidence, communication, empathy."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_1",
+            "questions": [
+              {
+                "id": "Q1_6_1",
+                "question": "Aarav showed courage because he:",
+                "options": [
+                  "shouted at the older boys",
+                  "ignored the situation",
+                  "calmly stopped something unfair"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q2_6_1",
+                "question": "Dharma means:",
+                "options": [
+                  "only doing homework",
+                  "doing what is right and fair",
+                  "winning arguments"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_6_1",
+                "question": "Speaking up means:",
+                "options": [
+                  "using anger",
+                  "blaming others",
+                  "using calm and clear words"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q4_6_1",
+                "question": "Which action supports Dharma?",
+                "options": [
+                  "Joining in teasing someone",
+                  "Staying silent to avoid trouble",
+                  "Helping someone when they are treated unfairly"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q5_6_1",
+                "question": "Courage means:",
+                "options": [
+                  "never feeling scared",
+                  "acting correctly even when scared",
+                  "being the loudest"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_1",
+          "title": "Courage Journal \u2014 \"One Right Action I Did This Week\"",
+          "description": "Students write one real situation from their life where they:\n\n- helped someone\n- spoke up kindly\n- corrected a mistake\n- refused something unfair\n\nThey must include:\n\n- What happened\n- What they felt\n- What action they took\n- What changed after that\n\nUpload a clear photo of the journal entry.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Dharma means fairness, kindness, responsibility, and doing what is right.",
+            "Speaking up calmly is an important part of Dharma.",
+            "Courage is acting correctly even when you feel nervous.",
+            "Our actions affect others \u2014 silence can sometimes support the wrong side.",
+            "Standing up for someone who needs help builds a safe and caring community.",
+            "\"Courage begins with one small voice saying: 'This is not right.'\""
+          ]
+        }
+      },
+      {
+        "id": "MOD006_2",
+        "title": "N\u1e5bpati\u2013N\u012bti \u2014 Becoming a Leader: Serving, Listening, Guiding",
+        "order": 2,
+        "subModule": "6.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Future Leaders!",
+            "content": "# Hello Future Leaders!\n\nToday we explore **N\u1e5bpati\u2013N\u012bti** \u2014 the ancient Indian science of leadership and governance.\n\nMany people think leaders are:\n\n- the loudest voice,\n- the biggest personality,\n- the one who stands in front.\n\nBut Indian leadership wisdom teaches something deeper:\n\n\ud83c\udf3f **A true leader is often a quiet leader.**\n\nSomeone who:\n\n- listens carefully,\n- observes situations,\n- guides others calmly,\n- and sets an example through action, not noise.\n\nLet's begin with a story that shows this beautifully."
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udc51 Story: The Day Priya Became the Class Leader Without Being Chosen",
+            "content": "# Story: The Day Priya Became the Class Leader Without Being Chosen\n\nPriya was not the class monitor.\n\nShe was not the loudest speaker.\n\nShe didn't try to get attention.\n\nBut one day, the class faced a problem \u2014\n\nthe science project models got mixed up and everyone began arguing:\n\n**\"That's mine!\"**\n\n**\"You spoiled it!\"**\n\n**\"Give it back!\"**\n\nThe teacher was absent for a meeting.\n\nThe noise grew louder and louder.\n\nPriya didn't shout.\n\nShe simply stood up, clapped twice, and said in a gentle but firm voice:\n\n**\"Let's keep all models on one table.\n\nWe'll identify each one together.\n\nOne at a time.\"**\n\nSurprisingly, the class fell silent.\n\nPeople listened.\n\nWithin ten minutes, everything was sorted.\n\nWhen the teacher returned, she said:\n\n**\"Who organised this?\"**\n\nThe whole class pointed to Priya.\n\nPriya blushed.\n\nShe wasn't trying to be a leader \u2014\n\nshe was simply trying to solve a problem.\n\nThe teacher said:\n\n**\"A leader is not someone who demands attention.\n\nA leader is someone others naturally trust.\"**\n\n*Image suggestion: Quiet girl organizing models, class listening, teacher praising.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: N\u1e5bpati\u2013N\u012bti",
+            "content": "# Big Concepts: N\u1e5bpati\u2013N\u012bti\n\n## 1. What Makes a Quiet Leader?\n\nA quiet leader:\n\n- listens before acting\n- stays calm under pressure\n- uses gentle but clear words\n- helps others without showing off\n- solves problems instead of blaming\n- leads by example\n\nThese qualities build trust \u2014 the foundation of real leadership.\n\n*Image suggestion: Quiet leader listening, helping, solving problems.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects with Class 5 Life Skills \u2014 \"Teamwork and Communication.\"\n\n## 2. Leadership Is Not About Power\n\nIndian leadership ideals say:\n\n- A leader serves the group\n- A leader protects the weak\n- A leader takes responsibility\n- A leader acts fairly\n\nThis is the idea behind **\"sev\u0101\u2013n\u012bti\"** \u2014\n\nleadership through service, not control.\n\n*Image suggestion: Leader helping others, serving the group.*\n\n## 3. Every Child Can Be a Leader\n\nLeadership is not a post;\n\nit is a mindset.\n\nYou can lead in:\n\n- group work\n- games\n- class projects\n- family tasks\n- friendship problems\n- community activities\n\nLeadership begins with one thought:\n\n**\"I will help, not wait.\"**\n\n*Image suggestion: Children leading in different situations.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83e\udd1d Activity: Leadership Challenge: \"Solve It, Don't Shout It\"",
+            "content": "# Activity: Leadership Challenge: \"Solve It, Don't Shout It\"\n\n**Instructions:**\n\nGive students 3 everyday situations:\n\n1. Two classmates arguing over a pencil\n2. A group not agreeing during a project\n3. Someone being left out of a game\n\nStudents must:\n\n1. write what a quiet leader would do\n2. write the words they would use\n3. explain how their action helps the group\n\n**Optional:**\n\nGroups perform a short role-play.\n\n*Image suggestion: Children solving a small conflict calmly.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds teamwork and conflict-resolution skills."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_2",
+            "questions": [
+              {
+                "id": "Q1_6_2",
+                "question": "Priya became a leader because she:",
+                "options": [
+                  "shouted the loudest",
+                  "demanded the monitor badge",
+                  "stayed calm and solved the problem"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q2_6_2",
+                "question": "A quiet leader first:",
+                "options": [
+                  "listens and observes",
+                  "blames others",
+                  "walks away"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q3_6_2",
+                "question": "Leadership according to Indian wisdom is:",
+                "options": [
+                  "showing power",
+                  "serving and helping",
+                  "winning arguments"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q4_6_2",
+                "question": "A true leader is someone who:",
+                "options": [
+                  "everyone fears",
+                  "others naturally trust",
+                  "makes rules for fun"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q5_6_2",
+                "question": "Which of these is a leadership action?",
+                "options": [
+                  "saying \"not my problem\"",
+                  "helping the group organise",
+                  "shouting to be heard"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_2",
+          "title": "My Quiet Leadership Moment",
+          "description": "Students write:\n\n- a moment when they helped solve a problem\n- how they stayed calm\n- what they said or did\n- how it helped others\n\n**OR**\n\nIf they can't think of one,\n\nthey write a plan for how they would act next time.\n\nUpload a clear photo of the writing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "N\u1e5bpati\u2013N\u012bti teaches leadership values rooted in service, responsibility, and wisdom.",
+            "A quiet leader listens, observes, and acts calmly.",
+            "Leadership is not about being loud but being trustworthy.",
+            "Serving the group is the true mark of leadership.",
+            "Every child can be a leader in their own way.",
+            "\"A true leader speaks softly \u2014 but acts strongly.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD006_3",
+        "title": "J\u0101ti\u2013J\u00f1\u0101na \u2014 Community Knowledge Keepers: Farmers, Weavers, Potters",
+        "order": 3,
+        "subModule": "6.3",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Curious Learners!",
+            "content": "# Hello Curious Learners!\n\nToday we explore a beautiful part of Indian society \u2014\n\nthe traditional knowledge of communities who shape our lives every day.\n\nAcross India, different groups have special skills passed from one generation to another:\n\n\ud83d\udc68\u200d\ud83c\udf3e **Farmers** \u2014 who understand soil, seasons, and seeds\n\n\ud83e\uddf5 **Weavers** \u2014 who create cloth with rhythm and precision\n\n\ud83c\udffa **Potters** \u2014 who mould earth into vessels of art and utility\n\nThis knowledge is called **J\u0101ti\u2013J\u00f1\u0101na** \u2014 the wisdom held by communities.\n\nIn Class 5, you are ready to understand how every skill, whether simple or complex, is built on intelligence, observation, practice, and creativity.\n\nLet's begin with a story of three children who discovered how valuable everyday skills really are."
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf3e Story: The Day the Village Fair Taught Three Lessons",
+            "content": "# Story: The Day the Village Fair Taught Three Lessons\n\nDuring summer holidays, three friends \u2014 Ruhi, Zoya, and Arjun \u2014 visited a village fair.\n\nThey decided to try three hands-on activities:\n\n- farming\n- weaving\n- pottery\n\n\ud83d\udc68\u200d\ud83c\udf3e **1. Farming Challenge: \"Plant a Seed the Right Way\"**\n\nA local farmer asked Ruhi to plant a few seeds.\n\nRuhi dug holes too deep and pressed the soil too tightly.\n\nThe farmer smiled kindly and said,\n\n**\"Seeds need space and air, just like children need room to grow.\"**\n\nHe showed her:\n\n- shallow holes\n- soft covering soil\n- gentle watering\n\nRuhi realised farming was not \"simple work\" \u2014\n\nit needed care, timing, and understanding of the earth.\n\n\ud83e\uddf5 **2. Weaving Challenge: \"Keep the Rhythm!\"**\n\nZoya tried using a small handloom.\n\nShe pulled threads too quickly, making them uneven.\n\nThe village weaver said,\n\n**\"Weaving is not just hands \u2014 your mind must follow a rhythm.\"**\n\nHe showed how to:\n\n- move the shuttle smoothly\n- keep tension equal\n- maintain rhythm like music\n\nZoya whispered,\n\n**\"This is like dancing with threads.\"**\n\n\ud83c\udffa **3. Pottery Challenge: \"Feel the Clay\"**\n\nArjun tried shaping clay on a potter's wheel.\n\nHis pot kept collapsing.\n\nThe potter said,\n\n**\"Clay listens to your hands \u2014\n\nbe patient, steady, and gentle.\"**\n\nArjun learned to:\n\n- wet his hands\n- support the base\n- shape slowly and confidently\n\nThe final pot was simple but beautiful.\n\nThe three children understood:\n\n**Every community skill is a science, an art, and a form of intelligence.**\n\n*Image suggestion: Three children trying different skills, farmers/weavers/potters teaching.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: J\u0101ti\u2013J\u00f1\u0101na",
+            "content": "# Big Concepts: J\u0101ti\u2013J\u00f1\u0101na\n\n## 1. Traditional Skills = Knowledge Systems\n\nFarming uses:\n\n- soil science\n- weather observation\n- plant biology\n\nWeaving uses:\n\n- geometry\n- rhythm\n- pattern-making\n\nPottery uses:\n\n- physics of rotation\n- hand\u2013eye coordination\n- understanding of material textures\n\nThese are knowledge traditions, not \"simple labour.\"\n\n*Image suggestion: Diagrams showing science behind each skill.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects with Class 5 SST \u2192 \"Community Helpers.\"\n\n## 2. Respect for Every Skill\n\nIndian culture teaches:\n\n- no work is low\n- every skill builds society\n- everyone contributes in a unique way\n\nWhen we respect others' skills, we grow as responsible citizens.\n\n*Image suggestion: Different community workers with respect symbols.*\n\n## 3. Learning by Doing\n\nMost traditional knowledge is learned by:\n\n- watching elders\n- practising slowly\n- developing patience\n- understanding nature\n\nThis is \"hands-on learning,\" the oldest form of education.\n\n*Image suggestion: Child learning from elder, hands-on practice.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udc50 Activity: Skill Corner Exploration",
+            "content": "# Activity: Skill Corner Exploration\n\n**Instructions:**\n\nTeacher sets up 3 simple \"skill corners\":\n\n1. **Seed-planting tray** \u2014 for practising depth & spacing\n2. **Ribbon weaving card** \u2014 simple over\u2013under patterns\n3. **Clay corner** \u2014 shaping a small bowl or diya using hand technique\n\nStudents rotate across stations.\n\n*Image suggestion: Three stations: seeds, weaving strips, clay.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds motor skills, respect for craft, observation."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_3",
+            "questions": [
+              {
+                "id": "Q1_6_3",
+                "question": "Farming requires:",
+                "options": [
+                  "guessing",
+                  "luck",
+                  "understanding soil, seeds, and timing"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q2_6_3",
+                "question": "Weaving depends mainly on:",
+                "options": [
+                  "shouting loudly",
+                  "rhythm and even tension",
+                  "random pulling"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_6_3",
+                "question": "A clay pot collapses if:",
+                "options": [
+                  "hands are unsteady",
+                  "clay is magical",
+                  "wheel spins slower"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q4_6_3",
+                "question": "Traditional community knowledge is:",
+                "options": [
+                  "unimportant",
+                  "simple and basic",
+                  "a combination of science, art, and practice"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q5_6_3",
+                "question": "According to Indian values, we should treat community workers with:",
+                "options": [
+                  "disrespect",
+                  "kindness and respect",
+                  "anger"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_3",
+          "title": "\"Hands that Create\" Poster",
+          "description": "Students choose one community skill (farmer, weaver, potter) and create a poster with:\n\n- a drawing of the person working\n- 3 things they use (tools or materials)\n- 1 reason their work is important for society\n\nUpload a clear photo of the poster.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "J\u0101ti\u2013J\u00f1\u0101na refers to the wisdom and skills of different communities.",
+            "Farming, weaving, and pottery are forms of knowledge requiring observation, patience, and practice.",
+            "Traditional skills combine science + art + experience.",
+            "Every skill has dignity and value.",
+            "Respecting all communities makes society strong and harmonious.",
+            "\"Hands that work with skill are hands that carry wisdom.\""
+          ]
+        }
+      },
+      {
+        "id": "f14c2505-9145-49aa-a53a-957ddb928e3b",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-29T21:58:08Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      }
+    ],
+    "COURSE007": [
+      {
+        "id": "8a440bed-9231-4a63-9b59-2116d4360b17",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      },
+      {
+        "id": "MOD007_1",
+        "title": "Bh\u0101rata\u2013Kha\u1e47\u1e0da \u2014 Mountains, Rivers & the Sacred Landscape of India",
+        "order": 1,
+        "subModule": "7.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Explorers of India!",
+            "content": "# Hello Explorers of India!\n\nToday we begin our journey into the sacred geography of Bh\u0101rata \u2014\n\nthe land of mountains, rivers, forests, and stories.\n\nIn ancient India, nature was not just scenery.\n\nIt was a teacher, a guardian, and a source of inspiration.\n\n- Mountains were seen as places of strength.\n- Rivers were seen as flowing mothers.\n- Forests were seen as places of learning and compassion.\n\nIn Class 5, you are ready to understand how geography and culture come together to form the living landscape of India.\n\nLet's begin with three important natural features \u2014\n\na mountain, a river, and a forest \u2014 each holding wisdom in its own way."
+          },
+          {
+            "type": "text",
+            "title": "\u26f0\ufe0f 1. The Himalayas \u2014 The Mountains That Stand Like Guardians",
+            "content": "# The Himalayas \u2014 The Mountains That Stand Like Guardians\n\nThe Himalayas are the tallest mountains on Earth.\n\nBut in Indian tradition, they are not just mountains \u2014\n\nthey are **Him\u0101laya Deva**, the protector of the land.\n\nThe Himalayas represent:\n\n- strength\n- stillness\n- patience\n- determination\n\nAncient sages meditated here because the quietness of the mountains helps the mind become calm.\n\n**Value:**\n\nInner strength & steadiness\n\n*Image suggestion: Himalayas with snow peaks, meditating sage, strength symbols.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf0a 2. Ganga \u2014 The River That Carries Life",
+            "content": "# Ganga \u2014 The River That Carries Life\n\nGanga is one of India's most sacred rivers.\n\nPeople call her **Ganga M\u0101** \u2014 Mother Ganga \u2014\n\nbecause she nourishes fields, animals, cities, and villages.\n\nAlong her banks grew ancient cities like:\n\n- Haridwar\n- Varanasi\n- Prayagraj\n\nFarmers depend on her water.\n\nPilgrims travel long distances to her ghats.\n\nIn tradition, she represents:\n\n- purity\n- compassion\n- renewal\n\n**Value:**\n\nKindness & giving without expecting anything back\n\n*Image suggestion: Ganga flowing, ghats, farmers, cities along the river.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf33 3. Dandakaranya \u2014 The Forests of Stories",
+            "content": "# Dandakaranya \u2014 The Forests of Stories\n\nDandakaranya is a large forest region described in the R\u0101m\u0101ya\u1e47a.\n\nIt was:\n\n- home to sages\n- a place of learning\n- a refuge for animals\n- a setting for many stories\n\nForests in Indian tradition are seen as spaces for:\n\n- learning patience\n- listening to nature\n- living simply\n- protecting animals\n\n**Value:**\n\nHarmony with nature\n\n*Image suggestion: Forest scene, sages in forest, animals, peaceful setting.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Bh\u0101rata\u2013Kha\u1e47\u1e0da",
+            "content": "# Big Concepts: Bh\u0101rata\u2013Kha\u1e47\u1e0da\n\n## 1. Sacred Geography\n\nIndia's geography is connected to:\n\n- epics\n- history\n- rituals\n- festivals\n- local traditions\n\nNatural places become sacred because people respect and care for them.\n\n*Image suggestion: Map showing sacred places, temples near rivers/mountains.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLinks with Class 5 EVS \u2192 \"Physical features of India.\"\n\n## 2. Nature as Teacher\n\nMountains teach:\n\n- silence\n- strength\n- patience\n\nRivers teach:\n\n- generosity\n- movement\n- renewal\n\nForests teach:\n\n- balance\n- coexistence\n- calmness\n\nThis is why natural places appear in Indian stories again and again.\n\n*Image suggestion: Nature elements with teaching symbols.*\n\n## 3. Geography Shapes Culture\n\nThe food we eat,\n\nthe festivals we celebrate,\n\nthe stories we hear\n\noften come from the land where we live.\n\n**For example:**\n\n- Mountain states have warm clothes and festivals with snow traditions\n- River regions have boat festivals\n- Forest areas have tribal songs and dances\n\nGeography and culture grow together.\n\n*Image suggestion: Simple India map with mountain, river, forest icons showing cultural connections.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\uddfa\ufe0f Activity: \"My India Nature Map\" Drawing Activity",
+            "content": "# Activity: \"My India Nature Map\" Drawing Activity\n\n**Instructions:**\n\nStudents draw a simple map of India and mark:\n\n1. **Himalayas** (draw small mountains)\n2. **Ganga River** (blue wavy line)\n3. **Dandakaranya Forest** (green patch)\n\nThen write one value each teaches:\n\n- Himalayas \u2192 strength\n- Ganga \u2192 compassion\n- Forest \u2192 harmony\n\nUpload a photo of the completed map.\n\n*Image suggestion: Simple India outline with marked features.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds map skills + value linkage."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ007_7_1",
+            "questions": [
+              {
+                "id": "Q1_7_1",
+                "question": "The Himalayas represent:",
+                "options": [
+                  "laziness",
+                  "inner strength and steadiness",
+                  "quickness"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_7_1",
+                "question": "Ganga is called \"Mother Ganga\" because she:",
+                "options": [
+                  "flows backward",
+                  "gives life to many regions",
+                  "changes colour"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_7_1",
+                "question": "Dandakaranya is important because:",
+                "options": [
+                  "it appears in the R\u0101m\u0101ya\u1e47a",
+                  "it is made of gold",
+                  "no animals live there"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q4_7_1",
+                "question": "Sacred geography means:",
+                "options": [
+                  "places that are only for tourists",
+                  "natural places that people respect and connect with",
+                  "places with treasure"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q5_7_1",
+                "question": "Forests teach us:",
+                "options": [
+                  "how to be noisy",
+                  "how to disturb animals",
+                  "how to live in balance with nature"
+                ],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN007_7_1",
+          "title": "Mini-Essay: \"A Natural Place That Inspires Me\"",
+          "description": "Students write a 6\u20138 sentence essay about:\n\n- a mountain, river, forest, or field they have visited\n- what they felt there\n- what value it teaches them (peace, strength, calmness, etc.)\n\nUpload a clear photo of the essay.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Bh\u0101rata\u2013Kha\u1e47\u1e0da includes India's sacred mountains, rivers, and forests.",
+            "Himalayas represent strength and stillness.",
+            "Ganga represents compassion and renewal.",
+            "Dandakaranya and forests represent harmony with nature.",
+            "Geography shapes stories, culture, and values.",
+            "\"Nature is not outside us \u2014 it is our first teacher.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD007_2",
+        "title": "N\u0101land\u0101\u2013Tak\u1e63a\u015bil\u0101 \u2014 Ancient Universities: Student Life Then & Now",
+        "order": 2,
+        "subModule": "7.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Young Scholars!",
+            "content": "# Hello Young Scholars!\n\nToday we travel back more than 1,500 years to visit two of the world's greatest centres of learning:\n\n\ud83c\udfdb\ufe0f **N\u0101land\u0101** (in present-day Bihar)\n\n\ud83c\udfeb **Tak\u1e63a\u015bil\u0101** (in present-day Pakistan)\n\nLong before modern schools and universities existed, thousands of students from India, China, Tibet, Sri Lanka, and many countries traveled to these places to study.\n\nThese ancient universities were known for:\n\n- deep knowledge\n- disciplined learning\n- friendship among students\n- world-class teachers\n- beautiful libraries\n- peaceful campuses\n\nLet's explore how students studied, lived, and learned in these extraordinary communities of knowledge."
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udcda Story: Megha's Dream Visit to N\u0101land\u0101",
+            "content": "# Story: Megha's Dream Visit to N\u0101land\u0101\n\nMegha was a curious Class 5 student who loved history.\n\nOne night, she dreamed she was walking through a huge brick gateway.\n\nA friendly monk said,\n\n**\"Welcome to N\u0101land\u0101 Mah\u0101vih\u0101ra, the great place of learning!\"**\n\nHe took her through long corridors filled with:\n\n- scholars discussing ideas\n- students debating respectfully\n- teachers writing on palm leaves\n- monks meditating in silence\n\nMegha saw the famous Dharmaganja Library, known as:\n\n- **Ratnas\u0101gara** (Ocean of Jewels)\n- **Ratnara\u00f1jaka** (Jewel-Adorner)\n- **Ratnaga\u1e47j\u0101** (Treasure of Jewels)\n\nThe monk said,\n\n**\"Students here study logic, science, grammar, medicine, astronomy, art, and philosophy.\"**\n\nMegha whispered,\n\n**\"This feels like a whole city of learning\u2026\"**\n\nThe monk smiled:\n\n**\"Knowledge is the greatest light.\n\nThat is why people travel from far lands to learn here.\"**\n\nWhen Megha woke up, she wished the dream had lasted longer.\n\n*Image suggestion: Ancient university courtyard, students studying, library, peaceful campus.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Ancient Universities",
+            "content": "# Big Concepts: Ancient Universities\n\n## 1. What Made N\u0101land\u0101 Special?\n\n- 10,000+ students\n- 100+ classrooms\n- Famous library with 9-storey buildings\n- Teachers who were respected across Asia\n- Students from many countries\n- Peaceful environment for deep thinking\n\n**Subjects taught:**\n\n- Medicine\n- Astronomy\n- Grammar (Vy\u0101kara\u1e47a)\n- Logic & debate (Tarka)\n- Buddhism & philosophy\n- Mathematics\n- Art & architecture\n\n*Image suggestion: N\u0101land\u0101 ruins, large campus, library building.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nConnects with Class 5 SST \u2192 \"Historical places of India.\"\n\n## 2. What Made Tak\u1e63a\u015bil\u0101 Famous?\n\nTak\u1e63a\u015bil\u0101 was one of the world's earliest universities.\n\nIt trained legendary scholars like:\n\n- **Chanakya** (teacher of economics & statecraft)\n- **Panini** (the greatest Sanskrit grammarian)\n\n**Subjects taught:**\n\n- Military training\n- Statecraft and economics\n- Grammar\n- Music\n- Mathematics\n- Agriculture\n- Politics\n- Medicine\n\nStudents learned through discussions, practice, and problem-solving.\n\n*Image suggestion: Tak\u1e63a\u015bil\u0101 ruins, students learning, famous scholars.*\n\n## 3. Student Life in Ancient Universities\n\nA typical student day included:\n\n- Meditation & morning study\n- Group discussions\n- Debate sessions\n- Learning from teachers under a tree or in a hall\n- Self-study in open courtyards\n- Helping with cleaning and food preparation\n- Evening recitation or reflection\n\nLearning was not just about marks \u2014\n\nit was about becoming a disciplined, kind, and wise human being.\n\n*Image suggestion: Courtyard with students sitting under trees reading, peaceful learning environment.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udfdb\ufe0f Activity: Design Your Own Ancient University",
+            "content": "# Activity: Design Your Own Ancient University\n\n**Instructions:**\n\nStudents create a drawing or labelled plan of an ancient university with at least:\n\n1. classrooms\n2. library\n3. meditation corner\n4. garden\n5. student living rooms\n6. debating courtyard\n\nThey label each space and write the purpose of that area.\n\n*Image suggestion: Simple floor plan with labelled rooms.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds spatial understanding + historical imagination."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ007_7_2",
+            "questions": [
+              {
+                "id": "Q1_7_2",
+                "question": "N\u0101land\u0101 was famous for its:",
+                "options": [
+                  "amusement rides",
+                  "deep learning and huge libraries",
+                  "gold mines"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_7_2",
+                "question": "Tak\u1e63a\u015bil\u0101 trained scholars like:",
+                "options": [
+                  "Sachin Tendulkar",
+                  "Panini and Chanakya",
+                  "Aryabhatta alone"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q3_7_2",
+                "question": "Students at ancient universities learned by:",
+                "options": [
+                  "shouting",
+                  "copying answers",
+                  "discussion, debate, and practice"
+                ],
+                "correct": 2
+              },
+              {
+                "id": "Q4_7_2",
+                "question": "The Dharmaganja library was known as:",
+                "options": [
+                  "Ocean of Jewels",
+                  "Ocean of Fish",
+                  "Cave of Shadows"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q5_7_2",
+                "question": "Learning in ancient India focused on:",
+                "options": [
+                  "only memorising",
+                  "full development of character",
+                  "playing games all day"
+                ],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN007_7_2",
+          "title": "Short Essay: \"If I Were a Student at N\u0101land\u0101\u2026\"",
+          "description": "Students write 6\u20138 sentences describing:\n\n- what they would study\n- how their day would look\n- what they like about ancient learning\n- which part of the university they would enjoy most\n\nUpload a clear photo of the essay.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "N\u0101land\u0101 and Tak\u1e63a\u015bil\u0101 were among the world's earliest and greatest universities.",
+            "Students from many countries travelled to India to learn.",
+            "Subjects ranged from grammar and philosophy to medicine and astronomy.",
+            "Learning focused on discipline, character, and clarity of thinking.",
+            "Ancient India valued knowledge as the highest treasure.",
+            "\"A true student learns not only facts but also how to live wisely.\""
+          ]
+        }
+      },
+      {
+        "id": "f14c2505-9145-49aa-a53a-957ddb928e3b",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-29T21:58:08Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      }
+    ],
+    "COURSE008": [
+      {
+        "id": "8a440bed-9231-4a63-9b59-2116d4360b17",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      },
+      {
+        "id": "MOD008_1",
+        "title": "Karu\u1e47\u0101\u2013Bh\u0101va \u2014 The Helping Hand: Understanding Compassion",
+        "order": 1,
+        "subModule": "8.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Kind Hearts!",
+            "content": "# Hello Kind Hearts!\n\nToday we explore **Karu\u1e47\u0101\u2013Bh\u0101va**, the feeling of compassion.\n\nCompassion means:\n\n- understanding someone's feelings,\n- caring when someone struggles,\n- helping even when you don't have to,\n- choosing kindness over judgment.\n\nCompassion is like a warm light \u2014\n\nwhen you share it, it grows brighter in everyone.\n\nLet's begin with a simple but powerful story."
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udc9b Story: Riya and the Broken Water Bottle",
+            "content": "# Story: Riya and the Broken Water Bottle\n\nDuring lunch break, Riya noticed a new student, Aditi, sitting alone.\n\nHer water bottle had cracked and spilled.\n\nSome classmates giggled, others ignored her.\n\nRiya felt a small pinch in her heart \u2014\n\na feeling that whispered: **\"Go and help.\"**\n\nShe sat beside Aditi and said gently,\n\n**\"It's okay. This can happen to anyone. Come, share my bottle for today.\"**\n\nAditi smiled shyly.\n\nLater, a few other children also came and sat with them.\n\nA small act of compassion changed an entire afternoon.\n\nThat day, Riya realised:\n\n**Kindness is never small \u2014\n\nit is a beginning.**\n\n*Image suggestion: Girl sharing water bottle, other children joining, kind gesture.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83c\udf1f Big Concepts: Karu\u1e47\u0101\u2013Bh\u0101va",
+            "content": "# Big Concepts: Karu\u1e47\u0101\u2013Bh\u0101va\n\n## 1. What Is Empathy?\n\nEmpathy means:\n\n- noticing someone's feelings\n- imagining how they might feel\n- responding with care\n\nIt is the first step of compassion.\n\n*Image suggestion: Child noticing another child's sadness, understanding expression.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nLife Skills \u2192 \"Understanding emotions.\"\n\n## 2. What Does Compassion Feel Like?\n\nCompassion feels like:\n\n- warmth in the chest\n- softness in your voice\n- a gentle pull to help\n- a wish to reduce someone's pain\n\nCompassion is strength, not weakness.\n\n*Image suggestion: Heart with warmth, helping hands, kind expression.*\n\n## 3. How Compassion Helps Society\n\nWhen people practise compassion:\n\n- classrooms become safer\n- families become loving\n- friendships become stronger\n- communities become peaceful\n\nCompassion spreads \u2014 like ripples in water.\n\n*Image suggestion: Two hands helping or sharing water, ripple effect.*"
+          },
+          {
+            "type": "text",
+            "title": "\ud83d\udcac Activity: \"Kindness Challenges\" (2-Day Challenge)",
+            "content": "# Activity: \"Kindness Challenges\" (2-Day Challenge)\n\n**Instructions:**\n\nStudents choose one challenge per day:\n\n### Day 1 options:\n\n- Share something (book, snack, time).\n- Help someone quietly without telling anyone.\n- Include someone who is alone.\n\n### Day 2 options:\n\n- Say something encouraging to a classmate.\n- Listen patiently to someone's problem.\n- Help a teacher or staff member.\n\nStudents record what they felt and learned.\n\n*Image suggestion: Kindness challenge checklist, children helping.*\n\n\ud83d\udccc **CBSE Connection Note:**\n\nBuilds emotional and social skills."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ008_8_1",
+            "questions": [
+              {
+                "id": "Q1_8_1",
+                "question": "Compassion means:",
+                "options": [
+                  "Ignoring others",
+                  "Understanding and helping",
+                  "Laughing at mistakes"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q2_8_1",
+                "question": "Empathy is:",
+                "options": [
+                  "imagining someone's feelings",
+                  "solving math problems",
+                  "being loud"
+                ],
+                "correct": 0
+              },
+              {
+                "id": "Q3_8_1",
+                "question": "Riya helped Aditi because she:",
+                "options": [
+                  "wanted a reward",
+                  "felt empathy",
+                  "was told to do so"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q4_8_1",
+                "question": "Compassion creates:",
+                "options": [
+                  "fear",
+                  "stronger friendships",
+                  "more fights"
+                ],
+                "correct": 1
+              },
+              {
+                "id": "Q5_8_1",
+                "question": "A good example of daily compassion is:",
+                "options": [
+                  "sharing kindly",
+                  "teasing",
+                  "ignoring others"
+                ],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN008_8_1",
+          "title": "\"My Compassion Moment\" Reflection",
+          "description": "Students write about:\n\n- one moment when they showed compassion,\n\n**OR**\n\n- one moment they wish they had shown compassion and what they would do differently.\n\nUpload a photo of the handwritten reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Karu\u1e47\u0101\u2013Bh\u0101va means compassion.",
+            "Compassion begins with empathy.",
+            "Even small acts of kindness create big change.",
+            "Compassion strengthens friendships and builds peaceful classrooms.",
+            "\"A helping hand is the quickest path to a kinder world.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD008_2",
+        "title": "Sv\u0101dhy\u0101ya\u2013M\u0101rga \u2014 Who Am I When No One Is Watching?",
+        "order": 2,
+        "subModule": "8.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction \u2014 Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will learn about Sv\u0101dhy\u0101ya\u2013M\u0101rga \u2014 who am I when no one is watching?\n\nWe will discover:\n\n- Integrity\n- Inner honesty\n- Self-reflection prompts\n\nLet's begin!\n\n*Content will be added in subsequent updates.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ008_8_2",
+            "questions": []
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN008_8_2",
+          "title": "Self-Reflection Activity",
+          "description": "Activity details will be added.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "Content will be added in subsequent updates."
+          ]
+        }
+      },
+      {
+        "id": "f14c2505-9145-49aa-a53a-957ddb928e3b",
+        "title": "[Template] New Module",
+        "order": 999,
+        "subModule": "",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction",
+            "content": "This is a placeholder module. Please update with real content."
+          }
+        ],
+        "quizzes": [],
+        "assignment": {
+          "id": "ASSIGN_TEMPLATE",
+          "title": "Template Assignment",
+          "description": "Replace this assignment with real instructions.",
+          "dueDate": "2025-12-29T21:58:08Z"
+        },
+        "summary": {
+          "title": "Module Summary \u2014 Key Takeaways",
+          "points": [
+            "This is a template module for backend testing.",
+            "Replace with actual summary points."
+          ]
+        }
+      }
+    ]
+  }
+}

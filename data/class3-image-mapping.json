@@ -1,0 +1,125 @@
+{
+  "class": "3",
+  "description": "Mapping from image descriptions to exact filenames for Class 3",
+  "mappings": {
+    "MOD001_1": {
+      "Child touching soil, trees growing, mountains.": "earth-element-child-touching-soil.png",
+      "River, raindrops, child drinking water.": "water-element-river-child-drinking.png",
+      "child touching soil": "earth-element-child-touching-soil.png",
+      "river raindrops child drinking": "water-element-river-child-drinking.png",
+      "Candle flame, sun rays, cooking fire (safe images).": "fire-element-candle-sun-rays.png",
+      "Kids flying kites, wind blowing leaves, child breathing deeply.": "air-element-kids-flying-kites.png",
+      "Night sky, stars, open space, child pointing at sky.": "space-element-night-sky-child.png",
+      "Simple worksheet showing 5 boxes for each element.": "five-elements-nature-walk-worksheet.png"
+    },
+    "MOD001_2": {
+      "Rama, Sita, and Lakshmana walking in the forest; Rama bowing to his father.": "rama-sita-lakshmana-forest.png",
+      "Rama bowing to his father": "rama-bowing-to-father.png",
+      "Krishna helping an injured calf; children caring for animals; soft nature background.": "krishna-helping-injured-calf.png",
+      "Children caring for animals": "children-caring-for-animals.png",
+      "A colorful children's \"value crown\" template with simple shapes.": "value-crown-template.png"
+    },
+    "MOD002_1": {
+      "Simple diagram of Cat Pose; cat stretching.": "cat-pose-diagram.png",
+      "Cat stretching": "cat-stretching.png",
+      "Child doing cobra pose; cartoon snake raising head.": "cobra-pose-child.png",
+      "Cartoon snake raising head": "cartoon-snake-raising-head.png",
+      "Kids doing lion face pose; cartoon lion.": "lion-pose-kids.png",
+      "Cartoon lion": "cartoon-lion.png",
+      "Child sitting in butterfly pose; cartoon butterfly.": "butterfly-pose-child.png",
+      "Cartoon butterfly": "cartoon-butterfly.png",
+      "Children flapping wings; simple pose graphic.": "bird-pose-children-flapping.png",
+      "Card templates with animal + pose name.": "yoga-animal-cards-template.png"
+    },
+    "MOD002_2": {
+      "A glowing friendly character, soft colours, lotus or light.": "sattva-glowing-character.png",
+      "Orange flame-like friendly character jumping with energy.": "rajas-orange-flame-character.png",
+      "Cute sleepy cloud character with stars.": "tamas-sleepy-cloud-character.png",
+      "Three cups labelled Sattva/Rajas/Tamas with emotion cards.": "emotion-sorting-game-three-cups.png"
+    },
+    "MOD003_1": {
+      "Circles, triangles, squares used in rangoli designs; simple shape diagrams.": "shapes-in-rangoli.png",
+      "Simple shape diagrams": "simple-shape-diagrams.png",
+      "Simple repeating patterns; kolam/rangoli dot grids.": "repeating-patterns.png",
+      "Kolam/rangoli dot grids": "kolam-rangoli-dot-grids.png",
+      "Symmetrical flower, symmetrical rangoli designs.": "symmetrical-flower.png",
+      "Symmetrical rangoli designs": "symmetrical-rangoli-designs.png",
+      "A simple 4-column chart with sun icons.": "dot-grid-3x3-template.png",
+      "Simple kid-friendly rangoli": "sample-kid-friendly-rangoli.png"
+    },
+    "MOD003_2": {
+      "Simple diagram of clouds → rain → rivers → ponds.": "water-cycle-diagram.png",
+      "Simple cartoon map of Indian rivers.": "indian-rivers-map.png",
+      "Plants drinking water; animals near a pond.": "plants-drinking-water.png",
+      "Animals near pond": "animals-near-pond.png",
+      "Stepwell with colourful details; simple kid-friendly sketch.": "stepwell-illustration.png",
+      "Water diary chart template.": "water-diary-chart-template.png"
+    },
+    "MOD004_1": {
+      "Cartoon child laughing, bright yellow colour.": "happy-rasa-child-laughing.png",
+      "Angry face emoji-style, red tone.": "angry-rasa-face.png",
+      "Scared cartoon child with shadow behind.": "fear-rasa-scared-child.png",
+      "Crying cartoon child, rain or blue colour.": "sad-rasa-crying-child.png",
+      "Two children hugging; heart symbols.": "love-rasa-children-hugging.png",
+      "Simple 5-face worksheet with emotion names.": "rasa-faces-art-sheet-template.png"
+    },
+    "MOD004_2": {
+      "Diyas, rangoli, home lit up.": "diwali-diyas-rangoli.png",
+      "Ramlila stage, Ravana effigy.": "dussehra-ramlila-stage.png",
+      "Kites, sugarcane, decorated cow.": "pongal-kites-decorated-cow.png",
+      "Kids with safe colours; water buckets avoided.": "holi-kids-with-colors.png",
+      "Gurudwara with lights and people sharing food.": "gurpurab-gurudwara-lights.png",
+      "Colourful wheel with festival symbols.": "festival-wheel-template.png"
+    },
+    "MOD005_1": {
+      "Clever rabbit and lion story scene": "clever-rabbit-lion-story.png",
+      "3-box story map template.": "story-map-3-boxes-template.png"
+    },
+    "MOD005_2": {
+      "Simple clock drawing.": "clock-drawing.png",
+      "Raindrops falling from cloud.": "raindrops-from-cloud.png",
+      "Diya or small lamp.": "diya-small-lamp.png",
+      "Banana bunch.": "banana-bunch.png",
+      "Cartoon moon.": "cartoon-moon.png",
+      "Simple riddle template with 3 clues + answer box.": "riddle-template.png"
+    },
+    "MOD006_1": {
+      "Child entering classroom with bag, clock showing time.": "child-entering-classroom-on-time.png",
+      "Kids putting papers in dustbin, arranging shelves.": "kids-putting-papers-dustbin.png",
+      "Kids sharing stationery, helping each other.": "kids-sharing-stationery.png",
+      "Kids sitting attentively, speech bubble.": "kids-sitting-attentively.png",
+      "Turning tap off, closing books properly.": "turning-tap-off-closing-books.png",
+      "Colourful 5-star duty chart template.": "duty-star-chart-template.png"
+    },
+    "MOD006_2": {
+      "Kids breathing slowly, hands on belly.": "kids-breathing-slowly.png",
+      "Two kids facing each other, one speaking, one listening.": "two-kids-listening.png",
+      "Two children saying \"sorry\" with soft expressions.": "children-saying-sorry.png",
+      "Kids sharing a ball, happy faces.": "kids-sharing-ball-happily.png",
+      "Peace pledge card template.": "peace-pledge-card-template.png"
+    },
+    "MOD007_1": {
+      "Simple compass rose (N, S, E, W).": "compass-rose.png",
+      "Simple child-friendly outline map of India.": "india-outline-map.png",
+      "4 small icons — mountain, desert, forest, beach.": "landform-icons.png",
+      "India Gate or Parliament silhouette (simple).": "india-gate-parliament-silhouette.png",
+      "India outline map template.": "india-map-coloring-template.png"
+    },
+    "MOD007_2": {
+      "Big temple tower with Nandi statue.": "brihadeeswara-temple-nandi.png",
+      "Ajanta cave entrance + simple mural inside.": "ajanta-cave-entrance-mural.png",
+      "Kailasa temple front view (simplified).": "kailasa-temple-front-view.png",
+      "Wheel of Konark temple; stone horses.": "konark-sun-temple-wheel.png",
+      "Child-friendly outline sketches of temple tower, cave entrance, chariot wheel.": "heritage-sketchbook-template.png"
+    },
+    "MOD008_1": {
+      "Flowers with words like \"Thank you,\" \"Please,\" \"Sorry.\"": "flowers-with-kind-words.png",
+      "Child helping another child pick books.": "child-helping-pick-books.png",
+      "Child sitting cross-legged breathing slowly.": "child-breathing-calmly.png",
+      "Tall tree with smiling face.": "tall-tree-smiling-face.png",
+      "Two children comforting a sad friend.": "children-comforting-sad-friend.png",
+      "A simple plant diagram with labels for roots, stem, leaves, flowers, fruits.": "kindness-garden-plant-template.png"
+    }
+  }
+}
+

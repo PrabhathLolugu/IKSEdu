@@ -1,0 +1,2186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IKS Exam Generator - IKSEdu</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --primary: #2563eb;
+        --primary-dark: #1e40af;
+        --secondary: #7c3aed;
+        --success: #10b981;
+        --warning: #f59e0b;
+        --danger: #ef4444;
+        --bg: #f8fafc;
+        --card-bg: #ffffff;
+        --text: #1e293b;
+        --text-light: #64748b;
+        --border: #e2e8f0;
+        --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      body {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .header {
+        text-align: center;
+        color: white;
+        margin-bottom: 40px;
+        padding: 30px 20px;
+      }
+
+      .header h1 {
+        font-size: 3em;
+        font-weight: 700;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .header p {
+        font-size: 1.3em;
+        opacity: 0.95;
+        font-weight: 300;
+      }
+
+      .header .subtitle {
+        font-size: 0.9em;
+        opacity: 0.85;
+        margin-top: 8px;
+      }
+
+      .card {
+        background: var(--card-bg);
+        border-radius: 16px;
+        padding: 32px;
+        box-shadow: var(--shadow-lg);
+        margin-bottom: 24px;
+        border: 1px solid var(--border);
+      }
+
+      .section-title {
+        font-size: 1.5em;
+        font-weight: 600;
+        color: var(--primary);
+        margin-bottom: 24px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid var(--border);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .section-title::before {
+        content: "";
+        width: 4px;
+        height: 24px;
+        background: var(--primary);
+        border-radius: 2px;
+      }
+
+      .form-group {
+        margin-bottom: 24px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: var(--text);
+        font-size: 0.95em;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        padding: 12px 16px;
+        border: 2px solid var(--border);
+        border-radius: 8px;
+        font-size: 1em;
+        transition: all 0.2s;
+        font-family: inherit;
+      }
+
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+      }
+
+      .form-group textarea {
+        resize: vertical;
+        min-height: 100px;
+      }
+
+      .form-group small {
+        display: block;
+        margin-top: 6px;
+        color: var(--text-light);
+        font-size: 0.85em;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+      }
+
+      .file-upload-area {
+        border: 3px dashed var(--primary);
+        border-radius: 12px;
+        padding: 48px 24px;
+        text-align: center;
+        background: #f0f4ff;
+        cursor: pointer;
+        transition: all 0.3s;
+      }
+
+      .file-upload-area:hover {
+        background: #e0e7ff;
+        border-color: var(--secondary);
+      }
+
+      .file-upload-area.dragover {
+        background: #dbeafe;
+        border-color: var(--primary);
+        transform: scale(1.01);
+      }
+
+      .file-upload-area input[type="file"] {
+        display: none;
+      }
+
+      .file-upload-icon {
+        font-size: 3.5em;
+        margin-bottom: 16px;
+        color: var(--primary);
+      }
+
+      .file-upload-text {
+        font-size: 1.1em;
+        color: var(--text);
+        margin-bottom: 8px;
+        font-weight: 500;
+      }
+
+      .file-upload-hint {
+        font-size: 0.9em;
+        color: var(--text-light);
+      }
+
+      .file-selected {
+        margin-top: 16px;
+        padding: 16px;
+        background: #d1fae5;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border: 2px solid var(--success);
+      }
+
+      .file-selected span {
+        color: #065f46;
+        font-weight: 600;
+      }
+
+      .file-selected button {
+        background: var(--danger);
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.9em;
+        font-weight: 500;
+        transition: background 0.2s;
+      }
+
+      .file-selected button:hover {
+        background: #dc2626;
+      }
+
+      .question-types-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 12px;
+        margin-top: 12px;
+      }
+
+      .checkbox-label {
+        display: flex;
+        align-items: center;
+        padding: 14px;
+        background: #f8fafc;
+        border: 2px solid var(--border);
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+
+      .checkbox-label:hover {
+        background: #f1f5f9;
+        border-color: var(--primary);
+      }
+
+      .checkbox-label input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        margin-right: 12px;
+        cursor: pointer;
+        accent-color: var(--primary);
+      }
+
+      .checkbox-label:has(input:checked) {
+        background: #eff6ff;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+      }
+
+      .checkbox-label span {
+        font-weight: 500;
+        color: var(--text);
+      }
+
+      .checkbox-label:has(input:checked) span {
+        color: var(--primary);
+        font-weight: 600;
+      }
+
+      input[type="radio"] {
+        accent-color: var(--primary);
+      }
+
+      .material-source-option {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        background: #f8fafc;
+        border: 2px solid var(--border);
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.2s;
+        flex: 1;
+      }
+
+      .material-source-option:hover {
+        background: #f1f5f9;
+        border-color: var(--primary);
+      }
+
+      .material-source-option:has(input:checked) {
+        background: #eff6ff;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+      }
+
+      .material-source-option input[type="radio"] {
+        margin-right: 10px;
+      }
+
+      .material-source-option span {
+        font-weight: 500;
+      }
+
+      .material-source-option:has(input:checked) span {
+        color: var(--primary);
+        font-weight: 600;
+      }
+
+      .btn {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--secondary) 100%
+        );
+        color: white;
+        border: none;
+        padding: 14px 28px;
+        border-radius: 8px;
+        font-size: 1.05em;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+        width: 100%;
+        box-shadow: var(--shadow);
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .btn:active {
+        transform: translateY(0);
+      }
+
+      /* Professional Print Styles */
+      @media print {
+        body {
+          background: white;
+          padding: 0;
+        }
+
+        .header,
+        .card:not(#examPaper),
+        #inputForm,
+        .btn,
+        #loading,
+        .no-print {
+          display: none !important;
+        }
+
+        #examPaper {
+          display: block !important;
+          box-shadow: none;
+          border: none;
+          padding: 0;
+          margin: 0;
+          max-width: 100%;
+        }
+
+        .exam-paper-header {
+          background: white !important;
+          color: #000 !important;
+          border-bottom: 3px solid #000;
+          padding-bottom: 20px;
+          margin-bottom: 30px;
+          page-break-after: avoid;
+        }
+
+        .exam-paper-header h1 {
+          font-size: 24pt;
+          margin-bottom: 10px;
+          color: #000 !important;
+        }
+
+        .exam-meta-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 15px;
+          font-size: 10pt;
+          margin-top: 15px;
+        }
+
+        .exam-meta-item {
+          border: 1px solid #ddd;
+          padding: 8px;
+          border-radius: 4px;
+          background: #f9fafb !important;
+          color: #000 !important;
+        }
+
+        .question-card {
+          page-break-inside: avoid;
+          margin-bottom: 25px;
+          padding: 15px;
+          border: 1px solid #e5e7eb;
+          border-radius: 4px;
+        }
+
+        .question-header {
+          border-bottom: 1px solid #ddd;
+          padding-bottom: 10px;
+          margin-bottom: 12px;
+        }
+
+        .question-content {
+          font-size: 11pt;
+          line-height: 1.6;
+          margin-bottom: 12px;
+        }
+
+        .question-options-list li {
+          margin: 6px 0;
+          font-size: 10pt;
+          line-height: 1.5;
+          border: 1px solid #ddd;
+        }
+
+        .answer-display {
+          border-top: 2px dashed #ccc;
+          margin-top: 20px;
+          padding-top: 15px;
+          page-break-before: avoid;
+        }
+
+        @page {
+          size: A4;
+          margin: 2cm;
+        }
+      }
+
+      /* Presentation Mode Styles */
+      .presentation-mode {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: #1e293b;
+        z-index: 10000;
+        overflow-y: auto;
+        padding: 40px;
+      }
+
+      .presentation-mode #examPaper {
+        max-width: 1200px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 12px;
+        padding: 40px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      }
+
+      .presentation-controls {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        display: flex;
+        gap: 10px;
+        z-index: 10001;
+      }
+
+      .presentation-controls .btn {
+        padding: 12px 24px;
+        font-size: 14px;
+      }
+
+      /* Professional Exam Paper Styles */
+      .exam-paper-header {
+        text-align: center;
+        padding: 30px 20px;
+        background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+        color: white;
+        border-radius: 12px;
+        margin-bottom: 30px;
+      }
+
+      .exam-paper-header h1 {
+        font-size: 2.2em;
+        margin-bottom: 15px;
+        font-weight: 700;
+      }
+
+      .exam-paper-header .subtitle {
+        font-size: 1.1em;
+        opacity: 0.95;
+        margin-bottom: 20px;
+      }
+
+      .exam-meta-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .exam-meta-item {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 12px 16px;
+        border-radius: 8px;
+        backdrop-filter: blur(10px);
+      }
+
+      .exam-meta-item strong {
+        display: block;
+        font-size: 0.85em;
+        opacity: 0.9;
+        margin-bottom: 4px;
+      }
+
+      .exam-meta-item span {
+        font-size: 1.1em;
+        font-weight: 600;
+      }
+
+      .question-card {
+        background: #ffffff;
+        border: 2px solid #e5e7eb;
+        border-left: 5px solid var(--primary);
+        border-radius: 10px;
+        padding: 25px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s;
+      }
+
+      .question-card:hover {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+        transform: translateY(-2px);
+      }
+
+      .question-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 18px;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #f1f5f9;
+      }
+
+      .question-number-badge {
+        font-size: 1.4em;
+        font-weight: 700;
+        color: var(--primary);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .question-badges {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .badge {
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 0.85em;
+        font-weight: 600;
+        background: #f1f5f9;
+        color: #475569;
+      }
+
+      .badge-type {
+        background: #dbeafe;
+        color: #1e40af;
+      }
+
+      .badge-marks {
+        background: #dcfce7;
+        color: #166534;
+      }
+
+      .question-content {
+        font-size: 1.1em;
+        line-height: 1.8;
+        color: var(--text);
+        margin-bottom: 20px;
+      }
+
+      .question-options-list {
+        list-style: none;
+        padding: 0;
+        margin: 15px 0;
+      }
+
+      .question-options-list li {
+        padding: 14px 18px;
+        margin: 10px 0;
+        background: #f8fafc;
+        border: 2px solid #e2e8f0;
+        border-radius: 8px;
+        transition: all 0.2s;
+        font-size: 1em;
+        line-height: 1.6;
+      }
+
+      .question-options-list li:hover {
+        background: #f1f5f9;
+        border-color: var(--primary);
+      }
+
+      .option-label {
+        font-weight: 700;
+        color: var(--primary);
+        margin-right: 10px;
+        min-width: 30px;
+        display: inline-block;
+      }
+
+      .answer-display {
+        margin-top: 20px;
+        padding: 18px;
+        background: #ecfdf5;
+        border-left: 4px solid var(--success);
+        border-radius: 8px;
+      }
+
+      .answer-display strong {
+        color: #065f46;
+        display: block;
+        margin-bottom: 8px;
+        font-size: 1em;
+      }
+
+      .answer-display p {
+        color: #047857;
+        margin: 0;
+        line-height: 1.6;
+      }
+
+      .action-buttons {
+        display: flex;
+        gap: 12px;
+        margin-top: 40px;
+        padding-top: 30px;
+        border-top: 2px solid #e5e7eb;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .btn-group {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .btn-primary {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--secondary) 100%
+        );
+      }
+
+      .btn-success {
+        background: linear-gradient(135deg, var(--success) 0%, #059669 100%);
+      }
+
+      .btn-warning {
+        background: linear-gradient(135deg, var(--warning) 0%, #d97706 100%);
+      }
+
+      .btn-danger {
+        background: linear-gradient(135deg, var(--danger) 0%, #dc2626 100%);
+      }
+
+      .btn-info {
+        background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+      }
+
+      .btn-secondary {
+        background: linear-gradient(135deg, #64748b 0%, #475569 100%);
+      }
+
+      .btn:disabled {
+        background: #94a3b8;
+        cursor: not-allowed;
+        transform: none;
+      }
+
+      .loading {
+        display: none;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .loading.active {
+        display: block;
+      }
+
+      .spinner {
+        border: 4px solid #f3f4f6;
+        border-top: 4px solid var(--primary);
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 20px;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      .error-message,
+      .success-message {
+        padding: 16px 20px;
+        border-radius: 8px;
+        margin-bottom: 24px;
+        border-left: 4px solid;
+        font-weight: 500;
+      }
+
+      .error-message {
+        background: #fef2f2;
+        color: #991b1b;
+        border-color: var(--danger);
+      }
+
+      .success-message {
+        background: #f0fdf4;
+        color: #166534;
+        border-color: var(--success);
+      }
+
+      @media (max-width: 768px) {
+        .header h1 {
+          font-size: 2em;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .card {
+          padding: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>📚 IKS Exam Generator</h1>
+        <p>Create engaging question papers based on Indian Knowledge Systems</p>
+        <p class="subtitle">
+          Powered by Traditional Indian Knowledge Traditions
+        </p>
+      </div>
+
+      <div id="errorMessage" class="error-message" style="display: none"></div>
+      <div
+        id="successMessage"
+        class="success-message"
+        style="display: none"
+      ></div>
+
+      <!-- Input Form -->
+      <div class="card" id="inputForm">
+        <form id="examForm">
+          <div class="section-title">📋 IKS Category & Domain Selection</div>
+
+          <div class="form-group">
+            <label for="iksCategory">IKS Category *</label>
+            <select
+              id="iksCategory"
+              required
+              onchange="app.updateExamDomains()"
+            >
+              <option value="">Select IKS Category...</option>
+              <option value="Category 1 – Śāstra–Mūla Jñāna Paramparā">
+                Category 1 – Śāstra–Mūla Jñāna Paramparā (Foundational Knowledge
+                Systems)
+              </option>
+              <option value="Category 2 – Ārogya–Vidyā">
+                Category 2 – Ārogya–Vidyā (Holistic Health & Human Well-Being)
+              </option>
+              <option value="Category 3 – Vijñāna–Tattva">
+                Category 3 – Vijñāna–Tattva (Science, Mathematics & Technology
+                in IKS)
+              </option>
+              <option value="Category 4 – Kalā–Saṃskṛti">
+                Category 4 – Kalā–Saṃskṛti (Arts, Aesthetics & Cultural
+                Expression)
+              </option>
+              <option value="Category 5 – Vāṅmaya–Paramparā">
+                Category 5 – Vāṅmaya–Paramparā (Literature, Storytelling &
+                Language Traditions)
+              </option>
+              <option value="Category 6 – Samāja–Nīti">
+                Category 6 – Samāja–Nīti (Society, Leadership & Ethical Systems)
+              </option>
+              <option value="Category 7 – Bhārata–Itihāsa–Bhūgola">
+                Category 7 – Bhārata–Itihāsa–Bhūgola (Geography & Heritage of
+                India)
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="iksDomain">IKS Domain (Sanskrit) *</label>
+            <select id="iksDomain" required>
+              <option value="">Select Domain...</option>
+            </select>
+            <div
+              id="domainDescription"
+              style="
+                display: none;
+                margin-top: 10px;
+                padding: 12px;
+                background: #f0f4ff;
+                border-radius: 6px;
+                border-left: 4px solid var(--primary);
+              "
+            >
+              <strong
+                style="
+                  color: var(--primary);
+                  display: block;
+                  margin-bottom: 6px;
+                "
+                >Domain Description:</strong
+              >
+              <span
+                id="domainDescriptionText"
+                style="color: var(--text)"
+              ></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Specific Topic/Chapter (Optional)</label>
+            <input
+              type="text"
+              id="topic"
+              placeholder="e.g., Tridoṣa theory, Rāmāyaṇa, Place value system"
+            />
+          </div>
+
+          <div class="section-title">⚙️ Exam Configuration</div>
+
+          <div class="grid">
+            <div class="form-group">
+              <label for="classLevel">Class Level *</label>
+              <select id="classLevel" required>
+                <option value="">Choose a class...</option>
+                <option value="1">Class 1 (Age 6-7)</option>
+                <option value="2">Class 2 (Age 7-8)</option>
+                <option value="3">Class 3 (Age 8-9)</option>
+                <option value="4">Class 4 (Age 9-10)</option>
+                <option value="5">Class 5 (Age 10-11)</option>
+                <option value="6">Class 6 (Age 11-12)</option>
+                <option value="7">Class 7 (Age 12-13)</option>
+                <option value="8">Class 8 (Age 13-14)</option>
+                <option value="9">Class 9 (Age 14-15)</option>
+                <option value="10">Class 10 (Age 15-16)</option>
+                <option value="11">Class 11 (Age 16-17)</option>
+                <option value="12">Class 12 (Age 17-18)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="questionCount">Number of Questions *</label>
+              <select id="questionCount" required>
+                <option value="5">5 Questions</option>
+                <option value="10" selected>10 Questions</option>
+                <option value="15">15 Questions</option>
+                <option value="20">20 Questions</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="difficulty">Difficulty Level *</label>
+              <select id="difficulty" required>
+                <option value="easy">Easy</option>
+                <option value="moderate" selected>Moderate</option>
+                <option value="hard">Hard</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="totalMarks">Total Marks *</label>
+              <input
+                type="number"
+                id="totalMarks"
+                min="5"
+                step="1"
+                value="10"
+                required
+              />
+              <small
+                >Marks will be automatically distributed based on selected
+                question types</small
+              >
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Select Question Types *</label>
+            <div class="question-types-grid">
+              <label class="checkbox-label">
+                <input
+                  type="checkbox"
+                  name="questionType"
+                  value="MCQ"
+                  checked
+                />
+                <span>MCQ (1 mark)</span>
+              </label>
+              <label class="checkbox-label">
+                <input
+                  type="checkbox"
+                  name="questionType"
+                  value="True/False"
+                  checked
+                />
+                <span>True/False (1 mark)</span>
+              </label>
+              <label class="checkbox-label">
+                <input
+                  type="checkbox"
+                  name="questionType"
+                  value="Fill in the Blanks"
+                />
+                <span>Fill in the Blanks (1 mark)</span>
+              </label>
+              <label class="checkbox-label">
+                <input
+                  type="checkbox"
+                  name="questionType"
+                  value="One-line Answer"
+                />
+                <span>One-line Answer (1 mark)</span>
+              </label>
+              <label class="checkbox-label">
+                <input
+                  type="checkbox"
+                  name="questionType"
+                  value="Short Answer"
+                  checked
+                />
+                <span>Short Answer (2-3 marks)</span>
+              </label>
+              <label class="checkbox-label">
+                <input
+                  type="checkbox"
+                  name="questionType"
+                  value="Long Answer"
+                />
+                <span>Long Answer (4-5 marks)</span>
+              </label>
+              <label class="checkbox-label">
+                <input
+                  type="checkbox"
+                  name="questionType"
+                  value="Descriptive"
+                />
+                <span>Descriptive (4-5 marks)</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="questionType" value="Subjective" />
+                <span>Subjective (4-5 marks)</span>
+              </label>
+            </div>
+            <small>
+              <strong>Marks Distribution:</strong> 1 mark (MCQ, True/False, Fill
+              in the Blanks, One-line Answer) | 2-3 marks (Short Answer) | 4-5
+              marks (Long Answer, Descriptive, Subjective)
+            </small>
+          </div>
+
+          <div class="section-title">📄 Study Material</div>
+
+          <div class="form-group">
+            <label>Material Source *</label>
+            <div style="display: flex; gap: 16px; margin-bottom: 20px">
+              <label
+                class="checkbox-label"
+                style="flex: 1; justify-content: center; padding: 16px"
+              >
+                <input
+                  type="radio"
+                  name="materialSource"
+                  value="upload"
+                  checked
+                  onchange="toggleMaterialSource()"
+                  style="width: 20px; margin-right: 10px"
+                />
+                <span>📤 Upload PDF</span>
+              </label>
+              <label
+                class="checkbox-label"
+                style="flex: 1; justify-content: center; padding: 16px"
+              >
+                <input
+                  type="radio"
+                  name="materialSource"
+                  value="iksedu"
+                  onchange="toggleMaterialSource()"
+                  style="width: 20px; margin-right: 10px"
+                />
+                <span>📚 Use IKSEdu Materials</span>
+              </label>
+            </div>
+            <small
+              >Choose to upload your own PDF or use pre-existing materials from
+              IKSEdu</small
+            >
+          </div>
+
+          <div id="pdfUploadSection">
+            <div class="form-group">
+              <label>Upload Study Material (PDF) *</label>
+              <div class="file-upload-area" id="fileUploadArea">
+                <div class="file-upload-icon">📄</div>
+                <div class="file-upload-text">
+                  Click to upload or drag and drop
+                </div>
+                <div class="file-upload-hint">PDF files only (Max 10MB)</div>
+                <input type="file" id="pdfFile" accept=".pdf" />
+              </div>
+              <div
+                id="fileSelected"
+                class="file-selected"
+                style="display: none"
+              >
+                <span id="fileName"></span>
+                <button type="button" onclick="clearFile()">Remove</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="ikseduSection" style="display: none">
+            <div class="form-group">
+              <label for="moduleSelect"
+                >Select Module from IKSEdu Materials *</label
+              >
+              <select
+                id="moduleSelect"
+                onchange="updateModuleInfo()"
+                style="margin-bottom: 12px"
+              >
+                <option value="">Select a module...</option>
+              </select>
+              <div
+                id="moduleInfo"
+                style="
+                  display: none;
+                  margin-top: 8px;
+                  padding: 12px;
+                  background: #f0f4ff;
+                  border-radius: 6px;
+                  border-left: 4px solid var(--primary);
+                "
+              >
+                <strong style="color: var(--primary)">✓ Module Selected</strong>
+                <p
+                  style="margin: 8px 0 0 0; color: var(--text)"
+                  id="moduleInfoText"
+                ></p>
+              </div>
+              <small
+                >Modules are filtered based on selected class and IKS
+                domain</small
+              >
+            </div>
+            <div
+              id="moduleLoading"
+              style="
+                display: none;
+                text-align: center;
+                padding: 20px;
+                color: var(--text-light);
+              "
+            >
+              <div
+                class="spinner"
+                style="width: 30px; height: 30px; border-width: 3px"
+              ></div>
+              <p>Loading available modules...</p>
+            </div>
+          </div>
+
+          <div class="section-title">📝 Additional Information (Optional)</div>
+
+          <div class="grid">
+            <div class="form-group">
+              <label for="examDate">Exam Date</label>
+              <input type="date" id="examDate" />
+            </div>
+
+            <div class="form-group">
+              <label for="duration">Duration</label>
+              <input
+                type="text"
+                id="duration"
+                placeholder="e.g., 2 hours, 90 minutes"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="instructions">General Instructions</label>
+            <textarea
+              id="instructions"
+              rows="3"
+              placeholder="e.g., All questions are compulsory. Write answers in blue/black ink only."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label
+              for="organizeSections"
+              class="checkbox-label"
+              style="
+                display: flex;
+                align-items: center;
+                padding: 0;
+                background: none;
+                border: none;
+                cursor: pointer;
+              "
+            >
+              <input
+                type="checkbox"
+                id="organizeSections"
+                style="width: 20px; margin-right: 10px"
+              />
+              <span>Organize questions into sections (Section A, B, C)</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn" id="generateBtn">
+            ✨ Generate Exam Paper
+          </button>
+        </form>
+
+        <div class="loading" id="loading">
+          <div class="spinner"></div>
+          <p style="color: var(--text-light); font-size: 1.1em">
+            Generating your exam paper... This may take a moment.
+          </p>
+        </div>
+      </div>
+
+      <!-- Exam Paper Display -->
+      <div class="card" id="examPaper" style="display: none">
+        <div class="exam-paper-header">
+          <h1>📝 Question Paper</h1>
+          <div class="subtitle">Indian Knowledge Systems (IKS) Examination</div>
+          <div id="examMetadata" class="exam-meta-grid">
+            <!-- Metadata will be populated by JavaScript -->
+          </div>
+        </div>
+
+        <div id="questionsContainer"></div>
+
+        <div id="answerKeySection" style="display: none"></div>
+        <div id="markingSchemeSection" style="display: none"></div>
+
+        <div class="action-buttons no-print">
+          <div class="btn-group">
+            <button
+              class="btn btn-info"
+              onclick="enterPresentationMode()"
+              title="Present on screen"
+            >
+              🖥️ Present
+            </button>
+            <button
+              class="btn btn-success"
+              onclick="downloadAsPDF()"
+              title="Download as PDF"
+            >
+              📥 Download PDF
+            </button>
+            <button
+              class="btn btn-secondary"
+              onclick="window.print()"
+              title="Print exam paper"
+            >
+              🖨️ Print
+            </button>
+          </div>
+          <div class="btn-group">
+            <button
+              class="btn btn-warning"
+              onclick="toggleAnswerKey()"
+              title="Show/hide answer key"
+            >
+              🔑 Answer Key
+            </button>
+            <button
+              class="btn btn-primary"
+              onclick="exportAsJSON()"
+              title="Save as JSON"
+            >
+              💾 Save JSON
+            </button>
+            <button
+              class="btn btn-danger"
+              onclick="resetForm()"
+              title="Generate another exam"
+            >
+              🔄 New Exam
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Presentation Mode Container -->
+      <div id="presentationContainer" style="display: none"></div>
+    </div>
+
+    <script>
+      // Auto-detect API URL: use localhost for development, Render URL for production
+      // Replace 'your-service-name' with your actual Render service name
+      const API_BASE_URL =
+        window.location.hostname === "localhost" ||
+        window.location.hostname === "127.0.0.1"
+          ? "http://localhost:8001"
+          : "https://iksedu.onrender.com"; // TODO: Replace with your actual Render URL
+      let extractedText = "";
+      let currentExamData = null;
+
+      // Store dynamically loaded IKS data per class
+      let classIksData = {};
+
+      // IKS Domain mappings (fallback/descriptions)
+      const IKS_DOMAINS = {
+        "Category 1 – Śāstra–Mūla Jñāna Paramparā": {
+          "Veda–Jñāna":
+            "Core Vedic ideas, ṛta, dharma, cosmology, key hymns in translation, value frameworks",
+          "Vedāṅga–Śikṣā":
+            "Overview of the six Vedāṅgas: śikṣā, vyākaraṇa, chandas, nirukta, kalpa, jyotiṣa",
+          "Upāṅga–Vidya":
+            "Nyāya & Mīmāṃsā basics, Dharmaśāstra & Purāṇa as interpretive traditions",
+          "Ṣaḍ–Darśana":
+            "High-level overview of Sāṅkhya, Yoga, Nyāya, Vaiśeṣika, Pūrva–Mīmāṃsā, Vedānta",
+          "Itihāsa–Purāṇa":
+            "Rāmāyaṇa, Mahābhārata, Bhagavad Gītā, major Purāṇic narratives",
+          "Dharma–Śāstra":
+            "Concepts of dharma, ṛṇa, āśrama–dharma, social responsibility",
+          "Artha–Śāstra":
+            "Basic ideas from Kauṭilya: leadership, counsel, strategy, justice, public welfare",
+        },
+        "Category 2 – Ārogya–Vidyā": {
+          Āyurveda:
+            "Tridoṣa and prakṛti ideas, daily/seasonal routines, food and digestion, lifestyle guidance",
+          "Yoga–Śāstra":
+            "Asana, prāṇāyāma, relaxation, basic meditation, Yama–Niyama",
+          "Manas–Śāstra":
+            "Concepts of manas, buddhi, ahaṃkāra; sattva–rajas–tamas",
+          "Sattva–Jīvana":
+            "Linking diet, sleep, screen-time, relationships to a 'sāttvic' lifestyle",
+        },
+        "Category 3 – Vijñāna–Tattva": {
+          "Gaṇita–Śāstra":
+            "Place value, algorithms, combinatorics, geometry from Indian texts; history of zero",
+          "Jyotiṣa–Gaṇita":
+            "Motion of sun and moon, nakṣatras, calendars, tithis, seasons",
+          "Kr̥ṣi–Vṛkṣa–Śāstra":
+            "Traditional farming practices, soil and water conservation, seed diversity",
+          "Jala–Yantra–Śāstra":
+            "Stepwells, tanks, canals, rainwater harvesting, ancient hydraulic engineering",
+          "Pāka–Rasa–Śāstra":
+            "Concepts from Rasa-śāstra, preparation and purification methods, dyes, pigments",
+          "Dhātu–Tantra":
+            "Iron, copper, zinc technologies; rust-resistant iron pillars; alloy-making",
+          "Vāstu–Śilpa–Śāstra":
+            "Principles of layout, proportion, orientation; temple and town planning",
+          "Gavya–Śāstra":
+            "Cow- and animal-related knowledge traditions, pastoral cultures, ethics of animal care",
+        },
+        "Category 4 – Kalā–Saṃskṛti": {
+          "Nāṭya–Śāstra":
+            "Story enactment, basic abhinaya, rasa-bhāva concepts, stagecraft",
+          "Gāndharva–Vidya":
+            "Śruti, svara, tāla; classical and folk music; basic rāga concepts",
+          "Śilpa–Śāstra":
+            "Proportions in images, symbolism in murti-śilpa, motifs, patterns",
+          "Saṃskāra–Utsava":
+            "Meaning behind major festivals, samskāras, symbols like lamp, kalasha, rangoli",
+        },
+        "Category 5 – Vāṅmaya–Paramparā": {
+          "Paurāṇika Katha–Paramparā":
+            "Pañcatantra, Hitopadeśa, Jātaka tales, regional and tribal stories",
+          "Bhāṣā–Vyākaraṇa":
+            "Sandhi, samāsa, dhātu (root) ideas, word formation",
+          "Loka–Sāhitya":
+            "Riddles, proverbs, folk songs, lullabies, folk epics",
+        },
+        "Category 6 – Samāja–Nīti": {
+          "Dharma–Nīti–Śāstra":
+            "Duty vs rights, justice, compassion, stewardship; comparative ethics",
+          "Nṛpati–Nīti":
+            "Case studies of leaders from Rāmāyaṇa, Mahābhārata and history",
+          "Vāda–Tarka–Śāstra":
+            "Nyāya/tarka basics, structured debate formats, conflict-resolution skills",
+          "Jāti–Jñāna":
+            "Craftspeople, farmers, weavers, healers, fisherfolk, tribal knowledge",
+        },
+        "Category 7 – Bhārata–Itihāsa–Bhūgola": {
+          "Bhārata–Khaṇḍa Punyabhūmi":
+            "Rivers, mountains, kṣetra-mahatmya traditions; maps of Bhārata-varṣa",
+          "Nālandā–Takṣaśilā Paramparā":
+            "Centres of learning (Nālandā, Takṣaśilā, Ujjain, etc.), trade hubs",
+          "Tīrtha–Mārga":
+            "Char Dham, Jyotirliṅga, Śaktipeetha, Buddhist and Jain circuits",
+          "Jāti–Deśa–Saṃskṛti":
+            "State/region-wise histories, languages, festivals, dress, cuisine",
+        },
+      };
+
+      async function loadIksCategoriesAndDomains(classLevel) {
+        if (!classLevel) {
+          // Clear IKS dropdowns
+          document.getElementById("iksCategory").innerHTML =
+            '<option value="">Select Class first...</option>';
+          document.getElementById("iksDomain").innerHTML =
+            '<option value="">Select Category first...</option>';
+          return;
+        }
+
+        try {
+          const response = await fetch(
+            `${API_BASE_URL}/iks_categories_domains/${classLevel}`
+          );
+          if (!response.ok) {
+            throw new Error("Failed to load IKS data");
+          }
+
+          const data = await response.json();
+          classIksData[classLevel] = data.categories_domains || {};
+
+          // Populate IKS Category dropdown
+          const categorySelect = document.getElementById("iksCategory");
+          categorySelect.innerHTML =
+            '<option value="">Select Category...</option>';
+
+          const categories = Object.keys(classIksData[classLevel]);
+          categories.forEach((category) => {
+            const option = document.createElement("option");
+            option.value = category;
+            option.textContent = category;
+            categorySelect.appendChild(option);
+          });
+
+          // Clear domain dropdown
+          document.getElementById("iksDomain").innerHTML =
+            '<option value="">Select Category first...</option>';
+
+          console.log(
+            `Loaded ${categories.length} categories for class ${classLevel}`
+          );
+        } catch (error) {
+          console.error("Error loading IKS categories/domains:", error);
+          showError(
+            "Failed to load IKS categories and domains. Please try again."
+          );
+        }
+      }
+
+      function updateDomains() {
+        const classLevel = document.getElementById("classLevel").value;
+        const category = document.getElementById("iksCategory").value;
+        const domainSelect = document.getElementById("iksDomain");
+        const descriptionEl = document.getElementById("domainDescription");
+
+        domainSelect.innerHTML = '<option value="">Select Domain...</option>';
+        descriptionEl.textContent = "";
+        descriptionEl.style.display = "none";
+
+        if (!classLevel || !category) {
+          return;
+        }
+
+        // Use dynamically loaded data if available
+        if (classIksData[classLevel] && classIksData[classLevel][category]) {
+          const domains = classIksData[classLevel][category];
+          domains.forEach((domain) => {
+            const option = document.createElement("option");
+            option.value = domain;
+            option.textContent = domain;
+            domainSelect.appendChild(option);
+          });
+        } else if (IKS_DOMAINS[category]) {
+          // Fallback to hardcoded data
+          Object.keys(IKS_DOMAINS[category]).forEach((domain) => {
+            const option = document.createElement("option");
+            option.value = domain;
+            option.textContent = domain;
+            domainSelect.appendChild(option);
+          });
+        }
+
+        // Update modules if IKSEdu materials is selected
+        if (
+          document.querySelector('input[name="materialSource"]:checked')
+            ?.value === "iksedu"
+        ) {
+          loadAvailableModules();
+        }
+      }
+
+      // Show domain description when domain is selected
+      document
+        .getElementById("iksDomain")
+        ?.addEventListener("change", function () {
+          const classLevel = document.getElementById("classLevel").value;
+          const category = document.getElementById("iksCategory").value;
+          const domain = this.value;
+          const descriptionEl = document.getElementById("domainDescription");
+          const descriptionText = document.getElementById(
+            "domainDescriptionText"
+          );
+
+          // Try to get description from hardcoded IKS_DOMAINS (fallback)
+          if (
+            category &&
+            domain &&
+            IKS_DOMAINS[category] &&
+            IKS_DOMAINS[category][domain]
+          ) {
+            descriptionText.textContent = IKS_DOMAINS[category][domain];
+            descriptionEl.style.display = "block";
+          } else {
+            descriptionEl.style.display = "none";
+          }
+
+          // Reload modules if IKSEdu materials is selected
+          if (
+            document.querySelector('input[name="materialSource"]:checked')
+              ?.value === "iksedu"
+          ) {
+            loadAvailableModules();
+          }
+        });
+
+      // Map to store classLevel -> courseId
+      const classCourseIdMap = {};
+
+      async function getCourseIdForClass(classLevel) {
+        if (classCourseIdMap[classLevel]) return classCourseIdMap[classLevel];
+        // Fetch from backend (Supabase or API)
+        try {
+          const response = await fetch(`${API_BASE_URL}/class_info/${classLevel}`);
+          if (!response.ok) throw new Error("Failed to fetch course info");
+          const data = await response.json();
+          if (data && data.course_id) {
+            classCourseIdMap[classLevel] = data.course_id;
+            return data.course_id;
+          }
+        } catch (e) {
+          console.error("Could not fetch course_id for class", classLevel, e);
+        }
+        return null;
+      }
+
+      async function loadAvailableModules() {
+        const classLevel = document.getElementById("classLevel").value;
+        const iksDomain = document.getElementById("iksDomain").value;
+
+        if (!classLevel || !iksDomain) {
+          document.getElementById("moduleSelect").innerHTML =
+            '<option value="">Please select class and IKS domain first</option>';
+          return;
+        }
+
+        const moduleSelect = document.getElementById("moduleSelect");
+        const moduleLoading = document.getElementById("moduleLoading");
+
+        moduleSelect.innerHTML = '<option value="">Loading...</option>';
+        moduleLoading.style.display = "block";
+
+        try {
+          const url = `${API_BASE_URL}/available_modules/${classLevel}?iks_domain=${encodeURIComponent(
+            iksDomain
+          )}`;
+          console.log("Loading modules from:", url);
+
+          const response = await fetch(url);
+
+          if (!response.ok) {
+            const errorData = await response.json().catch(() => ({}));
+            console.error("API Error:", errorData);
+            throw new Error(errorData.detail || "Failed to load modules");
+          }
+
+          const data = await response.json();
+          console.log("Modules response:", data);
+          const modules = data.modules || [];
+
+          moduleSelect.innerHTML =
+            '<option value="">Select a module...</option>';
+
+          if (modules.length === 0) {
+            moduleSelect.innerHTML =
+              '<option value="">No modules found for selected class and domain</option>';
+          } else {
+            // Sort modules by order, then by subModule
+            modules.sort((a, b) => {
+              return (a.subModule || "").localeCompare(b.subModule || "");
+            });
+
+            modules.forEach((module) => {
+              const option = document.createElement("option");
+              option.value = module.id;
+              option.textContent = module.title;
+              option.dataset.textLength = module.text_length || 0;
+              option.dataset.courseId = module.course || "";
+              moduleSelect.appendChild(option);
+            });
+          }
+        } catch (error) {
+          console.error("Error loading modules:", error);
+          const errorMsg = error.message || "Unknown error";
+          moduleSelect.innerHTML = `<option value="">Error: ${errorMsg}</option>`;
+        } finally {
+          moduleLoading.style.display = "none";
+        }
+      }
+            console.warn(
+              "No modules found for class",
+              classLevel,
+              "and domain",
+              iksDomain
+            );
+            moduleSelect.innerHTML =
+              '<option value="">No modules found for selected class and domain</option>';
+          } else {
+            console.log(`Found ${modules.length} modules`);
+            // Sort modules by order, then by subModule
+            modules.sort((a, b) => {
+              if (a.order !== b.order) {
+                return (a.order || 0) - (b.order || 0);
+              }
+              // If same order, sort by subModule
+              return (a.subModule || "").localeCompare(b.subModule || "");
+            });
+
+            modules.forEach((module) => {
+              const option = document.createElement("option");
+              option.value = module.id;
+              const subModuleText = module.subModule
+                ? `${module.subModule} - `
+                : "";
+              option.textContent = `${subModuleText}${module.title}`;
+              option.dataset.textLength = module.text_length;
+              option.dataset.order = module.order || 0;
+              option.dataset.subModule = module.subModule || "";
+              moduleSelect.appendChild(option);
+            });
+          document
+            .getElementById("examForm")
+            .addEventListener("submit", async (e) => {
+              e.preventDefault();
+
+              const materialSource = document.querySelector(
+                'input[name="materialSource"]:checked'
+              )?.value;
+              let materialText = "";
+              let moduleId = null;
+
+              document.getElementById("loading").classList.add("active");
+              document.getElementById("generateBtn").disabled = true;
+              hideMessages();
+
+              try {
+                if (materialSource === "upload") {
+                  // ...existing code for upload...
+                  materialText = uploadResult.text;
+                } else {
+                  // IKSEdu: get selected module
+                  moduleId = document.getElementById("moduleSelect").value;
+                }
+
+                // Step 2: Get selected question types
+                const selectedTypes = Array.from(
+                  document.querySelectorAll('input[name="questionType"]:checked')
+                ).map((cb) => cb.value);
+
+                if (selectedTypes.length === 0) {
+                  showError("Please select at least one question type.");
+                  document.getElementById("loading").classList.remove("active");
+                  document.getElementById("generateBtn").disabled = false;
+                  return;
+                }
+
+                // Step 3: Get course_id for selected class
+                const classLevel = document.getElementById("classLevel").value;
+                const courseId = await getCourseIdForClass(classLevel);
+                if (!courseId) {
+                  showError("Could not find course for selected class.");
+                  document.getElementById("loading").classList.remove("active");
+                  document.getElementById("generateBtn").disabled = false;
+                  return;
+                }
+
+                // Step 4: Generate exam
+                const examFormData = new FormData();
+                examFormData.append("course_id", courseId);
+                examFormData.append("class_level", classLevel);
+                examFormData.append("module_id", moduleId);
+                examFormData.append("question_count", document.getElementById("questionCount").value);
+                examFormData.append("difficulty", document.getElementById("difficulty").value);
+                examFormData.append("total_marks", document.getElementById("totalMarks").value);
+                examFormData.append("iks_category", document.getElementById("iksCategory").value);
+                examFormData.append("iks_domain", document.getElementById("iksDomain").value);
+
+                // Add material source
+                if (materialSource === "upload") {
+                  examFormData.append("material_text", materialText);
+                }
+
+                const topic = document.getElementById("topic").value;
+                const examDate = document.getElementById("examDate").value;
+                const duration = document.getElementById("duration").value;
+                const instructions = document.getElementById("instructions").value;
+                const organizeSections = document.getElementById("organizeSections")?.checked;
+
+                if (topic) examFormData.append("topic", topic);
+                if (examDate) examFormData.append("exam_date", examDate);
+                if (duration) examFormData.append("duration", duration);
+                if (instructions) examFormData.append("instructions", instructions);
+                examFormData.append("organize_sections", organizeSections ? "true" : "false");
+
+                const examResponse = await fetch(`${API_BASE_URL}/generate_exam`, {
+                  method: "POST",
+                  body: examFormData,
+                });
+
+                if (!examResponse.ok) {
+                  const error = await examResponse.json();
+                  throw new Error(error.detail || "Failed to generate exam");
+                }
+
+                const examData = await examResponse.json();
+                displayExam(examData);
+              } catch (error) {
+                console.error("Error:", error);
+                showError(error.message || "Failed to generate exam");
+              } finally {
+                document.getElementById("loading").classList.remove("active");
+                document.getElementById("generateBtn").disabled = false;
+              }
+            });
+
+      function clearFile() {
+        pdfFileInput.value = "";
+        fileSelected.style.display = "none";
+        extractedText = "";
+      }
+
+      // Form submission
+      document
+        .getElementById("examForm")
+        .addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          const materialSource = document.querySelector(
+            'input[name="materialSource"]:checked'
+          )?.value;
+          let materialText = "";
+          let moduleId = null;
+
+          document.getElementById("loading").classList.add("active");
+          document.getElementById("generateBtn").disabled = true;
+          hideMessages();
+
+          try {
+            if (materialSource === "upload") {
+              // Step 1: Upload and extract PDF
+              const pdfFile = pdfFileInput.files[0];
+              if (!pdfFile) {
+                showError("Please upload a PDF file.");
+                document.getElementById("loading").classList.remove("active");
+                document.getElementById("generateBtn").disabled = false;
+                return;
+              }
+
+              const uploadFormData = new FormData();
+              uploadFormData.append("file", pdfFile);
+
+              const uploadResponse = await fetch(
+                `${API_BASE_URL}/upload_and_extract`,
+                {
+                  method: "POST",
+                  body: uploadFormData,
+                }
+              );
+
+              if (!uploadResponse.ok) {
+                const error = await uploadResponse.json();
+                throw new Error(error.detail || "Failed to process PDF");
+              }
+
+              const uploadResult = await uploadResponse.json();
+              materialText = uploadResult.text;
+            } else {
+              // Use IKSEdu materials
+              moduleId = document.getElementById("moduleSelect").value;
+              if (!moduleId) {
+                showError("Please select a module from IKSEdu materials.");
+                document.getElementById("loading").classList.remove("active");
+                document.getElementById("generateBtn").disabled = false;
+                return;
+              }
+            }
+
+            // Step 2: Get selected question types
+            const selectedTypes = Array.from(
+              document.querySelectorAll('input[name="questionType"]:checked')
+            ).map((cb) => cb.value);
+
+            if (selectedTypes.length === 0) {
+              showError("Please select at least one question type.");
+              document.getElementById("loading").classList.remove("active");
+              document.getElementById("generateBtn").disabled = false;
+              return;
+            }
+
+            // Step 3: Generate exam
+            const examFormData = new FormData();
+            examFormData.append(
+              "class_level",
+              document.getElementById("classLevel").value
+            );
+            examFormData.append(
+              "question_count",
+              Number.parseInt(document.getElementById("questionCount").value)
+            );
+            examFormData.append(
+              "difficulty",
+              document.getElementById("difficulty").value
+            );
+            examFormData.append(
+              "total_marks",
+              Number.parseFloat(document.getElementById("totalMarks").value)
+            );
+            examFormData.append(
+              "question_types",
+              JSON.stringify(selectedTypes)
+            );
+            examFormData.append(
+              "iks_category",
+              document.getElementById("iksCategory").value
+            );
+            examFormData.append(
+              "iks_domain",
+              document.getElementById("iksDomain").value
+            );
+
+            // Add material source
+            if (materialSource === "upload") {
+              examFormData.append("material_text", materialText);
+            } else {
+              examFormData.append("module_id", moduleId);
+            }
+
+            const topic = document.getElementById("topic").value;
+            const examDate = document.getElementById("examDate").value;
+            const duration = document.getElementById("duration").value;
+            const instructions = document.getElementById("instructions").value;
+            const organizeSections =
+              document.getElementById("organizeSections").checked;
+
+            if (topic) examFormData.append("topic", topic);
+            if (examDate) examFormData.append("exam_date", examDate);
+            if (duration) examFormData.append("duration", duration);
+            if (instructions) examFormData.append("instructions", instructions);
+            examFormData.append(
+              "organize_sections",
+              organizeSections.toString()
+            );
+
+            const examResponse = await fetch(`${API_BASE_URL}/generate_exam`, {
+              method: "POST",
+              body: examFormData,
+            });
+
+            if (!examResponse.ok) {
+              const error = await examResponse.json();
+              throw new Error(error.detail || "Failed to generate exam");
+            }
+
+            const examData = await examResponse.json();
+            displayExam(examData);
+          } catch (error) {
+            console.error("Error:", error);
+            showError(
+              error.message ||
+                "An error occurred while generating the exam. Please try again."
+            );
+          } finally {
+            document.getElementById("loading").classList.remove("active");
+            document.getElementById("generateBtn").disabled = false;
+          }
+        });
+
+      function displayExam(examData) {
+        currentExamData = examData;
+
+        // Hide form, show exam
+        document.getElementById("inputForm").style.display = "none";
+        document.getElementById("examPaper").style.display = "block";
+
+        // Update metadata with professional styling
+        const metadataEl = document.getElementById("examMetadata");
+        const metaItems = [];
+
+        if (examData.class_level) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>Class</strong><span>Class ${examData.class_level}</span></div>`
+          );
+        }
+        if (examData.total_questions) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>Total Questions</strong><span>${examData.total_questions}</span></div>`
+          );
+        }
+        if (examData.total_marks) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>Total Marks</strong><span>${examData.total_marks}</span></div>`
+          );
+        }
+        if (examData.difficulty) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>Difficulty</strong><span>${
+              examData.difficulty.charAt(0).toUpperCase() +
+              examData.difficulty.slice(1)
+            }</span></div>`
+          );
+        }
+        if (examData.subject) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>Subject</strong><span>${examData.subject}</span></div>`
+          );
+        }
+        if (examData.topic) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>Topic</strong><span>${examData.topic}</span></div>`
+          );
+        }
+        if (examData.exam_date) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>Date</strong><span>${examData.exam_date}</span></div>`
+          );
+        }
+        if (examData.duration) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>Duration</strong><span>${examData.duration}</span></div>`
+          );
+        }
+        if (examData.iks_category) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>IKS Category</strong><span>${examData.iks_category
+              .split("–")[0]
+              .trim()}</span></div>`
+          );
+        }
+        if (examData.iks_domain) {
+          metaItems.push(
+            `<div class="exam-meta-item"><strong>Domain</strong><span>${examData.iks_domain}</span></div>`
+          );
+        }
+
+        metadataEl.innerHTML = metaItems.join("");
+
+        // Display questions with professional styling
+        const container = document.getElementById("questionsContainer");
+        container.innerHTML = "";
+
+        // Add instructions if available
+        if (examData.instructions) {
+          const instructionsDiv = document.createElement("div");
+          instructionsDiv.className = "question-card";
+          instructionsDiv.style.background = "#fef3c7";
+          instructionsDiv.style.borderLeftColor = "#f59e0b";
+          instructionsDiv.innerHTML = `
+                    <div class="question-header">
+                        <div class="question-number-badge" style="color: #d97706;">📋 General Instructions</div>
+                    </div>
+                    <div class="question-content" style="white-space: pre-line;">${examData.instructions}</div>
+                `;
+          container.appendChild(instructionsDiv);
+        }
+
+        examData.questions.forEach((question) => {
+          const questionCard = document.createElement("div");
+          questionCard.className = "question-card";
+
+          let optionsHtml = "";
+          if (question.options && question.options.length > 0) {
+            optionsHtml = '<ul class="question-options-list">';
+            question.options.forEach((option, optIdx) => {
+              const optionLabel = String.fromCodePoint(65 + optIdx);
+              optionsHtml += `<li><span class="option-label">${optionLabel}.</span> ${option}</li>`;
+            });
+            optionsHtml += "</ul>";
+          }
+
+          let answerHtml = "";
+          if (
+            question.question_type === "MCQ" ||
+            question.question_type === "True/False"
+          ) {
+            if (question.correct_answer) {
+              answerHtml = `<div class="answer-display"><strong>✓ Correct Answer:</strong> ${question.correct_answer}</div>`;
+            }
+          } else if (question.expected_answer) {
+            answerHtml = `<div class="answer-display"><strong>Expected Answer:</strong><p>${question.expected_answer}</p></div>`;
+          }
+
+          questionCard.innerHTML = `
+                    <div class="question-header">
+                        <div class="question-number-badge">Q${
+                          question.question_number
+                        }</div>
+                        <div class="question-badges">
+                            <span class="badge badge-type">${
+                              question.question_type
+                            }</span>
+                            <span class="badge badge-marks">${
+                              question.marks
+                            } Mark${question.marks !== 1 ? "s" : ""}</span>
+                        </div>
+                    </div>
+                    <div class="question-content">${
+                      question.question_text
+                    }</div>
+                    ${optionsHtml}
+                    ${answerHtml}
+                `;
+
+          container.appendChild(questionCard);
+        });
+
+        // Add instructions if available
+        if (examData.instructions) {
+          const instructionsDiv = document.createElement("div");
+          instructionsDiv.className = "question-card";
+          instructionsDiv.style.background = "#fef3c7";
+          instructionsDiv.style.borderLeftColor = "#f59e0b";
+          instructionsDiv.innerHTML = `
+                    <div class="question-header">
+                        <div class="question-number-badge" style="color: #d97706;">📋 General Instructions</div>
+                    </div>
+                    <div class="question-content" style="white-space: pre-line;">${examData.instructions}</div>
+                `;
+          container.insertBefore(instructionsDiv, container.firstChild);
+        }
+
+        showSuccess("Exam paper generated successfully!");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function resetForm() {
+        document.getElementById("examForm").reset();
+        document.getElementById("examPaper").style.display = "none";
+        document.getElementById("inputForm").style.display = "block";
+        clearFile();
+        hideMessages();
+
+        // Reset IKS dropdowns based on selected class
+        const classLevel = document.getElementById("classLevel").value;
+        if (classLevel) {
+          loadIksCategoriesAndDomains(classLevel);
+        } else {
+          document.getElementById("iksCategory").innerHTML =
+            '<option value="">Select Class first...</option>';
+          document.getElementById("iksDomain").innerHTML =
+            '<option value="">Select Category first...</option>';
+        }
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function showError(message) {
+        const errorDiv = document.getElementById("errorMessage");
+        errorDiv.textContent = message;
+        errorDiv.style.display = "block";
+        setTimeout(() => {
+          errorDiv.scrollIntoView({ behavior: "smooth", block: "center" });
+        }, 100);
+      }
+
+      function showSuccess(message) {
+        const successDiv = document.getElementById("successMessage");
+        successDiv.textContent = message;
+        successDiv.style.display = "block";
+      }
+
+      function hideMessages() {
+        document.getElementById("errorMessage").style.display = "none";
+        document.getElementById("successMessage").style.display = "none";
+      }
+
+      function toggleAnswerKey() {
+        const answerKey = document.getElementById("answerKeySection");
+        if (answerKey.style.display === "none") {
+          if (currentExamData && currentExamData.answer_key) {
+            answerKey.innerHTML = `
+                        <div style="background: #fff3cd; border-left: 4px solid var(--warning); border-radius: 8px; padding: 20px; margin: 20px 0;">
+                            <h3 style="color: #856404; margin-bottom: 15px;">🔑 Answer Key</h3>
+                            <div style="display: grid; gap: 10px;">
+                                ${currentExamData.answer_key.answers
+                                  .map(
+                                    (ans) => `
+                                    <div style="padding: 12px; background: white; border-radius: 6px;">
+                                        <strong>Q${
+                                          ans.question_number
+                                        }</strong> (${ans.marks} mark${
+                                      ans.marks !== 1 ? "s" : ""
+                                    }) - ${ans.question_type}
+                                        ${
+                                          ans.correct_answer
+                                            ? `<br>✓ Answer: ${ans.correct_answer}`
+                                            : ""
+                                        }
+                                        ${
+                                          ans.expected_answer
+                                            ? `<br>Expected: ${ans.expected_answer}`
+                                            : ""
+                                        }
+                                    </div>
+                                `
+                                  )
+                                  .join("")}
+                            </div>
+                        </div>
+                    `;
+          }
+          answerKey.style.display = "block";
+        } else {
+          answerKey.style.display = "none";
+        }
+      }
+
+      function exportAsJSON() {
+        if (!currentExamData) {
+          showError("No exam data to export.");
+          return;
+        }
+
+        try {
+          const dataStr = JSON.stringify(currentExamData, null, 2);
+          const dataBlob = new Blob([dataStr], { type: "application/json" });
+          const url = URL.createObjectURL(dataBlob);
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = `iks_exam_${currentExamData.exam_id || "exam"}_${
+            new Date().toISOString().split("T")[0]
+          }.json`;
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          URL.revokeObjectURL(url);
+          showSuccess("Exam exported as JSON successfully!");
+        } catch (error) {
+          console.error("Error exporting JSON:", error);
+          showError("Failed to export exam as JSON.");
+        }
+      }
+
+      function enterPresentationMode() {
+        if (!currentExamData) {
+          showError("No exam data to present.");
+          return;
+        }
+
+        try {
+          const examPaper = document.getElementById("examPaper");
+          const presentationContainer = document.getElementById(
+            "presentationContainer"
+          );
+
+          // Clone the exam paper
+          const clonedPaper = examPaper.cloneNode(true);
+          clonedPaper.style.display = "block";
+
+          // Remove action buttons from presentation
+          const actionButtons = clonedPaper.querySelector(".action-buttons");
+          if (actionButtons) {
+            actionButtons.remove();
+          }
+
+          // Create presentation wrapper
+          presentationContainer.innerHTML = "";
+          presentationContainer.className = "presentation-mode";
+          presentationContainer.appendChild(clonedPaper);
+
+          // Add presentation controls
+          const controls = document.createElement("div");
+          controls.className = "presentation-controls";
+          controls.innerHTML = `
+                    <button class="btn btn-secondary" onclick="exitPresentationMode()" title="Exit presentation">
+                        ✕ Exit
+                    </button>
+                    <button class="btn btn-success" onclick="downloadAsPDF()" title="Download as PDF">
+                        📥 Download PDF
+                    </button>
+                    <button class="btn btn-info" onclick="window.print()" title="Print">
+                        🖨️ Print
+                    </button>
+                `;
+          presentationContainer.appendChild(controls);
+          presentationContainer.style.display = "block";
+
+          // Scroll to top
+          presentationContainer.scrollTo(0, 0);
+
+          showSuccess(
+            "Entered presentation mode. Press ESC or click Exit to return."
+          );
+        } catch (error) {
+          console.error("Error entering presentation mode:", error);
+          showError("Failed to enter presentation mode.");
+        }
+      }
+
+      function exitPresentationMode() {
+        const presentationContainer = document.getElementById(
+          "presentationContainer"
+        );
+        presentationContainer.style.display = "none";
+        presentationContainer.className = "";
+        presentationContainer.innerHTML = "";
+      }
+
+      // Exit presentation mode on ESC key
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          const presentationContainer = document.getElementById(
+            "presentationContainer"
+          );
+          if (
+            presentationContainer &&
+            presentationContainer.style.display !== "none"
+          ) {
+            exitPresentationMode();
+          }
+        }
+      });
+
+      function downloadAsPDF() {
+        if (!currentExamData) {
+          showError("No exam data to download.");
+          return;
+        }
+
+        try {
+          // Hide action buttons temporarily
+          const actionButtons = document.querySelectorAll(".action-buttons");
+          actionButtons.forEach((btn) => (btn.style.display = "none"));
+
+          // Trigger print dialog which can be saved as PDF
+          window.print();
+
+          // Restore buttons after a delay
+          setTimeout(() => {
+            actionButtons.forEach((btn) => (btn.style.display = "flex"));
+          }, 1000);
+
+          showSuccess(
+            'Use the print dialog to save as PDF. Select "Save as PDF" as the destination.'
+          );
+        } catch (error) {
+          console.error("Error downloading PDF:", error);
+          showError(
+            'Failed to generate PDF. Please use the Print option and select "Save as PDF".'
+          );
+        }
+      }
+    </script>
+  </body>
+</html>

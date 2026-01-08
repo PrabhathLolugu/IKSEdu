@@ -1,0 +1,2101 @@
+{
+  "class": "6",
+  "description": "Course modules for Class 6 students - 20 Modules (NO REPEAT, PROGRESSION-ALIGNED)",
+  "modules": {
+    "COURSE001": [
+      {
+        "id": "MOD001_1",
+        "title": "Veda–Jñāna — Mapping the Cosmic Order: Ṛta, Rhythm & Responsibility",
+        "order": 1,
+        "subModule": "1.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Curious Explorers!",
+            "content": "# Hello Curious Explorers!\n\nNature moves with a quiet harmony:\n\nthe sun rises every morning,\n\nbirds follow seasonal journeys,\n\nplants bloom at their own time.\n\nThe Vedas call this natural harmony **Ṛta** — the cosmic order.\n\nṚta is not just a pattern outside us.\n\nIt also teaches us how to live with balance inside ourselves.\n\nLet us explore this beautiful idea through a story and a few thoughtful activities."
+          },
+          {
+            "type": "text",
+            "title": "A. Concept: What is Ṛta?",
+            "content": "# What is Ṛta?\n\nṚta is the Vedic understanding of natural order —\n\nthe truth and rhythm behind all life.\n\n**Examples of Ṛta:**\n\n- day turning to night\n- the cycle of seasons\n- seeds sprouting and growing\n- rivers flowing to the sea\n- birds migrating with precision\n\nEach part of nature follows its inner law, without confusion or conflict.\n\nThe Vedas suggest:\n\n**\"Live in harmony with the rhythm of nature. That is dharma.\"**\n\n*Image suggestion: Seasonal cycle wheel, natural patterns.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Story: \"The Quiet Lesson of the Pipal Leaf\"",
+            "content": "# Story: \"The Quiet Lesson of the Pipal Leaf\"\n\nA young boy named Arin often felt restless.\n\nHis thoughts jumped from one idea to another, and he felt overwhelmed.\n\nOne afternoon, he sat near a stream.\n\nA single pipal leaf floated by, gently moving with the current.\n\nIt didn't struggle.\n\nIt didn't rush.\n\nIt simply followed the rhythm of the flowing water.\n\nArin watched in silence.\n\nAs he observed the leaf, he suddenly understood:\n\n**life feels calmer when actions follow a natural rhythm — not force, not hurry, but steady flow.**\n\nThis moment stayed with him.\n\nWhenever he felt confused afterward, he remembered the leaf and allowed himself to return to a balanced rhythm.\n\n*Image suggestion: Flowing river with a floating leaf, peaceful scene.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Key Ideas",
+            "content": "# Key Ideas\n\n## 1. Nature is Balanced by Rhythm\n\nEverything in the universe follows patterns that create harmony.\n\n*Image suggestion: Nature rhythm patterns (waves, spiral shells, moon phases).*\n\n## 2. Inner Rhythm Helps the Mind Stay Clear\n\nBalanced routines—sleeping, studying, resting, eating—help thoughts settle.\n\n*Image suggestion: Daily routine cycle.*\n\n## 3. Responsibility Comes from Understanding Order\n\nWhen we notice patterns, we act more thoughtfully and kindly.\n\n*Image suggestion: Sunrise or sunset, balanced life.*\n\n📌 **CBSE Connection Note:**\n\n🔬 **Science:** Reinforces ideas about cycles in nature, seasons, and ecological balance.\n\n📘 **Social Science:** Connects with themes of responsibility, order, and community well-being.\n\n📝 **Language:** Strengthens observation skills, vocabulary, and descriptive writing."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: My Day as a Rhythm Wheel",
+            "content": "# Activity 1: My Day as a Rhythm Wheel\n\n**Instructions:**\n\nCreate a simple circle and divide it into parts:\n\n- sleep\n- meals\n- study\n- play\n- rest\n- hobbies\n\nObserve whether the distribution feels balanced.\n\n*Image suggestion: Circular wheel divided into sections.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Pattern Noticing (2–3 days)",
+            "content": "# Activity 2: Pattern Noticing (2–3 days)\n\n**Instructions:**\n\nObserve one natural pattern each day:\n\n- a plant leaf opening\n- sunlight angles\n- recurring sounds\n- animal behaviour\n- sky colours\n\nRecord a short note about each.\n\n*Image suggestion: Observation journal template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Rhythm Illustration",
+            "content": "# Activity 3: Rhythm Illustration\n\n**Instructions:**\n\nDraw an image that represents rhythm in nature—waves, seasons, moon phases, or flowing water.\n\n*Image suggestion: Examples of rhythm in nature.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ001_1_1",
+            "questions": [
+              {
+                "id": "Q1_1_1",
+                "question": "Ṛta refers to:",
+                "options": ["Human rules", "The natural order of the universe", "A type of festival", "A musical instrument"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_1_1",
+                "question": "Which example shows Ṛta?",
+                "options": ["A car horn honking", "Rain falling in monsoon", "Switching on a light", "A phone ringing"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_1_1",
+                "question": "The pipal leaf in the story symbolises:",
+                "options": ["Speed", "Confusion", "Following natural rhythm", "Competition"],
+                "correct": 2
+              },
+              {
+                "id": "Q4_1_1",
+                "question": "Balanced routines help the mind by:",
+                "options": ["Making it sleepy", "Making it confused", "Keeping thoughts steady", "Stopping all problems"],
+                "correct": 2
+              },
+              {
+                "id": "Q5_1_1",
+                "question": "Living in harmony with nature is linked to:",
+                "options": ["Dharma", "Maya", "Rasa", "Artha"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN001_1_1",
+          "title": "Reflective Question: Natural Pattern Observation",
+          "description": "Describe one natural pattern you have noticed recently and explain what it taught you about balance or rhythm.\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Ṛta is the natural order that guides the universe.",
+            "Nature stays balanced because everything follows its own rhythm.",
+            "When we follow healthy routines, our mind also becomes steady.",
+            "Observing natural patterns helps us live more thoughtfully."
+          ]
+        }
+      },
+      {
+        "id": "MOD001_2",
+        "title": "Ṣaḍ–Darśana Basics — Six Windows into Knowledge: Many Paths, One Truth-Seeking",
+        "order": 2,
+        "subModule": "1.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Thoughtful Learners!",
+            "content": "# Hello Thoughtful Learners!\n\nIn life, people observe the same situation but understand it in different ways.\n\nAncient India welcomed this diversity of thinking.\n\nThe **Ṣaḍ–Darśana**—the Six Schools of Thought—show how one truth can be viewed from multiple angles, just like a mountain appears different from different sides.\n\nLet's explore these viewpoints with simple, friendly explanations."
+          },
+          {
+            "type": "text",
+            "title": "A. What is a Darśana?",
+            "content": "# What is a Darśana?\n\nDarśana means **\"a way of seeing.\"**\n\nJust as people can view a story, a picture, or a problem differently,\n\nthe darśanas show different ways of understanding:\n\n- the world,\n- the mind,\n- decisions,\n- and the self.\n\n*Image suggestion: Six windows showing different views.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Six Ways of Seeing Truth (Student-Friendly)",
+            "content": "# Six Ways of Seeing Truth (Student-Friendly)\n\n## 1. Sāṅkhya – Understanding by Sorting\n\nSāṅkhya explains the world by organising things into categories.\n\nThis is like sorting books into subjects—it brings clarity.\n\n*Image suggestion: Sorting icons.*\n\n## 2. Yoga – Understanding by Stillness\n\nYoga says the mind becomes clear when calm.\n\nA steady mind sees things without confusion.\n\n*Image suggestion: A calm lake (symbol for Yoga).*\n\n## 3. Nyāya – Understanding by Reasoning\n\nNyāya loves questions like:\n\n**\"How do we know this?\"**\n\nIt teaches careful thinking and logic.\n\n*Image suggestion: Simple reasoning graphic.*\n\n## 4. Vaiśeṣika – Understanding by Tiny Building Blocks\n\nJust like a big LEGO model made of many small pieces,\n\nVaiśeṣika says the universe is built from tiny units.\n\n*Image suggestion: LEGO blocks.*\n\n## 5. Mīmāṃsā – Understanding by Purposeful Action\n\nMīmāṃsā explains the meaning of actions.\n\nIt says every action should be thoughtful and responsible.\n\n*Image suggestion: Action symbols.*\n\n## 6. Vedānta – Understanding by Inner Reflection\n\nVedānta asks:\n\n**\"Who am I beyond labels, marks, or roles?\"**\n\nIt guides us toward deeper self-awareness.\n\n*Image suggestion: Light symbol (for Vedānta).*"
+          },
+          {
+            "type": "text",
+            "title": "C. Mini Reflection Story",
+            "content": "# Mini Reflection Story\n\nA clay pot was placed in the centre of a courtyard.\n\nPeople described it differently:\n\n- **\"It is round.\"**\n- **\"It has a handle.\"**\n- **\"It can carry water.\"**\n- **\"It is hollow.\"**\n- **\"It is smooth.\"**\n\nAll were correct—they simply looked from different sides.\n\nSimilarly, the six darśanas offer different but valid views.\n\n*Image suggestion: Clay pot viewed from different angles.*\n\n📌 **CBSE Connection Note:**\n\n📘 **Science:** Encourages observation, reasoning, classification.\n\n📐 **Math:** Supports logical thinking and stepwise analysis.\n\n📚 **Languages:** Improves descriptive writing and summarisation.\n\n🌍 **Social Science:** Teaches respect for diverse viewpoints."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Describe-from-Different-Sides",
+            "content": "# Activity 1: Describe-from-Different-Sides\n\n**Instructions:**\n\nChoose a simple object (flower, bag, stone).\n\nWrite three different descriptions of it—each from a different angle.\n\n*Image suggestion: Object viewed from multiple angles.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Thought Style Check",
+            "content": "# Activity 2: Thought Style Check\n\n**Instructions:**\n\nReflect on how you usually think:\n\nDo you sort, question, observe calmly, focus on details, or reflect inwardly?\n\nWrite a few lines.\n\n*Image suggestion: Reflection journal template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Visual Summary Chart",
+            "content": "# Activity 3: Visual Summary Chart\n\n**Instructions:**\n\nCreate a 6-box chart with one sentence for each darśana in your own words.\n\n*Image suggestion: Six-box chart template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ001_1_2",
+            "questions": [
+              {
+                "id": "Q1_1_2",
+                "question": "Darśana means:",
+                "options": ["Eating food", "A way of seeing", "Playing games", "A type of art"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_1_2",
+                "question": "Which darśana focuses on calmness?",
+                "options": ["Nyāya", "Sāṅkhya", "Yoga", "Mīmāṃsā"],
+                "correct": 2
+              },
+              {
+                "id": "Q3_1_2",
+                "question": "Which darśana asks questions to find truth?",
+                "options": ["Vedānta", "Nyāya", "Vaiśeṣika", "Mīmāṃsā"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_1_2",
+                "question": "Vaiśeṣika explains the world using:",
+                "options": ["Emotions", "Seasons", "Tiny building blocks", "Musical notes"],
+                "correct": 2
+              },
+              {
+                "id": "Q5_1_2",
+                "question": "Vedānta explores:",
+                "options": ["Maps", "Sports", "Deep self-awareness", "Cooking"],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN001_1_2",
+          "title": "Reflective Question: My Thinking Style",
+          "description": "Which of the six ways of understanding feels closest to your natural thinking style, and why?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Darśana = \"way of seeing.\"",
+            "Ancient India offered six different approaches to understanding life.",
+            "Sāṅkhya → sorting clarity",
+            "Yoga → calm focus",
+            "Nyāya → reasoning",
+            "Vaiśeṣika → small building blocks",
+            "Mīmāṃsā → meaningful action",
+            "Vedānta → inner reflection",
+            "Different viewpoints create a fuller understanding of truth."
+          ]
+        }
+      }
+    ],
+    "COURSE002": [
+      {
+        "id": "MOD002_1",
+        "title": "Manas–Śāstra — Inside the Mind: Sattva, Rajas, Tamas Explained Simply",
+        "order": 1,
+        "subModule": "2.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Mindful Explorers!",
+            "content": "# Hello Mindful Explorers!\n\nSometimes the mind feels bright and peaceful.\n\nSometimes it feels restless and jumpy.\n\nAnd sometimes it feels slow or dull.\n\nAncient Indian psychology describes these changes through three qualities called:\n\n- **Sattva** – clarity and calmness\n- **Rajas** – activity and restlessness\n- **Tamas** – heaviness and confusion\n\nThese qualities are always shifting inside us, just like weather in the sky.\n\nToday, we learn how to recognise them and how to guide our mind toward balance."
+          },
+          {
+            "type": "text",
+            "title": "A. The Three Guṇas",
+            "content": "# The Three Guṇas\n\nThe mind is made of three guṇas (qualities).\n\nThey mix like colours to form how we feel and think.\n\n## 1. Sattva – The Light of Clarity\n\nSattva feels like:\n\n- peace\n- freshness\n- honesty\n- understanding\n- joy without reason\n\n**Examples:**\n\nA morning breeze, a clean room, a solved problem, a truthful conversation.\n\n*Image suggestion: Lamp (Sattva), calm sky.*\n\n## 2. Rajas – The Energy of Movement\n\nRajas feels like:\n\n- excitement\n- hurry\n- desire\n- constant thinking\n- restlessness\n\n**Examples:**\n\nWanting to do many things at once, jumping between tasks, feeling impatient.\n\n*Image suggestion: Flame (Rajas), windy sky.*\n\n## 3. Tamas – The Weight of Stillness\n\nTamas feels like:\n\n- dullness\n- laziness\n- confusion\n- heaviness\n- lack of interest\n\n**Examples:**\n\nGetting stuck on the bed, unclear thinking, messy surroundings.\n\n*Image suggestion: Rock or cloud (Tamas), cloudy sky.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Story: \"The Three Visitors of the Mind\"",
+            "content": "# Story: \"The Three Visitors of the Mind\"\n\nIn a village lived a girl named Mira.\n\nEvery day, she imagined three visitors entering her mind:\n\n- A bright visitor dressed in white — **Sattva**\n- A fast, colourful visitor — **Rajas**\n- A slow, sleepy visitor — **Tamas**\n\nWhen Sattva visited, Mira felt calm and confident.\n\nShe solved homework easily and spoke kindly.\n\nWhen Rajas came, she rushed from one idea to another.\n\nShe felt excited but also distracted.\n\nWhen Tamas arrived, she felt too lazy to begin anything.\n\nEven simple tasks felt heavy.\n\nMira learned something important:\n\n**She could choose which visitor stayed longer.**\n\nA walk in fresh air brought back Sattva.\n\nDeep breaths reduced Rajas.\n\nCleaning her study table pushed away Tamas.\n\nSlowly, Mira understood her inner world better — one choice at a time.\n\n*Image suggestion: Three-colour wheel (white, red, dark blue), child journaling emotions.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Key Ideas",
+            "content": "# Key Ideas\n\n🌼 **Sattva brings clarity and peace.**\n\n🔥 **Rajas brings energy and restlessness.**\n\n🌙 **Tamas brings heaviness and confusion.**\n\nAll three are natural.\n\nLearning to recognise them helps us choose better actions.\n\n*Image suggestion: Abstract \"mind moods\" visual.*\n\n📌 **CBSE Connection Note:**\n\n🔬 **Science:** Connects to understanding emotions, brain–behavior links, and wellbeing.\n\n🧠 **Psychology Basics:** Introduces emotional regulation in a simple way.\n\n📝 **Language:** Strengthens descriptive writing and vocabulary of feelings.\n\n🌍 **Life Skills:** Encourages awareness, self-management, and balanced choices."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Mind Weather Check-In",
+            "content": "# Activity 1: Mind Weather Check-In\n\n**Instructions:**\n\nWrite one moment from today that felt:\n\n- sattvic\n- rajasic\n- tamasic\n\nAdd a short sentence for each.\n\n*Image suggestion: Journal template with three sections.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Colour the Three Guṇas",
+            "content": "# Activity 2: Colour the Three Guṇas\n\n**Instructions:**\n\nCreate a simple drawing using:\n\n- light colours for Sattva\n- bright colours for Rajas\n- dark colours for Tamas\n\nThis helps visualise the mind's moods.\n\n*Image suggestion: Three-colour wheel template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: The Balance Finder",
+            "content": "# Activity 3: The Balance Finder\n\n**Instructions:**\n\nList three small actions that increase Sattva:\n\nexamples — drinking water, cleaning a space, taking slow breaths, speaking kindly.\n\n*Image suggestion: Action checklist template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ002_2_1",
+            "questions": [
+              {
+                "id": "Q1_2_1",
+                "question": "Sattva mainly represents:",
+                "options": ["Confusion", "Calm clarity", "Laziness", "Anger"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_2_1",
+                "question": "Which guna is linked with restlessness?",
+                "options": ["Sattva", "Rajas", "Tamas", "None"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_2_1",
+                "question": "Tamas often feels like:",
+                "options": ["Fresh energy", "Slowness or dullness", "Curiosity", "Joy"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_2_1",
+                "question": "Which action can increase Sattva?",
+                "options": ["Being rude", "Rushing", "Cleaning a study table", "Staying confused"],
+                "correct": 2
+              },
+              {
+                "id": "Q5_2_1",
+                "question": "The story of Mira teaches that:",
+                "options": ["We must avoid all emotions", "We can choose actions that influence our inner state", "Only Sattva is real", "Rajas is always bad"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN002_2_1",
+          "title": "Reflective Question: Mind Qualities",
+          "description": "Which guna did you experience the most today, and what helped you move toward balance?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Sattva, Rajas, and Tamas are three qualities of the mind.",
+            "Sattva → clarity; Rajas → restlessness; Tamas → heaviness.",
+            "All three appear in daily life.",
+            "Becoming aware of them helps us make wiser choices.",
+            "Small actions can shift the mind toward balance."
+          ]
+        }
+      },
+      {
+        "id": "MOD002_2",
+        "title": "Sattva–Jīvana — My Daily Energy Pattern: Sleep, Screen-Time & Balance",
+        "order": 2,
+        "subModule": "2.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Balanced Learners!",
+            "content": "# Hello Balanced Learners!\n\nEvery day, our energy rises, falls, and changes.\n\nSometimes we feel alert and ready,\n\nsometimes playful and active,\n\nand sometimes tired or slow.\n\nAncient Indian wellbeing emphasises **sattva-jīvana** —\n\na lifestyle that keeps the body and mind light, balanced, and clear.\n\nToday we explore three important parts of our daily energy pattern:\n\n- sleep,\n- screen-time,\n- and balanced routines.\n\nUnderstanding these helps us stay steady and focused through the day."
+          },
+          {
+            "type": "text",
+            "title": "A. Energy Flows in a Day",
+            "content": "# Energy Flows in a Day\n\nOur energy is not the same from morning to night.\n\nIt follows natural cycles:\n\n- **morning** → fresh, clear energy\n- **afternoon** → active, busy energy\n- **evening** → slow, winding-down energy\n\nSattva-jīvana means recognising these rhythms and adjusting our habits accordingly.\n\n*Image suggestion: Daily energy cycle (morning–afternoon–evening).*"
+          },
+          {
+            "type": "text",
+            "title": "B. Three Daily Pillars",
+            "content": "# Three Daily Pillars\n\n## 1. Sleep – The Builder of Clarity\n\nGood sleep:\n\n- supports memory\n- improves mood\n- strengthens the immune system\n- brings back sattva (clarity)\n\n**Signs of healthy sleep:**\n\n- waking up refreshed\n- steady mood\n- clear thinking\n\n*Image suggestion: Simple icons for sleep, calm evening scene.*\n\n## 2. Screen-Time – The Pull of Rajas\n\nScreens increase rajasic energy (fast, excitable).\n\nToo much screen-time can lead to:\n\n- restless thoughts\n- shorter attention span\n- dry eyes\n- reduced sleep quality\n\nBalanced screen use brings more calmness and focus.\n\n*Image suggestion: Simple icons for screen, balanced lifestyle chart.*\n\n## 3. Routines – The Bridge to Stability\n\nSimple, steady routines help reduce confusion and delay.\n\n**Examples:**\n\n- fixed sleep time\n- regular meals\n- planned study-play cycle\n- short breaks for breathing or stretching\n\nThese habits create inner stability.\n\n*Image suggestion: Illustration of children doing healthy routines.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Story: \"The Day of Three Choices\"",
+            "content": "# Story: \"The Day of Three Choices\"\n\nRevanth had an interesting problem.\n\nSome days he felt energetic; other days he felt tired or distracted.\n\nOne weekend, he decided to observe himself.\n\n**Morning:**\n\nHe woke up early, stretched lightly, and drank water.\n\nHe felt bright and steady — sattvic energy.\n\n**Afternoon:**\n\nHe scrolled through videos for an hour.\n\nSuddenly his mind felt restless — rajasic energy.\n\n**Evening:**\n\nHe sat for homework but felt heavy and slow — tamasic energy.\n\nRevanth realised something important:\n\n**His actions changed his energy.\n\nAnd his energy changed how he felt.**\n\nHe began planning his day with more awareness —\n\nless screen-time, more rest, small pauses, and regular sleep.\n\nSlowly, he felt more balanced each day.\n\n*Image suggestion: Daily routine cycle, balanced lifestyle chart.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Key Ideas",
+            "content": "# Key Ideas\n\n🌼 **Good sleep brings clarity.**\n\n🔥 **Unbalanced screen-time increases restlessness.**\n\n🌿 **Simple routines create stability and focus.**\n\nSattva-jīvana is about noticing these patterns and guiding ourselves toward balance.\n\n*Image suggestion: Balanced lifestyle visual.*\n\n📌 **CBSE Connection Note:**\n\n🔬 **Science:** Relates to sleep cycles, brain rest, and healthy habits.\n\n📘 **Life Skills:** Encourages time management, discipline, and self-regulation.\n\n📝 **Language:** Builds reflective writing and observation skills.\n\n🌍 **Health Education:** Supports wellbeing topics: rest, physical activity, and mental balance."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: My Energy Graph",
+            "content": "# Activity 1: My Energy Graph\n\n**Instructions:**\n\nDraw a simple line graph showing your energy from morning to night.\n\nNote when it rises or drops.\n\n*Image suggestion: Energy graph template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Screen-Time Tracker (1–2 days)",
+            "content": "# Activity 2: Screen-Time Tracker (1–2 days)\n\n**Instructions:**\n\nRecord daily screen-time (phone, TV, games).\n\nWrite a short note on how your mind felt afterward.\n\n*Image suggestion: Screen-time tracker template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Routine Reflection",
+            "content": "# Activity 3: Routine Reflection\n\n**Instructions:**\n\nList three small routine changes that make your day smoother\n\n(e.g., drinking water morning–evening, 10-minute pre-sleep reading, 5-minute evening tidy-up).\n\n*Image suggestion: Routine checklist template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ002_2_2",
+            "questions": [
+              {
+                "id": "Q1_2_2",
+                "question": "Sattva-jīvana mainly focuses on:",
+                "options": ["Eating more sugar", "A balanced lifestyle", "Playing more video games", "Very late-night activities"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_2_2",
+                "question": "Good sleep helps the mind by:",
+                "options": ["Making it confused", "Improving clarity", "Increasing restlessness", "Reducing memory"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_2_2",
+                "question": "Too much screen-time may lead to:",
+                "options": ["Clear thinking", "Restless mind", "Stronger sleep", "Better concentration"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_2_2",
+                "question": "Simple routines are helpful because they:",
+                "options": ["Create stability", "Always cause boredom", "Make the day unpredictable", "Slow down learning"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_2_2",
+                "question": "Revanth's story shows that:",
+                "options": ["Energy does not change", "Actions influence energy levels", "Screens always help concentration", "Sleep is not important"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN002_2_2",
+          "title": "Reflective Question: Daily Routine",
+          "description": "Which part of your daily routine affects your energy the most — sleep, screens, or planning — and how can you improve it?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Our energy follows natural patterns through the day.",
+            "Sleep restores clarity and freshness.",
+            "Unbalanced screen-time increases restlessness.",
+            "Small routines help the mind stay steady.",
+            "Sattva-jīvana encourages balanced living through awareness and simple choices."
+          ]
+        }
+      }
+    ],
+    "COURSE003": [
+      {
+        "id": "MOD003_1",
+        "title": "Gaṇita–Śāstra — Algorithms of Ancient India: Stepwise Thinking",
+        "order": 1,
+        "subModule": "3.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Logical Explorers!",
+            "content": "# Hello Logical Explorers!\n\nBefore calculators, before mobiles, and even before modern maths books,\n\nIndian mathematicians discovered clever step-by-step methods to solve problems.\n\nThese stepwise methods are called **algorithms**.\n\nAn algorithm is simply:\n\na clear set of steps to arrive at a result.\n\nAncient Indian scholars like Āryabhaṭa, Bhāskara, and Piṅgala\n\nused algorithmic thinking to solve maths, create patterns, and even study poetry metres.\n\nToday, we learn how stepwise thinking helps us solve problems with calm clarity."
+          },
+          {
+            "type": "text",
+            "title": "A. What Is an Algorithm?",
+            "content": "# What Is an Algorithm?\n\nAn algorithm is not limited to maths.\n\nAny process that has clear steps is an algorithm:\n\n- tying shoelaces\n- brushing teeth\n- making a paper aeroplane\n- solving a puzzle\n- dividing numbers\n\nAncient Indian maths used beautiful and simple step methods:\n\n- addition and subtraction sequences\n- doubling and halving\n- pattern counting\n- clever shortcuts for large numbers\n\n*Image suggestion: Simple arrows showing stepwise flow, visual algorithm (e.g., brushing teeth steps).*"
+          },
+          {
+            "type": "text",
+            "title": "B. Example: \"Halve–Double Method\" (Simplified)",
+            "content": "# Example: \"Halve–Double Method\" (Simplified)\n\nSuppose you want to multiply 12 × 5.\n\nInstead of long multiplication:\n\n1. Halve one number: 12 → 6 → 3\n2. Double the other: 5 → 10 → 20\n3. Stop when the first side reaches 1\n4. Multiply 3 × 20 = 60\n\nThis kind of thinking trained the mind to look for patterns and shortcuts.\n\n(Not teaching the method formally — just showing the idea.)\n\n*Image suggestion: Number pairs chart, patterns of beads or blocks.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Story: \"The Boy Who Counted Patterns\"",
+            "content": "# Story: \"The Boy Who Counted Patterns\"\n\nA young learner named Venu disliked long sums.\n\nNumbers looked messy to him.\n\nOne day, he watched his elder sister arrange beads in rows:\n\n- 3–3–3–3 made 12\n- 4–4–4 made 12\n- 2–2–2–2–2–2 also made 12\n\nVenu realised that different patterns can lead to the same result.\n\nHe began solving his sums by breaking numbers into simple steps.\n\nSlowly, maths stopped looking scary.\n\nHe discovered that organising steps made everything feel lighter.\n\n*Image suggestion: Patterns of beads or blocks, ancient Indian maths manuscripts.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Key Ideas",
+            "content": "# Key Ideas\n\n🔢 **1. Algorithms make big problems small.**\n\n🧠 **2. Stepwise thinking removes confusion.**\n\n🌿 **3. Patterns help us find easier paths to solutions.**\n\nAncient India celebrated this clarity.\n\n*Image suggestion: Visual algorithm flow diagram.*\n\n📌 **CBSE Connection Note:**\n\n📐 **Mathematics:** Supports problem-solving, operations, factorisation, and pattern recognition.\n\n🔬 **Science:** Builds sequential thinking helpful in experiments.\n\n🧠 **Computational Thinking:** Algorithms are the basis of coding and logic.\n\n📚 **Language:** Improves sequencing, clarity, and instruction-writing."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Step Map",
+            "content": "# Activity 1: Step Map\n\n**Instructions:**\n\nChoose a simple task (e.g., packing a bag, watering a plant).\n\nWrite it as 5–7 clear steps to understand what an algorithm looks like.\n\n*Image suggestion: Step-by-step visual template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Number Pattern Table",
+            "content": "# Activity 2: Number Pattern Table\n\n**Instructions:**\n\nPick any number from 10 to 20.\n\nList all pairs that combine to make it, e.g., for 12:\n\n(6,2), (4,3), (3,4), (2,6)\n\nThis encourages pattern spotting.\n\n*Image suggestion: Number pairs chart template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Visual Sequence",
+            "content": "# Activity 3: Visual Sequence\n\n**Instructions:**\n\nDraw a 4-step sequence for:\n\n- a maths operation, OR\n- a daily routine, OR\n- a puzzle solution.\n\nUse arrows to show flow.\n\n*Image suggestion: Visual sequence template with arrows.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_1",
+            "questions": [
+              {
+                "id": "Q1_3_1",
+                "question": "An algorithm is:",
+                "options": ["A random guess", "A clear set of steps", "A story", "A decoration"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_3_1",
+                "question": "Stepwise thinking helps by:",
+                "options": ["Making problems more confusing", "Breaking problems into smaller parts", "Avoiding patterns", "Removing numbers"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_3_1",
+                "question": "Ancient Indian mathematicians used:",
+                "options": ["Only calculators", "Step methods and patterns", "Only drawings", "No maths at all"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_3_1",
+                "question": "Patterns in maths help us:",
+                "options": ["Sleep better", "Understand shortcuts", "Forget steps", "Avoid thinking"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_3_1",
+                "question": "In Venu's story, he felt better when he:",
+                "options": ["Ignored sums", "Counted patterns", "Stopped practising", "Ran away"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_1",
+          "title": "Reflective Question: Stepwise Thinking",
+          "description": "Describe one situation where breaking a task into steps helped you do it more easily.\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "An algorithm is a clear process with steps.",
+            "Ancient Indian maths used stepwise methods for clarity.",
+            "Patterns help simplify big problems.",
+            "Organising steps increases confidence and reduces confusion.",
+            "Step-by-step thinking is useful in maths, science, and daily life."
+          ]
+        }
+      },
+      {
+        "id": "MOD003_2",
+        "title": "Jala–Yantra–Śāstra — India's Water Engineering: Stepwells & Storage Wisdom",
+        "order": 2,
+        "subModule": "3.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Water Explorers!",
+            "content": "# Hello Water Explorers!\n\nLong before modern pipes or pumps, people in India built intelligent water systems that worked beautifully with nature.\n\nThese included:\n\n- stepwells (baori, vav)\n- temple tanks\n- rainwater canals\n- village ponds\n- underground channels\n\nThese structures were not only useful —\n\nthey were artistic, scientific, and environmentally balanced.\n\nToday, we discover how ancient India understood water\n\nas a treasure to be stored, shared, and respected."
+          },
+          {
+            "type": "text",
+            "title": "A. Understanding Jala–Yantra–Śāstra",
+            "content": "# Understanding Jala–Yantra–Śāstra\n\n**Jala** = water\n\n**Yantra** = mechanism\n\n**Śāstra** = knowledge\n\nJala–Yantra–Śāstra is the study of water systems, engineering, and conservation.\n\nAncient Indian communities built systems that:\n\n- stored rainwater\n- kept water cool underground\n- shared water fairly\n- lasted hundreds of years\n- required almost no machinery\n\n*Image suggestion: Ancient rainwater canal system, community water-sharing diagram.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Stepwells — Underground Water Buildings",
+            "content": "# Stepwells — Underground Water Buildings\n\nStepwells are deep wells with steps leading down to the water.\n\n**Features:**\n\n- cool temperatures even in summer\n- beautiful stone carvings\n- multiple levels for different water heights\n- used for collecting monsoon water\n\n**Examples include:**\n\nRani ki Vav (Gujarat), Chand Baori (Rajasthan), Adalaj Vav (Gujarat).\n\n*Image suggestion: Stepwell (simple drawing), cross-section of a well.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Temple Tanks — Water for Community",
+            "content": "# Temple Tanks — Water for Community\n\nMany old temples have square or rectangular tanks.\n\nThese tanks:\n\n- collected rainwater\n- recharged groundwater\n- provided clean water for daily use\n- became community meeting places\n\nThey show how water and culture were interconnected.\n\n*Image suggestion: Temple tank illustration.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Story: \"The Four Villages and the Hidden Tunnel\"",
+            "content": "# Story: \"The Four Villages and the Hidden Tunnel\"\n\nFour villages lived near a hilly region.\n\nOne summer, the rivers dried up, and people grew worried.\n\nAn old map showed a forgotten underground water channel built long ago.\n\nIt carried water from a hill reservoir quietly into the village fields.\n\nThe villagers cleaned the tunnel and repaired the reservoir.\n\nWithin weeks, water flowed again.\n\nThey realised something beautiful:\n\n**Their ancestors had designed systems not just for themselves,\n\nbut for future generations.**\n\nThe lesson stayed with them:\n\nwisdom and engineering go together.\n\n*Image suggestion: Underground channel diagram, community cooperation.*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n💧 **1. Water engineering requires creativity and care.**\n\n🧱 **2. Ancient systems were sustainable and long-lasting.**\n\n🌧️ **3. Rainwater is precious — conserving it ensures future wellbeing.**\n\n*Image suggestion: Water conservation visual.*\n\n📌 **CBSE Connection Note:**\n\n🌍 **Geography:** Connects to water bodies, groundwater, and conservation.\n\n🔧 **Science & Engineering:** Shows practical applications of design and structural thinking.\n\n🏛 **History:** Highlights India's architectural and cultural heritage.\n\n📝 **Language:** Encourages descriptive writing based on observation."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Draw a Stepwell",
+            "content": "# Activity 1: Draw a Stepwell\n\n**Instructions:**\n\nCreate a simple side view or top view of a stepwell.\n\nInclude steps, levels, and water at the bottom.\n\n*Image suggestion: Stepwell drawing template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Local Water Map",
+            "content": "# Activity 2: Local Water Map\n\n**Instructions:**\n\nMake a small map showing the water sources near your home or school:\n\ntaps, wells, tanks, small streams, ponds.\n\n*Image suggestion: Map template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: \"Water Keeper\" Pledge",
+            "content": "# Activity 3: \"Water Keeper\" Pledge\n\n**Instructions:**\n\nWrite a short pledge about one way you can save or respect water daily.\n\n*Image suggestion: Pledge template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_2",
+            "questions": [
+              {
+                "id": "Q1_3_2",
+                "question": "Jala–Yantra–Śāstra deals with:",
+                "options": ["Mountain climbing", "Water systems and engineering", "Making pottery", "Drawing maps"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_3_2",
+                "question": "Stepwells were used mainly to:",
+                "options": ["Store water underground", "Watch birds", "Grow flowers", "Store grains"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_3_2",
+                "question": "Temple tanks helped in:",
+                "options": ["Cooling fruits", "Groundwater recharge", "Painting walls", "Spreading dust"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_3_2",
+                "question": "The story of the hidden tunnel shows that:",
+                "options": ["Water is unimportant", "Ancient systems helped future generations", "Tunnels always collapse", "Villages cannot cooperate"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_3_2",
+                "question": "Rainwater is important because it:",
+                "options": ["is unlimited", "provides fresh and clean water", "falls only in winter", "damages wells"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_2",
+          "title": "Reflective Question: Ancient Water Systems",
+          "description": "Which ancient water system (stepwell, tank, canal, underground channel) do you find most interesting, and why?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "India developed advanced water engineering long ago.",
+            "Stepwells, tanks, and canals stored and shared water wisely.",
+            "These systems were artistic, scientific, and sustainable.",
+            "Understanding water patterns helps us respect and conserve it.",
+            "Water awareness protects both people and nature."
+          ]
+        }
+      },
+      {
+        "id": "MOD003_3",
+        "title": "Pāka–Rasa–Śāstra — Colors & Metals: The Early Science of Materials",
+        "order": 3,
+        "subModule": "3.3",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Young Science Explorers!",
+            "content": "# Hello Young Science Explorers!\n\nBefore modern chemistry labs existed, people in India already understood many things about materials — colours, metals, minerals, dyes, and processes that transformed them.\n\nThis early knowledge is called **Pāka–Rasa–Śāstra**,\n\nthe ancient Indian science of:\n\n- heating and cooling,\n- mixing and separating,\n- metals and minerals,\n- natural colours and pigments.\n\nToday, we explore how ancient curiosity laid the foundation for many scientific ideas we learn today."
+          },
+          {
+            "type": "text",
+            "title": "A. What is Pāka–Rasa–Śāstra?",
+            "content": "# What is Pāka–Rasa–Śāstra?\n\n**Pāka** means \"processing through heat\".\n\n**Rasa** refers to \"essence, juice, metal, chemical quality\".\n\nTogether, Pāka–Rasa–Śāstra involves:\n\n- understanding materials,\n- observing changes,\n- creating colours,\n- refining metals,\n- using heat thoughtfully.\n\nIt was not magic\n\n—it was careful observation and practice.\n\n*Image suggestion: Ancient artisans at work (illustrated).*"
+          },
+          {
+            "type": "text",
+            "title": "B. Natural Colours – The Art of Pigments",
+            "content": "# Natural Colours – The Art of Pigments\n\nAncient India used many natural dyes, such as:\n\n- **turmeric** → yellow\n- **indigo** → deep blue\n- **henna** → orange-brown\n- **madder root** → red\n- **soot/charcoal** → black\n\nPeople learned:\n\n- how to extract colour\n- how to mix colours\n- how to make them stay on cloth\n- how to use plant powders safely\n\nThis is early chemistry made simple.\n\n*Image suggestion: Natural dye sources (turmeric, indigo, henna leaves), colour palette made from natural pigments.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Metals – Early Understanding",
+            "content": "# Metals – Early Understanding\n\nAncient communities worked with metals like:\n\n- copper\n- gold\n- silver\n- iron\n- tin\n\nThey learned to:\n\n- heat metals,\n- melt and shape them,\n- make alloys (like bronze),\n- polish and strengthen instruments.\n\nThese skills required patience and observation.\n\n*Image suggestion: Simple metal tools.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Story: \"The Potter and the Unexpected Colour\"",
+            "content": "# Story: \"The Potter and the Unexpected Colour\"\n\nA potter named Ravi used a special red clay.\n\nOne day, he added a new type of dry leaf powder by mistake.\n\nWhen he baked the pot in the kiln,\n\nthe pot came out in a surprising shade of deep orange.\n\nRavi wondered:\n\n- Did the heat change the leaf powder?\n- Did the powder mix with the clay?\n- Did it react with the fire?\n\nHe repeated the process, taking notes each time.\n\nSoon, he discovered a new stable colour that became famous in nearby villages.\n\nHis careful observation turned a small mistake into new knowledge.\n\nThis is exactly how early material science grew —\n\nthrough attention, curiosity, and repeated experiments.\n\n*Image suggestion: A clay pot in different stages (raw, dried, fired).*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n🎨 **1. Natural colours come from plants, minerals, and soot.**\n\n🔥 **2. Heating and cooling change the nature of materials.**\n\n🧪 **3. Observation is the heart of early science.**\n\n*Image suggestion: Colour and material transformation visual.*\n\n📌 **CBSE Connection Note:**\n\n🔬 **Chemistry Foundations:** Links to changes in states, heating, mixing, and reactions.\n\n🎨 **Art:** Connects to natural pigments, craft traditions, and colour mixing.\n\n🧠 **Scientific Thinking:** Encourages observation, hypothesising, and recording.\n\n📚 **Language:** Supports descriptive and explanatory writing."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Colour Sources List",
+            "content": "# Activity 1: Colour Sources List\n\n**Instructions:**\n\nList three natural items (plants/spices/minerals) around you that can create colour.\n\n*Image suggestion: Natural dye sources visual.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Heat & Change Observation",
+            "content": "# Activity 2: Heat & Change Observation\n\n**Instructions:**\n\nObserve how heat changes a simple material like:\n\n- butter melting,\n- sugar caramelising,\n- clay drying in sunlight.\n\nWrite 2–3 lines about what changed.\n\n*Image suggestion: Material transformation examples.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Pigment Patch Design",
+            "content": "# Activity 3: Pigment Patch Design\n\n**Instructions:**\n\nDraw a small patch showing colours used in ancient dyes (e.g., turmeric yellow, indigo blue, henna brown).\n\n*Image suggestion: Colour palette template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_3",
+            "questions": [
+              {
+                "id": "Q1_3_3",
+                "question": "Pāka–Rasa–Śāstra is early knowledge about:",
+                "options": ["Cooking food only", "Materials, colours, and metals", "Weather and seasons", "Plants and animals"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_3_3",
+                "question": "Which plant gives a strong yellow colour?",
+                "options": ["Indigo", "Henna", "Turmeric", "Neem"],
+                "correct": 2
+              },
+              {
+                "id": "Q3_3_3",
+                "question": "Heating a material usually:",
+                "options": ["Has no effect", "Changes some of its properties", "Always makes it cold", "Turns it into gold"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_3_3",
+                "question": "Bronze is an example of:",
+                "options": ["A fruit", "An alloy", "A flower colour", "A mineral"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_3_3",
+                "question": "In the story, the potter discovered a new colour by:",
+                "options": ["Following a strict rule", "An accident followed by careful observation", "Buying expensive materials", "Ignoring changes"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_3",
+          "title": "Reflective Question: Material Changes",
+          "description": "Have you ever noticed a colour or material change around you (in the kitchen, sunlight, nature)? Describe it in a few lines.\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Pāka–Rasa–Śāstra is early material science from India.",
+            "Natural dyes come from plants, minerals, and other simple sources.",
+            "Metals were heated, shaped, and refined with skill.",
+            "Small observations led to discoveries.",
+            "Curiosity and careful attention are the foundations of scientific knowledge."
+          ]
+        }
+      }
+    ],
+    "COURSE004": [
+      {
+        "id": "MOD004_1",
+        "title": "Nāṭya–Śāstra — Angika: The Language of Movement",
+        "order": 1,
+        "subModule": "4.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Creative Explorers!",
+            "content": "# Hello Creative Explorers!\n\nBefore words were spoken, humans expressed through movement —\n\na raised hand, a smile, a nod, a step forward.\n\nThe Nāṭya–Śāstra, an ancient text on performing arts, explains that the body itself is a language.\n\nThis language is called **Angika** —\n\nthe art of using the body to communicate feelings and ideas.\n\nToday, we learn how simple movements can express different emotions and meanings without a single spoken word."
+          },
+          {
+            "type": "text",
+            "title": "A. What is Angika?",
+            "content": "# What is Angika?\n\n**Anga** = body\n\n**Angika** = expression through the body\n\nIt includes:\n\n- eyes\n- hands\n- face\n- posture\n- steps\n\nEven tiny movements can express:\n\n- joy\n- surprise\n- fear\n- respect\n- confidence\n\nAngika teaches us to become aware of how our body communicates.\n\n*Image suggestion: Hand gesture icons, simple face expression charts.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Three Forms of Angika Expression",
+            "content": "# Three Forms of Angika Expression\n\n## 1. Hasta (Hand Movements)\n\nHands can show:\n\n- calling someone\n- offering respect\n- showing direction\n- expressing beauty\n- describing shape or size\n\nIn classical dance, hand gestures (mudrās) express complete ideas.\n\n*Image suggestion: Dance mudra illustrations, hand gesture icons.*\n\n## 2. Dr̥ṣṭi (Eye Movements)\n\nEyes can speak more than words:\n\n- wide eyes → surprise\n- soft gaze → calmness\n- sharp eyes → determination\n- downward eyes → shyness\n- moving eyes → curiosity\n\n*Image suggestion: Eye expression sketches.*\n\n## 3. Sthāna (Posture)\n\nBody posture expresses mood:\n\n- upright → confidence\n- bent → fear or tiredness\n- balanced stance → readiness\n- open posture → friendliness\n\nOur body reflects our inner state.\n\n*Image suggestion: Silhouettes showing posture differences.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Mini Story: \"The Message Without Words\"",
+            "content": "# Mini Story: \"The Message Without Words\"\n\nDuring a school play, Meera forgot her line.\n\nInstead of speaking, she raised her hand gently, widened her eyes, and pointed softly.\n\nHer friends understood immediately:\n\n- her lifted hand said \"wait,\"\n- her eyes said \"I remember something,\"\n- her gesture said \"continue without me for a moment.\"\n\nThe audience didn't even notice the mistake.\n\nMeera realised something powerful:\n\n**Movement can communicate as clearly as speech.**\n\n*Image suggestion: Child using gestures, non-verbal communication scene.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Key Ideas",
+            "content": "# Key Ideas\n\n🤲 **1. The body is a natural communicator.**\n\n👀 **2. Eyes, hands, and posture express feelings.**\n\n💬 **3. Angika helps us understand others better.**\n\n*Image suggestion: Body language communication visual.*\n\n📌 **CBSE Connection Note:**\n\n🎭 **Performing Arts:** Strengthens understanding of drama, theatre, and dance.\n\n🧠 **Social Skills:** Supports empathy and reading non-verbal cues.\n\n📚 **Language:** Improves expression and comprehension without words.\n\n🧘 **Mindfulness:** Encourages awareness of body and presence."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Eye Expressions Illustration",
+            "content": "# Activity 1: Eye Expressions Illustration\n\n**Instructions:**\n\nDraw simple eyes showing three emotions:\n\njoy, surprise, determination.\n\n*Image suggestion: Eye expression template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Gesture to Meaning",
+            "content": "# Activity 2: Gesture to Meaning\n\n**Instructions:**\n\nList three hand gestures you use in daily life and write what each one expresses.\n\n*Image suggestion: Hand gesture template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Posture Awareness",
+            "content": "# Activity 3: Posture Awareness\n\n**Instructions:**\n\nStand in three different postures:\n\nupright, relaxed, bent.\n\nWrite a line on how each posture feels inside.\n\n*Image suggestion: Posture awareness guide.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_1",
+            "questions": [
+              {
+                "id": "Q1_4_1",
+                "question": "Angika refers to:",
+                "options": ["Singing loudly", "Body-based expression", "Running fast", "Writing poems"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_4_1",
+                "question": "Which is a part of Angika?",
+                "options": ["Fingers, eyes, posture", "Only legs", "Only words", "Only costumes"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_4_1",
+                "question": "Wide eyes usually show:",
+                "options": ["Sleep", "Surprise", "Anger", "Forgetfulness"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_4_1",
+                "question": "A straight upright posture suggests:",
+                "options": ["Confidence", "Confusion", "Fear", "Tiredness"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_4_1",
+                "question": "The mini story teaches that:",
+                "options": ["Lines must always be perfect", "Movement can communicate meaning", "Only speaking matters", "Plays cannot be fixed"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_1",
+          "title": "Reflective Question: Non-Verbal Communication",
+          "description": "Describe one moment when your expression (eyes, hands, or posture) communicated something without words.\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Angika is body-based expression from the Nāṭya–Śāstra.",
+            "Eyes, hands, and posture can express many emotions.",
+            "Non-verbal communication helps us understand situations clearly.",
+            "Awareness of movement deepens confidence and empathy.",
+            "Expression is not only spoken — the whole body speaks."
+          ]
+        }
+      },
+      {
+        "id": "MOD004_2",
+        "title": "Saṃskāra–Utsava — Festivals as Stories of Time & Community",
+        "order": 2,
+        "subModule": "4.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Culture Explorers!",
+            "content": "# Hello Culture Explorers!\n\nFestivals are more than decorations, sweets, or holidays.\n\nThey are stories of time, lessons from nature, and moments of togetherness.\n\nEvery region of India celebrates festivals in its own style, but behind each celebration lies a deeper meaning.\n\nFestivals teach us:\n\n- to notice the seasons,\n- to thank nature,\n- to remember wisdom,\n- and to strengthen community bonds.\n\nToday, we explore a few Indian festivals and the gentle messages they carry."
+          },
+          {
+            "type": "text",
+            "title": "A. What Are Festivals?",
+            "content": "# What Are Festivals?\n\nA festival is a day (or many days) when a community:\n\n- remembers a story,\n- celebrates a season,\n- performs rituals,\n- expresses gratitude,\n- shares joy with others.\n\nEach festival reflects time, values, and harmony with nature.\n\n*Image suggestion: Seasonal festival chart, community activities during festivals.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Four Festivals & Their Deeper Meaning",
+            "content": "# Four Festivals & Their Deeper Meaning\n\n## 1. Makar Sankranti / Pongal / Lohri — Celebration of the Sun\n\nThese mid-January festivals mark:\n\n- the sun turning northward (uttarāyaṇa),\n- harvest time,\n- new beginnings.\n\n**Meaning:**\n\ngratitude for food, sun, soil, and farmers.\n\n*Image suggestion: Pongal pots, harvest scene.*\n\n## 2. Onam — Celebration of Harmony\n\nOnam welcomes the spirit of King Mahabali.\n\nIt celebrates:\n\n- equality,\n- unity,\n- joy in simple living.\n\n**Meaning:**\n\neveryone's happiness matters.\n\n*Image suggestion: Onam pookalam, community celebration.*\n\n## 3. Guru Purnima — Day of Respect\n\nA day for thanking:\n\n- teachers,\n- guides,\n- people who help us grow.\n\n**Meaning:**\n\nlearning is a sacred journey.\n\n*Image suggestion: Teacher-student respect scene.*\n\n## 4. Diwali — Light Within and Around\n\nDiwali celebrates:\n\n- victory of inner light over darkness,\n- renewal,\n- family bonding.\n\n**Meaning:**\n\ncleaning inside and outside brings clarity and peace.\n\n*Image suggestion: Diwali lamps, family celebration.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Story: \"The Festival Without a Name\"",
+            "content": "# Story: \"The Festival Without a Name\"\n\nIn a small town, children noticed that their elders celebrated many festivals,\n\nbut the children wanted a festival of their own.\n\nThey created a new tradition:\n\n- planting a tree together,\n- cleaning a part of the neighbourhood,\n- sharing a story circle in the evening.\n\nThey called it **\"Sparsha Utsava\"** — The Festival of Togetherness.\n\nSoon, even elders joined in.\n\nThe children realised something beautiful:\n\n**A festival is not only about colours and sweets —\n\nit is about caring for the world and caring for each other.**\n\n*Image suggestion: Illustration of children celebrating together, community activities.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Key Ideas",
+            "content": "# Key Ideas\n\n🌞 **1. Festivals connect us to time and nature.**\n\n🤝 **2. They bring people together.**\n\n🌿 **3. Gratitude is the heart of every celebration.**\n\n*Image suggestion: Map of India showing regional variations, festival celebration scenes.*\n\n📌 **CBSE Connection Note:**\n\n🌍 **Social Science:** Understanding culture, community, and traditions.\n\n🌱 **Environmental Studies:** Recognising seasonal changes and their links to festivals.\n\n📚 **Language:** Strengthens explanation, comparison, and cultural vocabulary.\n\n🎭 **Arts:** Creativity through festival wheels, symbols, and stories."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Festival Wheel",
+            "content": "# Activity 1: Festival Wheel\n\n**Instructions:**\n\nCreate a simple circular wheel showing four festivals and the season or natural event linked with each.\n\n*Image suggestion: Festival wheel template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Message Behind a Festival",
+            "content": "# Activity 2: Message Behind a Festival\n\n**Instructions:**\n\nChoose a festival you celebrate.\n\nWrite 3–4 lines about the deeper message it teaches.\n\n*Image suggestion: Reflection template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Community Kindness Plan",
+            "content": "# Activity 3: Community Kindness Plan\n\n**Instructions:**\n\nDesign one small act that could become part of a \"community festival\":\n\nclean-up, planting, gifting handmade cards, helping elders.\n\n*Image suggestion: Community kindness plan template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_2",
+            "questions": [
+              {
+                "id": "Q1_4_2",
+                "question": "Festivals often reflect:",
+                "options": ["Random choices", "Nature and time", "Only sweets", "Only shopping"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_4_2",
+                "question": "Makar Sankranti is linked with:",
+                "options": ["Rainy season", "Sun's northward movement", "Winter snow", "Moonrise"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_4_2",
+                "question": "Guru Purnima reminds us to:",
+                "options": ["Watch movies", "Thank our teachers and guides", "Sleep longer", "Avoid learning"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_4_2",
+                "question": "Diwali teaches:",
+                "options": ["How to eat more sweets", "Light over darkness", "How to run fast", "How to pack bags"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_4_2",
+                "question": "In the story, the children created a festival that focused on:",
+                "options": ["Buying expensive gifts", "Caring for nature and each other", "Loud celebrations", "Only decorations"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_2",
+          "title": "Reflective Question: Festival Values",
+          "description": "Choose any festival you celebrate. What is one meaningful value or lesson it teaches you?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Festivals are celebrations of time, nature, and community.",
+            "They express gratitude, unity, and joy.",
+            "Each festival carries a deeper message beyond the external rituals.",
+            "Sharing celebrations builds stronger bonds.",
+            "Even simple acts of kindness can become meaningful traditions."
+          ]
+        }
+      },
+      {
+        "id": "MOD004_3",
+        "title": "Nṛtya–Saṅgīta Saṃskṛti — Rhythm & Movement: How Dance Tells a Story",
+        "order": 3,
+        "subModule": "4.3",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Expressive Learners!",
+            "content": "# Hello Expressive Learners!\n\nDance is not only about steps.\n\nMusic is not only about sound.\n\nTogether, dance (nṛtya) and music (saṅgīta) create a powerful language that can express emotions, stories, and moods without speaking a single word.\n\nAcross India, different regions developed their own beautiful styles of dance—some graceful and slow, some energetic and fast, all full of meaning.\n\nToday, we explore how rhythm and movement work together to tell a story."
+          },
+          {
+            "type": "text",
+            "title": "A. How Dance Communicates",
+            "content": "# How Dance Communicates\n\nDance uses:\n\n- body movements,\n- rhythm,\n- music,\n- expressions,\n- hand gestures,\n- footwork,\n- patterns,\n\nto show:\n\n- joy,\n- courage,\n- devotion,\n- sadness,\n- playfulness,\n- celebration.\n\nEvery movement carries meaning.\n\n*Image suggestion: Silhouettes of dancers, dance performance scene.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Rhythm – The Heart of Dance",
+            "content": "# Rhythm – The Heart of Dance\n\nRhythm is the steady beat that keeps the dance flowing.\n\nIn Indian dance:\n\n- **Tāla** → rhythm cycle\n- **Laya** → speed (slow, medium, fast)\n- **Śruti/Svara** → musical notes\n\nA dancer listens carefully and moves in harmony with rhythmic patterns.\n\n*Image suggestion: Rhythm patterns (e.g., slow-fast cycles), a drum or rhythmic instrument.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Three Simple Dance Elements",
+            "content": "# Three Simple Dance Elements\n\n## 1. Footwork (Pāda)\n\nPatterns made with heels, toes, and stamping.\n\n*Image suggestion: Diagram of step patterns.*\n\n## 2. Hand Movements (Hasta)\n\nUsed to show objects, emotions, animals, and ideas.\n\n*Image suggestion: Simple hand gesture illustrations.*\n\n## 3. Expressions (Bhāva)\n\nEyes, eyebrows, smile, and face express feelings.\n\nTogether, these elements help create a story.\n\n*Image suggestion: Expression examples.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Story: \"The Dance That Needed No Words\"",
+            "content": "# Story: \"The Dance That Needed No Words\"\n\nIn a small cultural event, two dancers performed a short piece.\n\nThey did not speak a single line, yet the audience understood everything.\n\n- Their slow steps showed the rising sun.\n- Their hand gesture showed birds flying.\n- Their expressions showed joy and wonder.\n- Their rhythmic pattern showed excitement as the day began.\n\nAt the end, children in the audience said,\n\n**\"It felt like the story was happening right in front of us!\"**\n\nThe dancers showed something important:\n\n**Dance becomes a story when rhythm, movement, and expression come together.**\n\n*Image suggestion: Dance performance scene, audience watching.*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n💃 **1. Dance uses movement to express ideas.**\n\n🎵 **2. Rhythm gives structure to dance.**\n\n😊 **3. Expressions add meaning and emotion.**\n\n*Image suggestion: Dance elements visual.*\n\n📌 **CBSE Connection Note:**\n\n🎭 **Performing Arts:** Builds awareness of dance structure and expression.\n\n🎵 **Music:** Supports understanding of rhythm and beat cycles.\n\n🧠 **Life Skills:** Improves confidence, body awareness, and emotional expression.\n\n📚 **Language:** Improves descriptive and narrative skills."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Rhythm Clap Pattern",
+            "content": "# Activity 1: Rhythm Clap Pattern\n\n**Instructions:**\n\nCreate a simple rhythm (slow–slow–fast–fast).\n\nClap it 2–3 times and note how the pattern feels.\n\n*Image suggestion: Rhythm pattern template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Story Through Hands",
+            "content": "# Activity 2: Story Through Hands\n\n**Instructions:**\n\nUse only hand movements to show any one of these:\n\na flower, rain, a bird, the sun, a river.\n\nDraw or describe the gesture.\n\n*Image suggestion: Hand gesture template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Expression Mirror",
+            "content": "# Activity 3: Expression Mirror\n\n**Instructions:**\n\nStand in front of a mirror and try three expressions:\n\njoy, surprise, courage.\n\nWrite one line on how each expression changes your face.\n\n*Image suggestion: Expression guide.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_3",
+            "questions": [
+              {
+                "id": "Q1_4_3",
+                "question": "Tāla refers to:",
+                "options": ["A costume", "A rhythm pattern", "A type of dance floor", "A musical instrument"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_4_3",
+                "question": "Expressions in dance are shown mainly through:",
+                "options": ["Shoes", "Hands only", "Face and eyes", "Lights"],
+                "correct": 2
+              },
+              {
+                "id": "Q3_4_3",
+                "question": "Footwork in dance helps to:",
+                "options": ["Tell stories through movement", "Stop music", "Confuse the audience", "Make no sound"],
+                "correct": 0
+              },
+              {
+                "id": "Q4_4_3",
+                "question": "In the story, the dancers showed the rising sun through:",
+                "options": ["A spoken line", "A hand gesture", "A costume change", "A picture"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_4_3",
+                "question": "Dance becomes meaningful when:",
+                "options": ["Movements are random", "Rhythm, movement, and expression combine", "Music is very loud", "The dancer stands still"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_3",
+          "title": "Reflective Question: Dance Story",
+          "description": "If you had to show a simple story through dance (without speaking), what story would you choose and how would you show it?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Dance (nṛtya) and music (saṅgīta) form a powerful expressive language.",
+            "Rhythm provides structure, pace, and energy.",
+            "Movements, hand gestures, and expressions communicate stories.",
+            "Every region of India has unique dance traditions.",
+            "Dance teaches confidence, creativity, and emotional expression."
+          ]
+        }
+      }
+    ],
+    "COURSE005": [
+      {
+        "id": "MOD005_1",
+        "title": "Jātaka & Tribal Tales — Wisdom from Unlikely Places: The Story Behind Stories",
+        "order": 1,
+        "subModule": "5.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Story Explorers!",
+            "content": "# Hello Story Explorers!\n\nStories do not come only from famous books or well-known heroes.\n\nSome of the deepest lessons come from:\n\n- wandering monks,\n- forest communities,\n- simple animals,\n- ordinary people,\n- and travellers from faraway lands.\n\nTwo rich storytelling traditions are:\n\n- **Jātaka tales** — stories from Buddhist tradition, filled with moral wisdom.\n- **Tribal and folk tales** — stories from India's many indigenous communities.\n\nToday, we explore how these stories carry everyday wisdom in simple, powerful ways."
+          },
+          {
+            "type": "text",
+            "title": "A. What Are Jātaka Tales?",
+            "content": "# What Are Jātaka Tales?\n\nJātaka tales describe the earlier lives of the Buddha —\n\noften as a wise human, animal, bird, or even a tree.\n\nThey teach values like:\n\n- kindness\n- truth\n- patience\n- intelligence\n- compassion\n\nThese stories use simple situations to explain big ideas.\n\n*Image suggestion: Animals from Jātaka tales, forest scenes.*"
+          },
+          {
+            "type": "text",
+            "title": "B. What Are Tribal / Indigenous Tales?",
+            "content": "# What Are Tribal / Indigenous Tales?\n\nIndia's tribal communities — such as Gond, Santhal, Bhil, Mizo, Khasi, Toda, and many others —\n\nhave vibrant oral storytelling traditions.\n\nThese stories often explain:\n\n- nature and seasons\n- animals and forests\n- clever solutions\n- courage and honesty\n- harmony with the environment\n\nTheir stories reflect deep respect for the natural world.\n\n*Image suggestion: Tribal art patterns (Gond, Warli), forest scenes, children telling stories outdoors.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Short Story: \"The Little Bird's Kindness\"",
+            "content": "# Short Story: \"The Little Bird's Kindness\"\n\nA small bird lived in a forest that was growing very hot.\n\nOne day, a fire broke out.\n\nAll the animals ran to safety, except a little bird.\n\nShe flew to a lake, dipped her wings in water,\n\nand shook tiny droplets onto the fire.\n\nThe trees said, **\"Your drops are too small.\n\nHow will this help?\"**\n\nThe bird replied,\n\n**\"I am doing what I can.\"**\n\nSeeing her courage, the clouds gathered and sent rain.\n\nThe fire finally stopped.\n\nThe forest understood:\n\n**Sometimes, small kindness creates big change.**\n\n*Image suggestion: Simple symbolic illustrations (bird + water droplet), forest fire scene.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Key Ideas",
+            "content": "# Key Ideas\n\n🌿 **1. Stories carry wisdom through simple characters.**\n\n🐦 **2. Kind actions, even small ones, make a difference.**\n\n🌍 **3. Tribal tales celebrate nature and community harmony.**\n\n*Image suggestion: Storytelling scene, nature harmony visual.*\n\n📌 **CBSE Connection Note:**\n\n📚 **Literature:** Enhances reading comprehension and imagination.\n\n🌱 **Environmental Studies:** Encourages respect for nature, animals, and forests.\n\n🧠 **Life Skills:** Builds empathy, courage, and problem-solving.\n\n🎨 **Art Integration:** Connects storytelling with drawing and symbolism."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Character Wisdom Map",
+            "content": "# Activity 1: Character Wisdom Map\n\n**Instructions:**\n\nChoose a Jātaka or tribal tale character.\n\nWrite three qualities you learned from the character.\n\n*Image suggestion: Character map template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Mini Nature Tale",
+            "content": "# Activity 2: Mini Nature Tale\n\n**Instructions:**\n\nWrite a short story (4–5 lines) using:\n\none animal + one tree + one message.\n\n*Image suggestion: Story writing template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Story Symbol Drawing",
+            "content": "# Activity 3: Story Symbol Drawing\n\n**Instructions:**\n\nDraw a symbolic image for one story idea:\n\nkindness, courage, respect for nature, cleverness.\n\n*Image suggestion: Symbol drawing template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_1",
+            "questions": [
+              {
+                "id": "Q1_5_1",
+                "question": "Jātaka tales often teach:",
+                "options": ["Maths formulas", "Moral values", "Cooking techniques", "Sports rules"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_1",
+                "question": "Tribal stories usually connect strongly with:",
+                "options": ["Factories", "Forests and nature", "Robots", "Trains and buses"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_5_1",
+                "question": "In the story, the little bird helped by:",
+                "options": ["Flying away", "Bringing water drop by drop", "Asking others to do all the work", "Hiding in a tree"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_5_1",
+                "question": "The fire stopped because:",
+                "options": ["A single drop was enough", "The clouds and rain helped", "The bird shouted loudly", "The animals pushed stones"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_5_1",
+                "question": "A lesson from the story is:",
+                "options": ["Only big actions matter", "Small kindness can inspire big change", "Animals cannot help forests", "We should wait for others to act"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_1",
+          "title": "Reflective Question: Acts of Kindness",
+          "description": "Think of a small act of kindness you did recently. How did it make you or someone else feel?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Jātaka tales and tribal stories carry deep wisdom in simple forms.",
+            "Characters like animals, birds, and forest beings teach values naturally.",
+            "Small actions can create big impact.",
+            "Stories strengthen empathy, imagination, and understanding of nature.",
+            "Every culture holds unique lessons through storytelling."
+          ]
+        }
+      },
+      {
+        "id": "MOD005_2",
+        "title": "Bhāṣā–Vyākaraṇa — Sandhi Made Simple: How Words Join & Change Sound",
+        "order": 2,
+        "subModule": "5.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Language Explorers!",
+            "content": "# Hello Language Explorers!\n\nWords are like living things —\n\nthey stretch, soften, blend, and change sound when they meet each other.\n\nIn Sanskrit (and many Indian languages), this \"joining of sounds\" is called **Sandhi**.\n\nSandhi is not difficult.\n\nIt simply shows how two sounds come together smoothly,\n\njust like two colours mixing or two waves meeting gently.\n\nToday, we learn how simple sound changes happen in everyday words."
+          },
+          {
+            "type": "text",
+            "title": "A. What is Sandhi?",
+            "content": "# What is Sandhi?\n\nSandhi means **joining**.\n\nWhen two words come close, their sounds may:\n\n- merge,\n- lengthen,\n- soften,\n- or transform slightly.\n\nThis makes speaking smoother and more natural.\n\nSandhi happens even in English:\n\n- \"go + in\" → \"goin'\" (in fast speech)\n- \"do + you\" → \"d'you\" (informal speech)\n\nBut in Sanskrit, Sandhi follows clear rules.\n\n*Image suggestion: Two vowel symbols merging into one, flowing line drawing showing sound joining.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Simple Vowel–Vowel Sandhi (Class 6 Friendly)",
+            "content": "# Simple Vowel–Vowel Sandhi (Class 6 Friendly)\n\nWhen a vowel meets another vowel, they often join.\n\nHere are easy examples:\n\n- **a + a** → **ā** (short + short becomes long)\n- **a + i** → **e**\n- **a + u** → **o**\n\n**Examples in words:**\n\n- rama + ishvara → rameshvara\n- tapa + upa → tapopa\n- guru + īshvara → gurvīshvara\n\n(We only give examples — not formal rules.)\n\n*Image suggestion: Simple Sanskrit word examples, colour-blend diagrams (yellow + blue → green, visual analogy).*"
+          },
+          {
+            "type": "text",
+            "title": "C. Why Sandhi Matters",
+            "content": "# Why Sandhi Matters\n\n- It makes speech smooth.\n- It helps poetry maintain rhythm.\n- It strengthens word connection and meaning.\n- It shows the beautiful \"flow\" inside a language.\n\n*Image suggestion: Flowing sound visual.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Mini Story: \"The Two Sounds Who Became Friends\"",
+            "content": "# Mini Story: \"The Two Sounds Who Became Friends\"\n\nOnce, the sound \"a\" and the sound \"i\" stood next to each other in a word.\n\nWhen people tried to say them separately, it sounded slow.\n\nSo \"a\" said,\n\n**\"Why don't we join and become one smooth sound?\"**\n\n\"I agree,\" said \"i.\"\n\nTogether, they became \"e.\"\n\nThe word flowed easily, and everyone liked the harmony.\n\nFrom that day on, whenever vowels met, they learned to cooperate.\n\nLanguage became smoother because sounds learned to be friends.\n\n*Image suggestion: Cartoon characters for \"a\", \"i\", \"u\" joining.*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n🔤 **1. Sandhi = joining of sounds.**\n\n🎵 **2. It makes speech smooth and rhythmic.**\n\n🪶 **3. Vowel joining is simple and beautiful.**\n\n*Image suggestion: Sound joining visual.*\n\n📌 **CBSE Connection Note:**\n\n📘 **Language:** Enhances understanding of phonetics, sound blending, and grammar awareness.\n\n🎵 **Poetry / Chandas:** Supports rhythm and metre learning.\n\n🔤 **Linguistics:** Builds early awareness of how languages evolve.\n\n🧠 **Cognitive Skills:** Encourages pattern recognition and observation."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Join-the-Sound Chart",
+            "content": "# Activity 1: Join-the-Sound Chart\n\n**Instructions:**\n\nJoin the following sound pairs and write the new sound:\n\na + a,\n\na + i,\n\na + u.\n\n*Image suggestion: Sound joining chart template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Smooth Sentence Challenge",
+            "content": "# Activity 2: Smooth Sentence Challenge\n\n**Instructions:**\n\nWrite a short 5–6 word Sanskrit or Indian-language sentence.\n\nCircle any two words that might join in fast speaking.\n\n*Image suggestion: Sentence template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Sandhi Art",
+            "content": "# Activity 3: Sandhi Art\n\n**Instructions:**\n\nDraw two circles (representing two sounds) merging into one.\n\nColour the merged area differently to show harmony.\n\n*Image suggestion: Merging circles template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_2",
+            "questions": [
+              {
+                "id": "Q1_5_2",
+                "question": "Sandhi means:",
+                "options": ["Breaking words", "Joining sounds", "Adding colours", "Removing letters"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_2",
+                "question": "Vowel–vowel Sandhi happens when:",
+                "options": ["Two consonants fight", "Two vowels come together", "A verb becomes a noun", "A sentence ends"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_5_2",
+                "question": "a + a usually becomes:",
+                "options": ["i", "ā", "o", "e"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_5_2",
+                "question": "Sandhi makes speech:",
+                "options": ["Rough", "Difficult", "Smooth", "Silent"],
+                "correct": 2
+              },
+              {
+                "id": "Q5_5_2",
+                "question": "The story of \"a\" and \"i\" shows that:",
+                "options": ["Sounds like to argue", "Sounds join to flow better", "Sounds disappear", "Only consonants change"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_2",
+          "title": "Reflective Question: Sound Blending",
+          "description": "Have you noticed words in your own language that blend when spoken quickly? Write one example.\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Sandhi is the natural joining of sounds.",
+            "It creates smooth, flowing speech.",
+            "Simple vowel combinations lead to new blended sounds.",
+            "Sandhi helps in poetry, pronunciation, and language rhythm.",
+            "Understanding Sandhi builds sensitivity to sound patterns."
+          ]
+        }
+      },
+      {
+        "id": "MOD005_3",
+        "title": "Kavya–Chandas — Rhythm in Poetry: Beat, Flow & Feeling",
+        "order": 3,
+        "subModule": "5.3",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Young Poets!",
+            "content": "# Hello Young Poets!\n\nHave you noticed how some lines of poetry sound musical even when spoken?\n\nThat musical quality comes from **Chandas** —\n\nthe rhythm and metre of poetry.\n\nJust like dance needs rhythm and steps,\n\npoetry needs beats and patterns to create flow.\n\nAncient Indian poets used Chandas to make verses:\n\n- easy to remember,\n- pleasant to hear,\n- smooth to recite,\n- full of feeling.\n\nToday, we learn how rhythm shapes poetry."
+          },
+          {
+            "type": "text",
+            "title": "A. What is Chandas?",
+            "content": "# What is Chandas?\n\nChandas means **poetic metre** —\n\na pattern of long and short syllables,\n\nsimilar to beats in music.\n\nA simple way to think about it:\n\n**Poetry = words + rhythm.**\n\nJust as a drum follows a repeated pattern,\n\na poem follows a repeated sound pattern.\n\n*Image suggestion: Simple beat pattern illustration, symbols for long and short beats.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Why Rhythm Matters in Poetry",
+            "content": "# Why Rhythm Matters in Poetry\n\nRhythm helps us:\n\n- speak smoothly,\n- feel the emotion of the poem,\n- memorise the lines,\n- enjoy the sound of language.\n\nEven simple poems feel more alive when they have rhythm.\n\n*Image suggestion: Drum with rhythmic lines, poetry recitation scene.*"
+          },
+          {
+            "type": "text",
+            "title": "C. A Simple Metre: Anuṣṭubh (4 lines × 8 syllables)",
+            "content": "# A Simple Metre: Anuṣṭubh (4 lines × 8 syllables)\n\nThis is one of the most common metres in Sanskrit.\n\n**Pattern:**\n\n- 8 syllables per line\n- 4 lines total\n\n**Example (Class-6 friendly English):**\n\n\"Bright morning sun appears,\n\nSoft golden light it brings,\n\nWarm rays touch earth with love,\n\nDay wakes in gentle song.\"\n\nEven in English, the rhythm feels balanced.\n\n*Image suggestion: 4-line stanza layout, rhythm pattern.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Mini Story: \"The Drum and the Poem\"",
+            "content": "# Mini Story: \"The Drum and the Poem\"\n\nA village poet wrote a beautiful poem,\n\nbut when he recited it, something felt off.\n\nHe asked a young drummer to play a simple rhythm.\n\nAs the poet spoke while listening to the beat,\n\nthe words suddenly flowed smoothly.\n\nHe realised:\n\n**A poem becomes powerful when it follows a rhythm,\n\njust like a song becomes complete when it follows a beat.**\n\n*Image suggestion: Childhood poetry recitation scene, drum and poet.*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n🥁 **1. Chandas gives poetry a steady beat.**\n\n🎶 **2. Rhythm helps us feel emotion through sound.**\n\n✍️ **3. Poetry becomes memorable through patterns.**\n\n*Image suggestion: Poetry rhythm visual.*\n\n📌 **CBSE Connection Note:**\n\n📚 **Language & Literature:** Improves poetry appreciation, syllable awareness, and creative writing.\n\n🎵 **Music:** Connects poetic rhythm with musical beats.\n\n🧠 **Cognitive Skills:** Strengthens pattern recognition and memory.\n\n🎨 **Arts Integration:** Encourages expressive reading and recitation."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Clap-the-Beat",
+            "content": "# Activity 1: Clap-the-Beat\n\n**Instructions:**\n\nClap a simple 1–2–1–2 pattern.\n\nSpeak any short 4-word line along with the claps\n\n(e.g., \"flowers bloom in spring\").\n\nNotice how rhythm supports the words.\n\n*Image suggestion: Clapping pattern guide.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: 8-Syllable Line Challenge",
+            "content": "# Activity 2: 8-Syllable Line Challenge\n\n**Instructions:**\n\nWrite one line of poetry with exactly 8 syllables.\n\nExample method: Say it aloud and count the beats on your fingers.\n\n*Image suggestion: Syllable counting template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Emotion Through Rhythm",
+            "content": "# Activity 3: Emotion Through Rhythm\n\n**Instructions:**\n\nWrite two 1-line poems:\n\n- one slow and calm,\n- one quick and lively.\n\nObserve how the rhythm changes the feeling.\n\n*Image suggestion: Rhythm comparison template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_3",
+            "questions": [
+              {
+                "id": "Q1_5_3",
+                "question": "Chandas refers to:",
+                "options": ["Cooking style", "Poetic rhythm or metre", "A type of tree", "A dance move"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_3",
+                "question": "Why does rhythm help poetry?",
+                "options": ["It adds confusion", "It makes the poem smooth and memorable", "It hides the words", "It removes meaning"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_5_3",
+                "question": "Anuṣṭubh has:",
+                "options": ["8 lines", "4 lines of 8 syllables each", "No rhythm", "Only one long line"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_5_3",
+                "question": "In the story, the poem sounded better when:",
+                "options": ["Lights were added", "Recited along with a drum rhythm", "Spoken very loudly", "The words were removed"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_5_3",
+                "question": "Rhythm in poetry is similar to:",
+                "options": ["Painting a wall", "A steady beat in music", "Eating food", "Solving a puzzle silently"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_3",
+          "title": "Reflective Question: Poetry Rhythm",
+          "description": "Write one short line of your own with a rhythm you like. Explain how it feels when you say it aloud.\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Chandas is the rhythmic pattern in poetry.",
+            "Rhythm makes poems smooth, musical, and memorable.",
+            "Anuṣṭubh is a simple 4-line, 8-syllable metre.",
+            "Poetry and music share rhythm as a common foundation.",
+            "Understanding rhythm enhances recitation and creativity."
+          ]
+        }
+      }
+    ],
+    "COURSE006": [
+      {
+        "id": "MOD006_1",
+        "title": "Dharma–Nīti–Śāstra — Fairness, Justice & Everyday Decisions",
+        "order": 1,
+        "subModule": "6.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Thoughtful Citizens!",
+            "content": "# Hello Thoughtful Citizens!\n\nEvery day, we make choices:\n\n- Should I speak the truth even if it is difficult?\n- Should I include someone who feels left out?\n- Should I return something I found on the ground?\n\nThese are not small questions —\n\nthey are ethical decisions.\n\nIn ancient India, the idea of **Dharma–Nīti** guided people toward:\n\n- fairness,\n- responsibility,\n- honesty,\n- and good judgment.\n\nToday we explore how simple, everyday decisions can reflect fairness and justice."
+          },
+          {
+            "type": "text",
+            "title": "A. What Is Dharma–Nīti?",
+            "content": "# What Is Dharma–Nīti?\n\n**Dharma** = what is right, balanced, and responsible\n\n**Nīti** = principles of conduct, fairness, and wise decision-making\n\nTogether, Dharma–Nīti teaches:\n\n- how to act kindly,\n- how to think clearly,\n- how to treat others fairly,\n- how to stand for what is right.\n\nThese ideas are not about punishment —\n\nthey are about understanding and choosing wisely.\n\n*Image suggestion: Balance scale (symbol of fairness), simple justice symbols.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Four Simple Pillars of Dharma–Nīti (Class 6 level)",
+            "content": "# Four Simple Pillars of Dharma–Nīti (Class 6 level)\n\n## 1. Satya — Truthfulness\n\nTelling the truth, even when it is difficult.\n\n## 2. Nyāya — Fairness\n\nGiving equal respect to everyone; not being biased.\n\n## 3. Ahimsā — Non-harm\n\nAvoiding actions that hurt others, physically or emotionally.\n\n## 4. Kartavya — Responsibility\n\nDoing what needs to be done — homework, duties, promises.\n\n*Image suggestion: Four pillars visual, responsibility symbols.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Example Scenarios",
+            "content": "# Example Scenarios\n\n- **Sharing fairly:** two people want the last piece of fruit.\n- **Returning lost items:** finding a pencil case in the corridor.\n- **Speaking up:** stopping someone from being teased.\n- **Working honestly:** doing your own homework without copying.\n\nSmall actions build strong character.\n\n*Image suggestion: Two children sharing something fairly, a child returning a lost item.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Story: \"The Two Pebbles\"",
+            "content": "# Story: \"The Two Pebbles\"\n\nA boy named Raghav played a game with a friend.\n\nEach time they scored a point, they dropped a pebble in a bowl.\n\nWhen his friend was distracted, Raghav thought,\n\n**\"I can drop an extra pebble. No one will notice.\"**\n\nHe lifted his hand…\n\nbut paused.\n\nWould one small action harm anyone?\n\nMaybe not.\n\nBut he realised that dishonesty grows quietly,\n\nwhile fairness keeps friendships strong.\n\nHe dropped only one pebble.\n\nLater, his friend said,\n\n**\"I trust you most because you're always fair.\"**\n\nRaghav felt something shine inside him —\n\nhonesty had strengthened their friendship.\n\n*Image suggestion: Two boys playing, pebbles in bowl, friendship scene.*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n⚖️ **1. Justice begins in small choices.**\n\n🌱 **2. Fairness builds trust.**\n\n💛 **3. Responsibility strengthens character.**\n\n*Image suggestion: A circle of responsibilities, fairness visual.*\n\n📌 **CBSE Connection Note:**\n\n🌍 **Civics / Social Science:** Connects to fairness, justice, and community rules.\n\n🧠 **Life Skills:** Builds decision-making and value-based thinking.\n\n📚 **Language:** Enhances reflection and explanation skills.\n\n😊 **Emotional Intelligence:** Promotes empathy and conflict resolution."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Fairness Circle",
+            "content": "# Activity 1: Fairness Circle\n\n**Instructions:**\n\nWrite three situations from daily life where fairness is important.\n\n*Image suggestion: Fairness circle template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: My Responsibility List",
+            "content": "# Activity 2: My Responsibility List\n\n**Instructions:**\n\nList three responsibilities you have (home, school, friends).\n\nWrite one line on how you try to follow each.\n\n*Image suggestion: Responsibility list template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Truthfulness Reflection",
+            "content": "# Activity 3: Truthfulness Reflection\n\n**Instructions:**\n\nWrite one moment when being truthful helped you or someone else.\n\n*Image suggestion: Reflection template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_1",
+            "questions": [
+              {
+                "id": "Q1_6_1",
+                "question": "Dharma–Nīti mainly teaches:",
+                "options": ["How to win games", "How to act with fairness and responsibility", "How to decorate houses", "How to travel quickly"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_6_1",
+                "question": "Satya means:",
+                "options": ["Kindness", "Truthfulness", "Fear", "Anger"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_6_1",
+                "question": "Nyāya is about:",
+                "options": ["Being biased", "Being fair", "Being careless", "Being noisy"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_6_1",
+                "question": "In the story, Raghav chose:",
+                "options": ["To cheat", "To stay fair and honest", "To stop playing", "To hide his pebbles"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_6_1",
+                "question": "Responsibility means:",
+                "options": ["Avoiding work", "Doing what needs to be done", "Ignoring duties", "Acting without thinking"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_1",
+          "title": "Reflective Question: Right vs Easy Choice",
+          "description": "Describe one situation where you had to choose between an easy option and the right option. What did you choose, and why?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Dharma–Nīti is about fairness, truthfulness, and wise actions.",
+            "Small decisions show who we become over time.",
+            "Satya, Nyāya, Ahimsā, and Kartavya are simple guiding principles.",
+            "Fair actions build trust and strong character.",
+            "Justice begins not in big courts, but in everyday choices."
+          ]
+        }
+      },
+      {
+        "id": "MOD006_2",
+        "title": "Nṛpati–Nīti — Leadership Through Service: Learning from India's Kings",
+        "order": 2,
+        "subModule": "6.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Young Leaders!",
+            "content": "# Hello Young Leaders!\n\nWhen we hear the word leader, we often imagine someone with power, crowns, or special authority.\n\nBut the best leaders in history were known not for their power, but for their service, listening, and wisdom.\n\nIn ancient India, **Nṛpati–Nīti** described the principles that guided good rulers:\n\n- protect,\n- serve,\n- listen,\n- act with courage and compassion.\n\nToday we explore how leadership is actually about helping others do well."
+          },
+          {
+            "type": "text",
+            "title": "A. What Is Nṛpati–Nīti?",
+            "content": "# What Is Nṛpati–Nīti?\n\n**\"Nṛpati\"** means leader or king.\n\n**\"Nīti\"** means principles, wise conduct, and good governance.\n\nNṛpati–Nīti teaches that a good leader:\n\n- cares for everyone,\n- listens before deciding,\n- acts with justice,\n- stays calm in difficulty,\n- and thinks of long-term good, not quick advantage.\n\nThese ideas apply not only to kings, but to anyone who leads —\n\nin class, in games, or in small teamwork.\n\n*Image suggestion: Simple leadership symbols (light, compass, steady hand).*"
+          },
+          {
+            "type": "text",
+            "title": "B. Three Qualities of a Good Leader",
+            "content": "# Three Qualities of a Good Leader\n\n## 1. Śravaṇa — The Ability to Listen\n\nA leader listens to many voices:\n\n- friends,\n- teammates,\n- people with problems,\n- people with ideas.\n\nListening brings clarity.\n\n*Image suggestion: Listening and helping icons.*\n\n## 2. Seva — Leading by Service\n\nInstead of acting bossy, good leaders:\n\n- help others do their best,\n- share the load,\n- support the whole group.\n\nService builds trust.\n\n*Image suggestion: A group working together, helping scene.*\n\n## 3. Dhairya — Calm Strength\n\nWhen things go wrong:\n\n- staying calm,\n- thinking clearly,\n- and not giving up\n\nare signs of a real leader.\n\n*Image suggestion: Calm leader in difficult situation.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Historical Inspiration: The Transformation of Ashoka",
+            "content": "# Historical Inspiration: The Transformation of Ashoka\n\nAshoka was once a powerful emperor known for warfare.\n\nBut after seeing the suffering caused by the Kalinga battle, his heart changed.\n\nHe realised that true leadership is not about expanding power,\n\nbut about protecting people, promoting peace, and improving lives.\n\nHe planted trees, built rest houses, encouraged fairness, and spread the message of compassion.\n\nAshoka became an example of leadership through wisdom, not force.\n\n*Image suggestion: Emperor Ashoka's pillar / emblem illustration, transformation visual.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Mini Story: \"The Captain Who Stayed Last\"",
+            "content": "# Mini Story: \"The Captain Who Stayed Last\"\n\nA school sports team lost an important match.\n\nEveryone felt disappointed and blamed each other.\n\nBut their captain, Anaya, did something different:\n\nShe gathered the team calmly,\n\nappreciated everyone's effort,\n\nadmitted her own mistakes first,\n\nand encouraged them to practise together the next day.\n\nHer calmness brought the team together again.\n\nLater, they said,\n\n**\"She led us not by shouting, but by supporting.\"**\n\n*Image suggestion: Team huddle scene, supportive leader.*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n👂 **1. Leaders listen before deciding.**\n\n🤝 **2. True leadership is service, not control.**\n\n🌿 **3. Calm strength guides a group through challenges.**\n\n*Image suggestion: Leadership qualities visual.*\n\n📌 **CBSE Connection Note:**\n\n🌍 **Civics / Social Science:** Introduces leadership, governance, and teamwork principles.\n\n🧠 **Life Skills:** Builds communication, collaboration, and emotional intelligence.\n\n📚 **Language:** Supports reflective and narrative writing.\n\n🏅 **Physical Education:** Links leadership with sportsmanship."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Leader Qualities Map",
+            "content": "# Activity 1: Leader Qualities Map\n\n**Instructions:**\n\nWrite three qualities you like in leaders (family, class, history).\n\n*Image suggestion: Qualities map template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Supportive Leadership",
+            "content": "# Activity 2: Supportive Leadership\n\n**Instructions:**\n\nDescribe one moment when you helped someone without being asked.\n\nHow did it feel?\n\n*Image suggestion: Reflection template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Team Scenario Reflection",
+            "content": "# Activity 3: Team Scenario Reflection\n\n**Instructions:**\n\nImagine your group cannot agree on a project idea.\n\nWrite three steps a good leader would take to solve it.\n\n*Image suggestion: Problem-solving template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_2",
+            "questions": [
+              {
+                "id": "Q1_6_2",
+                "question": "Nṛpati–Nīti mainly teaches:",
+                "options": ["How to win arguments", "Wise leadership and service", "How to collect taxes", "Tricks for becoming famous"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_6_2",
+                "question": "A good leader first:",
+                "options": ["Ignores others", "Listens carefully", "Shouts the loudest", "Leaves tasks unfinished"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_6_2",
+                "question": "Ashoka's transformation showed that:",
+                "options": ["Power is everything", "Peace, compassion, and service are true leadership", "Winning battles is most important", "Leadership is only for kings"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_6_2",
+                "question": "In the story, Anaya led her team by:",
+                "options": ["Blaming others", "Staying calm and supportive", "Leaving early", "Refusing to practise"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_6_2",
+                "question": "Seva in leadership means:",
+                "options": ["Ordering others", "Helping and supporting the group", "Competing with friends", "Speaking rudely"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_2",
+          "title": "Reflective Question: Good Leader Qualities",
+          "description": "Think of a person you consider a good leader. What is one quality they have that you want to learn?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Nṛpati–Nīti teaches wise, compassionate leadership.",
+            "Listening, service, and calm strength are essential qualities.",
+            "Ashoka's transformation reminds us that leadership is about helping, not harming.",
+            "Leadership can be shown by anyone — not just kings.",
+            "Supportive leaders strengthen groups through fairness and understanding."
+          ]
+        }
+      },
+      {
+        "id": "MOD006_3",
+        "title": "Community Harmony — Everyday Cooperation: How Communities Stay Strong",
+        "order": 3,
+        "subModule": "6.3",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Community Builders!",
+            "content": "# Hello Community Builders!\n\nEvery neighbourhood, school, village, or town is made of people working together.\n\nNo one can do everything alone:\n\n- water supply,\n- clean streets,\n- safe roads,\n- healthy environment,\n- peaceful living —\n\nall of these need cooperation.\n\nIn Indian thought, **saṃvāhana** means coming together, communicating, and supporting each other.\n\nToday we explore how small acts of cooperation keep a community strong."
+          },
+          {
+            "type": "text",
+            "title": "A. What Is Community Harmony?",
+            "content": "# What Is Community Harmony?\n\nCommunity harmony means:\n\n- helping one another,\n- solving problems together,\n- sharing responsibilities,\n- respecting differences,\n- being sensitive to others' needs.\n\nA strong community is like a woven mat —\n\neach thread supports the other.\n\n*Image suggestion: People of different backgrounds interacting, community cooperation visual.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Four Everyday Forms of Cooperation",
+            "content": "# Four Everyday Forms of Cooperation\n\n## 1. Sharing Resources\n\nWater, books, tools, playgrounds —\n\nshared use builds care and fairness.\n\n*Image suggestion: Children sharing resources, shared spaces icons.*\n\n## 2. Listening & Communicating\n\nMisunderstandings reduce when people talk respectfully.\n\n*Image suggestion: People talking respectfully.*\n\n## 3. Respecting Differences\n\nPeople can have different:\n\n- languages,\n- food habits,\n- customs,\n- ideas\n\nand still live peacefully.\n\n*Image suggestion: Diverse community visual.*\n\n## 4. Working Together for Cleanliness\n\nKeeping surroundings clean is a shared responsibility:\n\nthrowing waste correctly, saving water, not littering.\n\n*Image suggestion: Clean vs messy community comparison, dustbins, water taps.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Story: \"The Lane That Changed Itself\"",
+            "content": "# Story: \"The Lane That Changed Itself\"\n\nA small lane in a town had a problem.\n\nPeople threw garbage near the corner,\n\nand the area became messy and smelly.\n\nAt first, everyone blamed each other.\n\nOne day, a group of children decided to act.\n\nThey made small posters saying:\n\n- **\"This is our lane.\"**\n- **\"Let's keep it clean.\"**\n\nThey placed dustbins, watered plants,\n\nand requested neighbours politely.\n\nSlowly, the adults also joined in.\n\nWeeks later, the corner became green and clean.\n\nVisitors said,\n\n**\"This lane feels peaceful — what changed?\"**\n\nThe residents replied,\n\n**\"We did — together.\"**\n\n*Image suggestion: Children planting or cleaning together, a simple neighbourhood map, before/after scene.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Key Ideas",
+            "content": "# Key Ideas\n\n🤝 **1. Cooperation creates strong, peaceful communities.**\n\n🧹 **2. Shared responsibility improves surroundings.**\n\n🌍 **3. Respect and listening reduce conflict.**\n\n*Image suggestion: Community harmony visual.*\n\n📌 **CBSE Connection Note:**\n\n🌍 **Civics:** Connects to community roles, responsibilities, and public spaces.\n\n🧠 **Life Skills:** Enhances communication, teamwork, and empathy.\n\n📚 **Language:** Develops dialogue-building and polite expression.\n\n🌱 **Environmental Studies:** Supports concepts of cleanliness, water use, and public hygiene."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: My Community Map",
+            "content": "# Activity 1: My Community Map\n\n**Instructions:**\n\nDraw a simple map of your home area or school.\n\nMark one spot where cooperation can improve things (e.g., garden, corridor, playground).\n\n*Image suggestion: Map template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Kindness Chain",
+            "content": "# Activity 2: Kindness Chain\n\n**Instructions:**\n\nWrite three small cooperative acts you did this week\n\n(sharing, helping, cleaning, solving a problem).\n\n*Image suggestion: Kindness chain template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Conversation Practice",
+            "content": "# Activity 3: Conversation Practice\n\n**Instructions:**\n\nWrite a polite sentence to request cooperation from someone\n\n(e.g., \"Can we share this space?\" \"Shall we do this together?\").\n\n*Image suggestion: Conversation template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_3",
+            "questions": [
+              {
+                "id": "Q1_6_3",
+                "question": "Saṃvāhana refers to:",
+                "options": ["Fighting", "Cooperation and communication", "Sleeping", "Cooking"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_6_3",
+                "question": "A strong community is built by:",
+                "options": ["Blaming others", "Working together", "Ignoring responsibilities", "Making noise"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_6_3",
+                "question": "Respecting differences helps because:",
+                "options": ["Everyone becomes the same", "It reduces arguments", "It creates confusion", "No one talks"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_6_3",
+                "question": "In the story, the lane changed because:",
+                "options": ["Only one adult worked", "Everyone cooperated gradually", "People moved away", "Rain washed the lane"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_6_3",
+                "question": "Clean surroundings are:",
+                "options": ["A shared responsibility", "The job of only one person", "Not important", "Someone else's duty"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_3",
+          "title": "Reflective Question: Cooperation",
+          "description": "Think of a situation where cooperation made a task easier. What happened, and how did working together help?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Community harmony comes from cooperation and mutual respect.",
+            "Shared tasks create stronger, safer neighbourhoods.",
+            "Respecting differences reduces conflict.",
+            "Simple actions — communicating politely, cleaning shared spaces, helping others — build a peaceful community.",
+            "Saṃvāhana reminds us that cooperation begins with small steps taken together."
+          ]
+        }
+      }
+    ],
+    "COURSE007": [
+      {
+        "id": "MOD007_1",
+        "title": "Bhārata–Khaṇḍa Punyabhūmi — The Great Rivers of India: Lifelines of Culture & Civilization",
+        "order": 1,
+        "subModule": "7.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Geography Explorers!",
+            "content": "# Hello Geography Explorers!\n\nRivers are more than flowing water.\n\nThey are lifelines that shape:\n\n- cities,\n- farms,\n- forests,\n- cultures,\n- festivals,\n- and entire civilizations.\n\nIn India, rivers are often called **\"mātṛikāḥ\"** — life-givers.\n\nEach river has a story, a landscape, and a culture surrounding it.\n\nToday, we journey along some of India's great rivers and discover why they are honored as **punyabhūmi** — sacred and life-nourishing regions."
+          },
+          {
+            "type": "text",
+            "title": "A. Why Are Rivers Important?",
+            "content": "# Why Are Rivers Important?\n\nRivers provide:\n\n- drinking water\n- fertile soil\n- routes for travel\n- habitats for animals\n- irrigation for crops\n- places for communities to grow\n\nA river valley is often the birthplace of a civilization.\n\n*Image suggestion: River ecosystems, simple river flow diagram.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Four Major Rivers & Their Cultural Worlds",
+            "content": "# Four Major Rivers & Their Cultural Worlds\n\n## 1. Ganga — The River of Purity\n\nFlowing through the northern plains,\n\nthe Ganga nourishes millions.\n\n**Associated values:**\n\n- purity,\n- renewal,\n- devotion.\n\nCities like Haridwar, Varanasi, and Prayagraj grew around her.\n\n*Image suggestion: Ganga ghats, river scene.*\n\n## 2. Yamuna — The River of Stories\n\nLinked with stories of Krishna,\n\nYamuna flows gently through the heart of North India.\n\n**Associated values:**\n\n- friendship,\n- love,\n- playfulness.\n\n*Image suggestion: Yamuna banks, cultural scene.*\n\n## 3. Godavari — The Dakṣiṇa Ganga\n\nThe longest river in peninsular India.\n\n**Cultural importance:**\n\n- tribal communities,\n- forests,\n- pilgrimage routes,\n- vibrant harvest traditions.\n\n*Image suggestion: Godavari plains, cultural traditions.*\n\n## 4. Narmadā — The River That Flows West\n\nOne of the few Indian rivers that flows westward.\n\n**Known for:**\n\n- peaceful ghats,\n- ancient temples,\n- the Narmadā Parikramā tradition,\n- rocky landscapes.\n\n*Image suggestion: Narmadā valley (illustrated), peaceful scene.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Story: \"The River That Spoke to the Children\"",
+            "content": "# Story: \"The River That Spoke to the Children\"\n\nTwo children sat by a riverbank, watching the ripples.\n\nThe river whispered in the breeze:\n\n**\"I am older than your cities.\n\nI have carried rain from mountains,\n\nfed fields,\n\nand given water to birds, animals, and people for thousands of years.\"**\n\nThe children listened quietly.\n\nThe river continued:\n\n**\"When you care for me — keeping my waters clean,\n\nprotecting my banks,\n\nand respecting my flow —\n\nI can care for you.\"**\n\nThe children realised that rivers are not just natural features;\n\nthey are living systems that connect everything together.\n\n*Image suggestion: Children near a riverbank, river ecosystem.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Key Ideas",
+            "content": "# Key Ideas\n\n🌊 **1. Rivers support life, culture, and history.**\n\n🌾 **2. Communities grow around water sources.**\n\n🌍 **3. Caring for rivers is caring for ourselves.**\n\n*Image suggestion: Map of India with major rivers, river culture visual.*\n\n📌 **CBSE Connection Note:**\n\n🌍 **Geography:** River systems, landforms, and physical maps.\n\n🏛 **History:** Birthplaces of civilizations and cultural centres.\n\n🌱 **Environmental Studies:** Conservation, pollution awareness, ecosystems.\n\n📚 **Language:** Improves summarising and descriptive writing skills."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: River Map Sketch",
+            "content": "# Activity 1: River Map Sketch\n\n**Instructions:**\n\nDraw a simple outline of India\n\nand mark any one major river with its flow direction.\n\n*Image suggestion: India outline template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: River–Culture Connection",
+            "content": "# Activity 2: River–Culture Connection\n\n**Instructions:**\n\nChoose a river and write 2–3 lines about how it influences:\n\nfestivals,\n\nfood,\n\nstories,\n\nor local traditions.\n\n*Image suggestion: River-culture connection template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Clean River Pledge",
+            "content": "# Activity 3: Clean River Pledge\n\n**Instructions:**\n\nWrite a short pledge on how you can help keep rivers and water bodies clean.\n\n*Image suggestion: Pledge template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ007_7_1",
+            "questions": [
+              {
+                "id": "Q1_7_1",
+                "question": "Rivers are called lifelines because they:",
+                "options": ["are very long", "support life and communities", "make loud sounds", "do not move"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_7_1",
+                "question": "The Ganga is known for:",
+                "options": ["deserts", "purity and renewal", "snowstorms", "islands"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_7_1",
+                "question": "The Yamuna is connected with stories of:",
+                "options": ["Ashoka", "Krishna", "Akbar", "Shivaji"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_7_1",
+                "question": "Which river is called the \"Dakṣiṇa Ganga\"?",
+                "options": ["Narmadā", "Godavari", "Kaveri", "Sutlej"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_7_1",
+                "question": "The river in the story teaches that:",
+                "options": ["rivers don't need care", "rivers can be replaced easily", "caring for rivers is important", "rivers do not affect communities"],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN007_7_1",
+          "title": "Reflective Question: River's Message",
+          "description": "If the river near your region could speak, what do you think it would ask people to do?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Rivers shape landscapes, civilizations, and cultures.",
+            "Ganga, Yamuna, Godavari, and Narmadā are important lifelines of India.",
+            "Rivers support farms, animals, cities, and traditions.",
+            "Caring for river ecosystems is a shared responsibility.",
+            "Rivers remind us of our connection to nature and community wellbeing."
+          ]
+        }
+      },
+      {
+        "id": "MOD007_2",
+        "title": "Tīrtha–Mārga — Sacred Routes: Journeys of Nature, Culture & Reflection",
+        "order": 2,
+        "subModule": "7.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Thoughtful Travellers!",
+            "content": "# Hello Thoughtful Travellers!\n\nAcross India, people have walked long paths for centuries —\n\nnot for adventure alone, but for reflection, gratitude, courage, and connection.\n\nThese journeys are called **Tīrtha–Mārga** —\n\nroutes taken to places of natural beauty, historical importance,\n\nand spiritual significance.\n\nA tīrtha is not only a place.\n\nIt is a crossing point —\n\nfrom confusion to clarity,\n\nfrom hurry to calmness,\n\nfrom everyday routine to inner reflection.\n\nToday, we explore some of India's important sacred routes and why these journeys mattered."
+          },
+          {
+            "type": "text",
+            "title": "A. What Is a Tīrtha?",
+            "content": "# What Is a Tīrtha?\n\n**\"Tīrtha\"** means:\n\n- a crossing place,\n- a place of learning,\n- a place that makes the mind quiet and open.\n\nPeople visited tīrthas to:\n\n- learn from nature,\n- meet wise teachers,\n- understand history,\n- feel gratitude,\n- refresh the mind.\n\n*Image suggestion: A calm nature scene, peaceful place.*"
+          },
+          {
+            "type": "text",
+            "title": "B. What Is a Tīrtha–Mārga?",
+            "content": "# What Is a Tīrtha–Mārga?\n\nA tīrtha–mārga is a route taken by travellers, monks, students, and communities to visit such places.\n\nThese routes often pass through:\n\n- forests,\n- rivers,\n- mountains,\n- ancient towns,\n- cultural centres.\n\nThe journey itself teaches patience and awareness.\n\n*Image suggestion: Map of simple sacred routes (illustrated), mountain path or riverside.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Examples of Famous Sacred Routes (Class-6 Friendly)",
+            "content": "# Examples of Famous Sacred Routes (Class-6 Friendly)\n\n## 1. The Char Dham Route (Uttarakhand)\n\nYamunotri, Gangotri, Kedarnath, Badrinath.\n\nKnown for high mountains, icy rivers, and peaceful shrines.\n\n*Image suggestion: Mountain path, peaceful shrine.*\n\n## 2. The Narmadā Parikramā\n\nA circular walk around the Narmadā river.\n\nPeople follow the river's flow, appreciating its landscapes and stories.\n\n*Image suggestion: River path, circular route.*\n\n## 3. Buddhist Tīrtha Routes\n\nBodh Gaya, Sarnath, Kushinagar, Rajgir —\n\nplaces connected to the Buddha's life and teachings.\n\n*Image suggestion: Buddhist sites, peaceful scenes.*\n\n## 4. Jagannath Route (Odisha)\n\nA coastal route with festivals, temples, and rich cultural traditions.\n\n*Image suggestion: Coastal route, cultural scene.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Story: \"The Path of Three Friends\"",
+            "content": "# Story: \"The Path of Three Friends\"\n\nThree friends — Anjali, Kiran, and Safiya — joined a short village tīrtha walk to a nearby hill with an old shrine on top.\n\nDuring the walk:\n\n- Anjali noticed different plants and rocks,\n- Kiran listened to stories from elders,\n- Safiya enjoyed the silence and calm.\n\nWhen they reached the hilltop, they realised something:\n\n**Each person experienced the journey differently,\n\nbut all felt refreshed and peaceful.**\n\nThey understood that a tīrtha–mārga is less about reaching a place\n\nand more about discovering something within themselves.\n\n*Image suggestion: Pilgrim footpaths, elder telling stories on a journey, three friends walking.*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n🏞️ **1. Tīrtha–mārga connects nature, culture, and reflection.**\n\n🚶 **2. The journey teaches patience and awareness.**\n\n🌿 **3. Sacred routes belong to everyone, beyond religion or region.**\n\n*Image suggestion: Sacred route visual, journey reflection.*\n\n📌 **CBSE Connection Note:**\n\n🌍 **Geography:** Routes, landscapes, and physical features.\n\n🏛 **History & Culture:** Ancient travel, learning centres, traditions.\n\n🧘 **Life Skills:** Mindfulness, patience, and meaningful travel.\n\n📚 **Language:** Storytelling and reflective writing."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: My Sacred Path Map",
+            "content": "# Activity 1: My Sacred Path Map\n\n**Instructions:**\n\nDraw a simple route you take often (to school, park, or a favourite spot).\n\nMark one point where you feel calm or thoughtful.\n\n*Image suggestion: Route map template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Journey Reflection",
+            "content": "# Activity 2: Journey Reflection\n\n**Instructions:**\n\nWrite 3–4 lines about a walk or trip that made you feel peaceful or inspired.\n\n*Image suggestion: Reflection template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Tīrtha Symbol Design",
+            "content": "# Activity 3: Tīrtha Symbol Design\n\n**Instructions:**\n\nCreate a symbol that represents \"journey + reflection\" —\n\nyou may use mountain, river, path, or sun motifs.\n\n*Image suggestion: Symbol design template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ007_7_2",
+            "questions": [
+              {
+                "id": "Q1_7_2",
+                "question": "A tīrtha is mainly:",
+                "options": ["A shopping centre", "A place of reflection and crossing", "A playground", "A railway station"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_7_2",
+                "question": "A tīrtha–mārga is:",
+                "options": ["A random road", "A route to meaningful places", "A shortcut to school", "A noisy street"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_7_2",
+                "question": "The Narmadā Parikramā is a journey around:",
+                "options": ["A lake", "A river", "A desert", "A fort"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_7_2",
+                "question": "In the story, each friend experienced the journey:",
+                "options": ["In a silent, identical way", "Differently, but meaningfully", "Without noticing anything", "Only through photos"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_7_2",
+                "question": "A key purpose of a sacred route is:",
+                "options": ["Competing with others", "Showing off", "Reflection and learning", "Collecting souvenirs"],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN007_7_2",
+          "title": "Reflective Question: Designing a Sacred Route",
+          "description": "If you could design a small tīrtha–mārga in your town, what natural or peaceful places would you include, and why?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Tīrtha–mārga means meaningful journeys to places of nature, culture, and reflection.",
+            "These routes help travellers learn patience, gratitude, and awareness.",
+            "India has many famous sacred routes across mountains, rivers, and ancient towns.",
+            "Every journey can become a place of reflection if approached with attention.",
+            "A sacred path is more about inner experience than distance travelled."
+          ]
+        }
+      }
+    ],
+    "COURSE008": [
+      {
+        "id": "MOD008_1",
+        "title": "Śama–Dama — Inner Calm, Outer Discipline: Finding Balance in Thoughts & Actions",
+        "order": 1,
+        "subModule": "8.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Inner Explorers!",
+            "content": "# Hello Inner Explorers!\n\nSome days the mind feels like a busy marketplace.\n\nThoughts rush, feelings jump, and it becomes hard to focus.\n\nOn other days, the mind feels peaceful —\n\nclear, steady, and light.\n\nAncient Indian wisdom describes two gentle practices to keep our mind and actions balanced:\n\n**Śama** — calmness of mind\n\n**Dama** — discipline of actions\n\nTogether, they help us remain steady in a changing world.\n\nToday, we learn how these two qualities make daily life smoother and happier."
+          },
+          {
+            "type": "text",
+            "title": "A. What Is Śama?",
+            "content": "# What Is Śama?\n\nŚama means inner calm.\n\nIt is the ability to:\n\n- pause before reacting,\n- stay steady when things go wrong,\n- let thoughts settle,\n- choose responses wisely.\n\nŚama is like a gentle lake —\n\nwhen the surface is still, everything becomes clear.\n\n*Image suggestion: A calm lake (for Śama), peaceful scene.*"
+          },
+          {
+            "type": "text",
+            "title": "B. What Is Dama?",
+            "content": "# What Is Dama?\n\nDama means self-discipline —\n\nthe ability to guide our actions in the right direction.\n\nIt includes:\n\n- keeping promises,\n- managing distractions,\n- completing tasks on time,\n- saying \"no\" when needed,\n- organising our efforts.\n\nDama is like a guiding rope —\n\nit helps us stay on the right path.\n\n*Image suggestion: A simple rope or pathway (for Dama), discipline visual.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Why Do We Need Both?",
+            "content": "# Why Do We Need Both?\n\nŚama helps the mind stay calm.\n\nDama helps behaviour stay steady.\n\nTogether they create:\n\n- better focus,\n- clearer thinking,\n- balanced habits,\n- patience,\n- responsibility.\n\n*Image suggestion: Balance visual, mind and action harmony.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Story: \"The Two Lamps\"",
+            "content": "# Story: \"The Two Lamps\"\n\nA girl named Ritu had two lamps at home.\n\nOne lamp burned with a steady, calm flame.\n\nIt never flickered, even when the window was open.\n\nHer mother called it **Śama**.\n\nThe second lamp flickered wildly if anyone walked past.\n\nHer father said it needed **Dama** — protection from wind and proper trimming.\n\nOne evening, a power cut plunged the house into darkness.\n\nRitu lit both lamps.\n\nThe calm lamp lit the room peacefully.\n\nThe other flickered and went out.\n\nHer parents explained:\n\n**\"Life needs both lamps —\n\ninner calm to see clearly,\n\nand outer discipline to stay steady.\"**\n\nRitu realised that she could practise both every day\n\n— in homework, friendships, and her thoughts.\n\n*Image suggestion: Two symbolic lamps, child choosing to pause before reacting.*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n🌙 **1. Śama brings inner peace.**\n\n📘 **2. Dama brings outer discipline.**\n\n🌿 **3. Together, they help us stay balanced, focused, and thoughtful.**\n\n*Image suggestion: Balance and harmony visual.*\n\n📌 **CBSE Connection Note:**\n\n🧠 **Life Skills & Mindfulness:** Supports emotional regulation and self-management.\n\n📚 **Language:** Builds reflection, clarity, and expression.\n\n🌍 **Social Science:** Links to responsibility, cooperation, and behaviour.\n\n🧬 **Health & Wellbeing:** Promotes balanced habits, reduced stress, and better focus."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Calmness Log (Śama)",
+            "content": "# Activity 1: Calmness Log (Śama)\n\n**Instructions:**\n\nWrite one moment today when you paused before reacting.\n\nHow did it help?\n\n*Image suggestion: Reflection template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Discipline Tracker (Dama)",
+            "content": "# Activity 2: Discipline Tracker (Dama)\n\n**Instructions:**\n\nChoose one daily task (study, cleanliness, planning).\n\nTrack it for 2 days and note how discipline improves the outcome.\n\n*Image suggestion: Small routine checklist, tracker template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Two-Lamp Illustration",
+            "content": "# Activity 3: Two-Lamp Illustration\n\n**Instructions:**\n\nDraw the two lamps from the story —\n\none representing calmness, one representing discipline.\n\n*Image suggestion: Two lamps illustration template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ008_8_1",
+            "questions": [
+              {
+                "id": "Q1_8_1",
+                "question": "Śama mainly means:",
+                "options": ["Running fast", "Inner calmness", "Talking loudly", "Forgetting tasks"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_8_1",
+                "question": "Dama refers to:",
+                "options": ["Sleeping more", "Managing actions with discipline", "Eating food", "Playing all day"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_8_1",
+                "question": "Śama helps us:",
+                "options": ["React quickly without thinking", "Stay calm and think clearly", "Become confused", "Ignore problems"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_8_1",
+                "question": "In the story, the steady lamp represented:",
+                "options": ["Anger", "Śama", "Dama", "Confusion"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_8_1",
+                "question": "Together, Śama and Dama help us:",
+                "options": ["Become careless", "Stay balanced in mind and actions", "Avoid responsibilities", "Forget routines"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN008_8_1",
+          "title": "Reflective Question: Śama and Dama",
+          "description": "Which do you find easier — inner calm (Śama) or outer discipline (Dama)? Why?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Śama is inner calmness that helps us think clearly.",
+            "Dama is outer discipline that guides our actions.",
+            "These two qualities work together to create balance.",
+            "They improve patience, focus, and responsibility.",
+            "Small daily practices help build both Śama and Dama."
+          ]
+        }
+      },
+      {
+        "id": "MOD008_2",
+        "title": "Kṛtajñatā — Gratitude: The Art of Noticing Goodness",
+        "order": 2,
+        "subModule": "8.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Reflective Learners!",
+            "content": "# Hello Reflective Learners!\n\nEvery day, many good things happen around us:\n\n- someone shares,\n- someone helps,\n- someone smiles,\n- nature offers beauty,\n- food nourishes us,\n- teachers guide us,\n- friends include us.\n\nWhen we notice these moments and appreciate them,\n\nwe feel lighter, happier, and more connected.\n\nThis feeling is called **Kṛtajñatā** —\n\ngratitude.\n\nToday, we learn how gratitude strengthens the heart and brightens daily life."
+          },
+          {
+            "type": "text",
+            "title": "A. What Is Kṛtajñatā?",
+            "content": "# What Is Kṛtajñatā?\n\nKṛtajñatā means:\n\n- recognising help,\n- appreciating kindness,\n- feeling thankful,\n- remembering what supports us.\n\nGratitude does not mean ignoring problems —\n\nit means noticing the good even on ordinary days.\n\n*Image suggestion: Gratitude jar or pebble pouch, appreciation visual.*"
+          },
+          {
+            "type": "text",
+            "title": "B. Why Is Gratitude Important?",
+            "content": "# Why Is Gratitude Important?\n\nGratitude helps us:\n\n- feel calmer,\n- improve relationships,\n- reduce worry,\n- stay positive,\n- become more thoughtful,\n- understand how much we receive from others.\n\nA grateful mind is like a clean window —\n\nit lets more light in.\n\n*Image suggestion: A heart symbol with rays, positive energy visual.*"
+          },
+          {
+            "type": "text",
+            "title": "C. Everyday Moments for Gratitude",
+            "content": "# Everyday Moments for Gratitude\n\n- a parent waking up early to help,\n- a friend waiting for you,\n- a teacher who explains patiently,\n- food on your plate,\n- trees giving shade,\n- someone forgiving a mistake,\n- clean water to drink.\n\nWhen we pause to notice these, our heart becomes gentler.\n\n*Image suggestion: Children expressing thanks, smiling friends or family, nature scenes.*"
+          },
+          {
+            "type": "text",
+            "title": "D. Story: \"The Thank-You Pebbles\"",
+            "content": "# Story: \"The Thank-You Pebbles\"\n\nA boy named Aarav loved collecting pebbles.\n\nOne day, his grandmother gave him a small cloth pouch and said:\n\n**\"Each night, pick one moment from your day\n\nthat made you feel grateful.\n\nPlace one pebble in this pouch for that moment.\"**\n\nAarav began noticing small things:\n\n- a friend sharing an eraser,\n- a delicious meal,\n- a beautiful sunset,\n- laughter with cousins.\n\nBy the end of the month, the pouch was full.\n\nHis grandmother smiled and said:\n\n**\"When your pouch fills, your heart fills too —\n\nbecause gratitude makes ordinary days shine.\"**\n\nAarav understood that gratitude is like a quiet light\n\nthat grows brighter every time we appreciate something.\n\n*Image suggestion: Gratitude pebble pouch, nature scenes (birds, sunrise, trees), appreciation moments.*"
+          },
+          {
+            "type": "text",
+            "title": "E. Key Ideas",
+            "content": "# Key Ideas\n\n🌼 **1. Gratitude begins with noticing goodness.**\n\n💛 **2. Appreciating small moments builds happiness.**\n\n🌞 **3. Kṛtajñatā strengthens relationships and inner peace.**\n\n*Image suggestion: Gratitude visual, positive energy.*\n\n📌 **CBSE Connection Note:**\n\n🧠 **Life Skills:** Supports emotional wellbeing, kindness, and positive mindset.\n\n📚 **Language:** Strengthens reflective writing and expression.\n\n🌍 **Environmental Studies:** Encourages appreciation of natural resources.\n\n🤝 **Social Science:** Builds understanding of relationships and cooperation."
+          },
+          {
+            "type": "text",
+            "title": "Activity 1: Gratitude Pebble or Paper List",
+            "content": "# Activity 1: Gratitude Pebble or Paper List\n\n**Instructions:**\n\nList three things from today that made you feel thankful\n\n—even small things count.\n\n*Image suggestion: Gratitude list template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 2: Appreciation Note",
+            "content": "# Activity 2: Appreciation Note\n\n**Instructions:**\n\nWrite a short thank-you message for someone who helped you recently\n\n(parent, friend, teacher, sibling).\n\n*Image suggestion: Thank-you note template.*"
+          },
+          {
+            "type": "text",
+            "title": "Activity 3: Nature Gratitude",
+            "content": "# Activity 3: Nature Gratitude\n\n**Instructions:**\n\nObserve nature around you (tree, sky, bird, breeze) for a moment.\n\nWrite one line on what you appreciate about it.\n\n*Image suggestion: Nature observation template.*"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ008_8_2",
+            "questions": [
+              {
+                "id": "Q1_8_2",
+                "question": "Kṛtajñatā means:",
+                "options": ["Being upset", "Feeling grateful", "Forgetting others", "Arguing"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_8_2",
+                "question": "Gratitude helps us:",
+                "options": ["Become careless", "Build better relationships", "Stay angry longer", "Ignore kindness"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_8_2",
+                "question": "In the story, Aarav used pebbles to:",
+                "options": ["Build a tower", "Count grateful moments", "Play a game", "Decorate his table"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_8_2",
+                "question": "A grateful mind is compared to:",
+                "options": ["A heavy stone", "A clean window", "A noisy room", "A dusty box"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_8_2",
+                "question": "Gratitude grows when we:",
+                "options": ["Only notice problems", "Appreciate small good moments", "Blame others", "Expect more"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN008_8_2",
+          "title": "Reflective Question: Gratitude",
+          "description": "What is one thing—or one person—you feel grateful for today, and why?\n\nUpload a clear photo of your written reflection.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "Kṛtajñatā means gratitude — appreciating help, kindness, and life's simple gifts.",
+            "Gratitude improves mood, strengthens relationships, and increases inner peace.",
+            "Even small acts and ordinary moments can spark appreciation.",
+            "Keeping a gratitude practice (lists, pebbles, notes) brightens daily life.",
+            "Gratitude is a gentle habit that grows with attention."
+          ]
+        }
+      }
+    ]
+  }
+}
+

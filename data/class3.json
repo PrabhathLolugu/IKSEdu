@@ -1,0 +1,1546 @@
+
+{
+  "class": "3",
+  "description": "Course modules for Class 3 students",
+  "modules": {
+    "COURSE001": [
+      {
+        "id": "MOD001_1",
+        "title": "Veda–Jñāna — The Five Elements (Pañca–Mahābhūta)",
+        "order": 1,
+        "subModule": "1.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Explorers!",
+            "content": "# Hello Dear Explorers!\n\nToday we will learn something very old and very special from India — the Five Elements.\n\nLong ago, our wise rishis said:\n\n**\"Everything in the world is made of Earth, Water, Fire, Air, and Space.\"**\n\nLet's learn these in a fun and easy way — with stories!"
+          },
+          {
+            "type": "text",
+            "title": "🌍 Earth Element — Prithvī",
+            "content": "# Earth Element — Prithvī\n\nMira picked up some soil from the school garden.\n\n\"It feels cool and soft,\" she said.\n\nHer teacher smiled.\n\n\"Yes! Earth is strong. It gives us food, trees, animals, mountains.\"\n\n**Earth means strength and support.**\n\n*Image suggestion: Child touching soil, trees growing, mountains.*"
+          },
+          {
+            "type": "text",
+            "title": "💧 Water Element — Jala",
+            "content": "# Water Element — Jala\n\nDuring lunch, Mira's friend Rahul drank water.\n\n\"Water makes me feel fresh!\" he said.\n\nTheir teacher said,\n\n\"Water cleans, water flows, water gives life to all plants.\"\n\n**Water means purity and flow.**\n\n*Image suggestion: River, raindrops, child drinking water.*"
+          },
+          {
+            "type": "text",
+            "title": "🔥 Fire Element — Agni",
+            "content": "# Fire Element — Agni\n\nIn science class, the teacher lit a small candle.\n\n\"Fire gives us light and warmth,\" she said.\n\n\"Fire also helps cook food!\"\n\n**Fire means energy and brightness.**\n\n*Image suggestion: Candle flame, sun rays, cooking fire (safe images).*"
+          },
+          {
+            "type": "text",
+            "title": "🌬️ Air Element — Vāyu",
+            "content": "# Air Element — Vāyu\n\nDuring games period, a cool wind blew.\n\n\"Ahh! This breeze feels so nice!\" Mira said.\n\nThe teacher said,\n\n\"We cannot see air, but we feel it. We breathe air every moment.\"\n\n**Air means life and movement.**\n\n*Image suggestion: Kids flying kites, wind blowing leaves, child breathing deeply.*"
+          },
+          {
+            "type": "text",
+            "title": "🌌 Space Element — Ākāśa",
+            "content": "# Space Element — Ākāśa\n\nAt night, Mira looked at the sky.\n\n\"So many stars! The sky is so big!\"\n\nSpace gives room for everything to exist.\n\n**Space means openness and freedom.**\n\n*Image suggestion: Night sky, stars, open space, child pointing at sky.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ Big Idea",
+            "content": "# Big Idea\n\n**All five elements are inside nature — and also inside us!**\n\n📌 **CBSE Connection Note:**\n\nConnects to Class 3 EVS Chapter: \"The World Around Us\"\n\n(States of nature, basic environment awareness)"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Five Elements Nature Walk",
+            "content": "# Five Elements Nature Walk\n\n**Instructions:**\n\nTake a short walk in your home/school garden.\n\nFind one example of each element:\n\n- **Earth** → soil / rock\n- **Water** → bottle / puddle\n- **Fire** → sunlight\n- **Air** → moving leaves\n- **Space** → open sky\n\nDraw all five in your notebook.\n\n*Image suggestion: Simple worksheet showing 5 boxes for each element.*\n\n📌 **CBSE Connection Note:**\n\nThis activity connects to EVS learning \"Observing nature using senses.\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ001_1_1",
+            "questions": [
+              {
+                "id": "Q1_1_1",
+                "question": "Which element do we feel when the wind blows?",
+                "options": ["Water", "Air", "Fire", "Earth"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_1_1",
+                "question": "Which element gives us light and warmth?",
+                "options": ["Fire", "Earth", "Space", "Water"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_1_1",
+                "question": "Soil and mountains belong to which element?",
+                "options": ["Earth", "Water", "Air", "Fire"],
+                "correct": 0
+              },
+              {
+                "id": "Q4_1_1",
+                "question": "Which element can we drink?",
+                "options": ["Space", "Water", "Fire", "Earth"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_1_1",
+                "question": "Which element gives \"room\" for everything to exist?",
+                "options": ["Fire", "Space", "Water", "Earth"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN001_1_1",
+          "title": "My Favorite Element Drawing",
+          "description": "Choose one element you like the most. Draw it on a paper. Write two sentences about why you like it. Upload a photo of your drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "There are five elements: Earth, Water, Fire, Air, Space.",
+            "All living things need all five elements.",
+            "We can see, feel, or sense them every day.",
+            "These ideas come from very old Indian knowledge called Veda–Jñāna.",
+            "\"When we understand nature, we learn to respect it.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD001_2",
+        "title": "Itihāsa–Purāṇa — Rama's Promise & Krishna's Kindness",
+        "order": 2,
+        "subModule": "1.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Learners!",
+            "content": "# Hello Dear Learners!\n\nToday we will listen to two beautiful stories from India's great Itihāsa:\n\n- **Rama's Promise** (from the Rāmāyaṇa)\n- **Krishna's Kindness** (from stories of Krishna)\n\nThese stories teach us honesty, kindness, courage, and friendship.\n\nLet's begin!"
+          },
+          {
+            "type": "text",
+            "title": "🌸 Story 1: Rama's Promise",
+            "content": "# Story 1: Rama's Promise\n\nRama was a loving prince from Ayodhya.\n\nEveryone in the kingdom trusted him because:\n\n**\"Rama always keeps his word.\"**\n\nOne day, his father King Dasharatha said,\n\n**\"You must go to the forest for fourteen years.\"**\n\nRama quietly bowed and replied,\n\n**\"Yes, Father. I will follow your words.\"**\n\nSita and Lakshmana chose to go with him.\n\nThey walked together into the forest—calm, brave, honest.\n\n**Value from this story:**\n\n👉 Keep your promises. Speak the truth. Respect your parents.\n\n*Image suggestion: Rama, Sita, and Lakshmana walking in the forest; Rama bowing to his father.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 3 EVS: \"Family and Friends\" (respect, roles, helping one another)"
+          },
+          {
+            "type": "text",
+            "title": "🌟 Story 2: Krishna's Kindness",
+            "content": "# Story 2: Krishna's Kindness\n\nYoung Krishna lived in Gokul.\n\nHe loved to play with his friends and help everyone.\n\nOne day, a small calf was hurt.\n\nKrishna gently picked it up and said,\n\n**\"Don't worry, little one. I am here.\"**\n\nHe cleaned its wound using water and soft leaves.\n\nThe calf slowly felt better and wagged its tail.\n\nEveryone said,\n\n**\"Krishna is kind to all — people, animals, and nature.\"**\n\n**Value from this story:**\n\n👉 Be helpful. Care for animals. Kindness makes us happy.\n\n*Image suggestion: Krishna helping an injured calf; children caring for animals; soft nature background.*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 3 EVS: \"Animals Around Us\" (care for animals, kindness in action)"
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: My Value Crown",
+            "content": "# My Value Crown\n\n**Instructions:**\n\n1. Draw a simple crown shape on paper.\n2. On the crown, write three values from today's stories:\n   - promise\n   - kindness\n   - courage\n   - truth\n   - helping\n3. Colour and decorate your crown.\n4. Wear it for fun and share with a friend or family member.\n\n*Image suggestion: A colorful children's \"value crown\" template with simple shapes.*\n\n📌 **CBSE Connection Note:**\n\nSupports Class 3 English: \"Picture Reading & Word Building\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ001_1_2",
+            "questions": [
+              {
+                "id": "Q1_1_2",
+                "question": "Why did people trust Rama?",
+                "options": ["He was very tall", "He kept his word", "He liked sweets"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_1_2",
+                "question": "Where did Rama go with Sita and Lakshmana?",
+                "options": ["To school", "To the forest", "To the market"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_1_2",
+                "question": "What did Krishna do when he saw the hurt calf?",
+                "options": ["He ran away", "He laughed", "He helped the calf"],
+                "correct": 2
+              },
+              {
+                "id": "Q4_1_2",
+                "question": "What value do we learn from Krishna?",
+                "options": ["Kindness", "Anger", "Laziness"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_1_2",
+                "question": "What value do we learn from Rama?",
+                "options": ["Breaking promises", "Keeping promises", "Telling lies"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN001_1_2",
+          "title": "My Favorite Story Scene",
+          "description": "Choose one story: Rama's Promise or Krishna's Kindness. Draw your favourite scene from the story. Write two simple sentences about what value you learned. Upload a photo of your drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary — Key Takeaways",
+          "points": [
+            "We learned two important stories from Indian Itihāsa.",
+            "Rama teaches truth, promise, courage, respect.",
+            "Krishna teaches kindness, care, love for animals and people.",
+            "Good values help us become strong and happy inside.",
+            "\"A small act of kindness or honesty makes the world better.\""
+          ]
+        }
+      }
+    ],
+    "COURSE002": [
+      {
+        "id": "MOD002_1",
+        "title": "Yoga Animals — Fun Movement & Balance",
+        "order": 1,
+        "subModule": "2.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Young Yogis!",
+            "content": "# Hello Young Yogis!\n\nToday we will learn Animal Yoga — fun yoga poses inspired by animals.\n\nYoga helps us:\n\n- stretch the body\n- feel calm\n- stay happy\n- improve balance\n\nLet's enjoy it together!"
+          },
+          {
+            "type": "text",
+            "title": "🦋 Mira's Yoga Garden",
+            "content": "# Mira's Yoga Garden\n\nOne morning, Mira went to her school garden.\n\nShe saw butterflies, birds, and a sleepy cat.\n\nHer yoga teacher, Miss Rani, smiled and said:\n\n**\"Animals teach us how to move gently and stay calm. Let's try some fun animal yoga poses!\"**"
+          },
+          {
+            "type": "text",
+            "title": "🐱 Cat Pose (Mārjāryāsana)",
+            "content": "# Cat Pose (Mārjāryāsana)\n\nMiss Rani showed a pose on hands and knees.\n\n**\"Look like a stretching cat,\"** she said.\n\nMira lifted her back like a cat waking up.\n\n**Value:** This pose helps the back and makes the body relaxed.\n\n*Image suggestion: Simple diagram of Cat Pose; cat stretching.*"
+          },
+          {
+            "type": "text",
+            "title": "🐍 Cobra Pose (Bhujangāsana)",
+            "content": "# Cobra Pose (Bhujangāsana)\n\n**\"Lie down on your tummy,\"** Miss Rani said.\n\nMira pushed up with her hands.\n\nShe looked like a small snake lifting its head!\n\n**Value:** This pose strengthens the spine and opens the chest.\n\n*Image suggestion: Child doing cobra pose; cartoon snake raising head.*"
+          },
+          {
+            "type": "text",
+            "title": "🦁 Lion Pose (Siṃhāsana)",
+            "content": "# Lion Pose (Siṃhāsana)\n\n**\"Sit like a lion,\"** Miss Rani smiled.\n\n**\"Now open your mouth wide and say HA!\"**\n\nMira laughed loudly.\n\nEveryone felt brave and happy.\n\n**Value:** This pose removes fear and builds confidence.\n\n*Image suggestion: Kids doing lion face pose; cartoon lion.*"
+          },
+          {
+            "type": "text",
+            "title": "🦢 Butterfly Pose (Baddha Koṇāsana)",
+            "content": "# Butterfly Pose (Baddha Koṇāsana)\n\nMira sat down, joining her feet like butterfly wings.\n\nShe flapped her knees gently.\n\n**Value:** Good for hips and relaxing the mind.\n\n*Image suggestion: Child sitting in butterfly pose; cartoon butterfly.*"
+          },
+          {
+            "type": "text",
+            "title": "🐦 Bird Pose (Tittibhasana – kid-friendly version)",
+            "content": "# Bird Pose (Tittibhasana – kid-friendly version)\n\nMira stood tall and stretched her arms like wings.\n\n**\"Fly slow… fly high,\"** Miss Rani said.\n\nThe whole class giggled and flapped like birds!\n\n**Value:** Helps balance and focus.\n\n*Image suggestion: Children flapping wings; simple pose graphic.*"
+          },
+          {
+            "type": "text",
+            "title": "📌 CBSE Connection",
+            "content": "# CBSE Connection Note\n\nLinks to Class 3 EVS: \"Our Body\" (movement, balance, breathing)"
+          },
+          {
+            "type": "text",
+            "title": "🌼 Activity: Yoga Animal Cards — Make & Play",
+            "content": "# Yoga Animal Cards — Make & Play\n\n**Instructions:**\n\n1. Take 5 small pieces of paper.\n2. Draw one animal on each: cat, snake, lion, butterfly, bird.\n3. On the back of each card, write the yoga pose name.\n4. Ask a friend to pick a card randomly.\n5. Do the pose together for 10 seconds!\n\n*Image suggestion: Card templates with animal + pose name.*\n\n📌 **CBSE Connection Note:**\n\nSupports Class 3 English: \"Picture–Word Matching\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ002_2_1",
+            "questions": [
+              {
+                "id": "Q1_2_1",
+                "question": "Which pose looks like a stretching cat?",
+                "options": ["Butterfly Pose", "Cat Pose", "Bird Pose"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_2_1",
+                "question": "Cobra Pose helps which part of the body?",
+                "options": ["Spine and chest", "Fingers", "Ears"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_2_1",
+                "question": "Which pose uses a loud \"HA\" sound?",
+                "options": ["Butterfly Pose", "Lion Pose", "Bird Pose"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_2_1",
+                "question": "Butterfly Pose makes your legs move like:",
+                "options": ["Wheels", "Wings", "Waves"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_2_1",
+                "question": "Bird Pose helps you improve:",
+                "options": ["Balance", "Sleeping", "Singing"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN002_2_1",
+          "title": "My Favorite Animal Yoga Pose",
+          "description": "Choose your favourite animal yoga pose. Draw yourself doing that pose OR ask someone to take a photo while you do it. Upload your drawing/photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Cat Pose → relaxes the back",
+            "Cobra Pose → makes the spine strong",
+            "Lion Pose → boosts confidence",
+            "Butterfly Pose → calms the mind",
+            "Bird Pose → improves balance",
+            "\"When our body moves gently, our mind becomes peaceful.\"",
+            "Yoga is fun, safe, and helps us grow strong!"
+          ]
+        }
+      },
+      {
+        "id": "MOD002_2",
+        "title": "Emotional Friends — Understanding Sattva, Rajas & Tamas",
+        "order": 2,
+        "subModule": "2.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Learners!",
+            "content": "# Hello Dear Learners!\n\nToday we will meet three special friends who help us understand our emotions.\n\nTheir names are:\n\n- **Sattva** – the Calm Friend\n- **Rajas** – the Active Friend\n- **Tamas** – the Sleepy Friend\n\nThese ideas come from Indian knowledge about the mind.\n\nLet's get to know them!"
+          },
+          {
+            "type": "text",
+            "title": "🌟 Mira and the Three Friends",
+            "content": "# Mira and the Three Friends\n\nOne day, Mira was doing her homework.\n\nSuddenly, she heard three soft voices:\n\n**\"Hello! We are your Emotional Friends!\"**\n\nMira looked around and saw:"
+          },
+          {
+            "type": "text",
+            "title": "🕊️ Sattva — The Calm Friend",
+            "content": "# Sattva — The Calm Friend\n\nSattva looked like a soft white light.\n\nHe spoke gently:\n\n**\"I help you feel peaceful, kind, and happy.\"**\n\nWhen Mira shared her toys → Sattva grew brighter\n\nWhen she sat quietly → Sattva smiled\n\nWhen she helped a friend → Sattva clapped softly\n\n**Sattva means calm, clear, kind.**\n\n*Image suggestion: A glowing friendly character, soft colours, lotus or light.*\n\n📌 **CBSE Connection Note:**\n\nCovering Class 3 EVS: \"Feelings and Emotions\""
+          },
+          {
+            "type": "text",
+            "title": "🔥 Rajas — The Active Friend",
+            "content": "# Rajas — The Active Friend\n\nRajas looked like a bright orange spark.\n\nHe jumped up and down saying:\n\n**\"Let's run! Let's play! Let's do more!\"**\n\nWhen Mira wanted to play football → Rajas cheered\n\nWhen she was excited → Rajas danced\n\nWhen she rushed → Rajas became too fast\n\n**Rajas means energy, action, excitement.**\n\n*Image suggestion: Orange flame-like friendly character jumping with energy.*"
+          },
+          {
+            "type": "text",
+            "title": "😴 Tamas — The Sleepy Friend",
+            "content": "# Tamas — The Sleepy Friend\n\nTamas looked like a small blue cloud.\n\nHe yawned and said:\n\n**\"I like rest… and slow… and sleepy…\"**\n\nWhen Mira felt tired → Tamas helped her rest\n\nWhen she didn't want to get up → Tamas giggled\n\nWhen Tamas became too strong → Mira became lazy\n\n**Tamas means rest, sleep, slow-moving energy.**\n\n*Image suggestion: Cute sleepy cloud character with stars.*"
+          },
+          {
+            "type": "text",
+            "title": "🌈 The Secret",
+            "content": "# The Secret\n\nAll three friends live inside everyone.\n\nWe need each of them:\n\n- **Sattva** → when we want peace\n- **Rajas** → when we want energy\n- **Tamas** → when we need rest\n\nThe trick is keeping Sattva as the leader."
+          },
+          {
+            "type": "text",
+            "title": "🎭 Activity: Emotion Sorting Game",
+            "content": "# Emotion Sorting Game\n\n**Instructions:**\n\n1. Take 6 small paper circles.\n2. Draw or write:\n   - Happy\n   - Calm\n   - Excited\n   - Sleepy\n   - Angry\n   - Kind\n3. Now make three bowls or boxes and label them:\n   - Sattva\n   - Rajas\n   - Tamas\n4. Sort each circle into the right box.\n\n*Image suggestion: Three cups labelled Sattva/Rajas/Tamas with emotion cards.*\n\n📌 **CBSE Connection Note:**\n\nSupports Class 3 English: \"Sorting & Categorising Words\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ002_2_2",
+            "questions": [
+              {
+                "id": "Q1_2_2",
+                "question": "Which friend helps us feel peaceful?",
+                "options": ["Rajas", "Sattva", "Tamas"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_2_2",
+                "question": "Which friend jumps with energy and excitement?",
+                "options": ["Sattva", "Rajas", "Tamas"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_2_2",
+                "question": "Which friend likes rest and sleep?",
+                "options": ["Sattva", "Rajas", "Tamas"],
+                "correct": 2
+              },
+              {
+                "id": "Q4_2_2",
+                "question": "When we share or help others, who becomes stronger?",
+                "options": ["Sattva", "Tamas", "Rajas"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_2_2",
+                "question": "What is the best way to keep our mind happy?",
+                "options": ["Make Tamas the boss", "Make Rajas the boss", "Let Sattva be the leader"],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN002_2_2",
+          "title": "My Three Emotional Friends",
+          "description": "Draw all three emotional friends: Sattva, Rajas, Tamas. Write one simple line for each: \"What does this friend help me do?\" Upload your drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Sattva = calm, clear, kind",
+            "Rajas = active, fast, full of energy",
+            "Tamas = slow, sleepy, resting",
+            "All three are helpful, but:",
+            "Sattva helps our mind stay happiest.",
+            "When we are kind, calm, and helpful, Sattva grows strong!"
+          ]
+        }
+      }
+    ],
+    "COURSE003": [
+      {
+        "id": "MOD003_1",
+        "title": "Shapes, Patterns & Rangoli Geometry",
+        "order": 1,
+        "subModule": "3.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Young Artists and Mathematicians!",
+            "content": "# Hello Young Artists and Mathematicians!\n\nToday we will learn something beautiful and fun:\n\n- shapes\n- patterns\n- and how Indian rangoli uses math + art together\n\nLet's explore!"
+          },
+          {
+            "type": "text",
+            "title": "🌸 Aarav's Rangoli Surprise",
+            "content": "# Aarav's Rangoli Surprise\n\nDuring the festival of Diwali, Aarav saw his mother making a colourful rangoli outside their home.\n\nHe asked, **\"Mummy, how do you make it so perfect?\"**\n\nShe smiled and said:\n\n**\"I use shapes and patterns. They make rangoli beautiful.\"**\n\nAarav sat down to watch.\n\nHe began to notice many shapes!"
+          },
+          {
+            "type": "text",
+            "title": "🔵 The Shapes in Rangoli",
+            "content": "# The Shapes in Rangoli\n\n**Circle (Vṛtta)**\n\nA round shape — like the sun or a bindi.\n\n**Square (Caturaśra)**\n\nFour equal sides — like a window.\n\n**Triangle (Trikoṇa)**\n\nThree sides — like a mountain top.\n\n**Line (Rekha)**\n\nStraight or curved — used everywhere in Indian art.\n\n*Image suggestions: Circles, triangles, squares used in rangoli designs; simple shape diagrams.*\n\n📌 **CBSE Connection Note:**\n\nMatches Class 3 Math: Shapes (2D), patterns, symmetry"
+          },
+          {
+            "type": "text",
+            "title": "🎨 Patterns (Repeating Designs)",
+            "content": "# Patterns (Repeating Designs)\n\nAarav's mother drew:\n\n- dot → flower → dot → flower → dot …\n- circle → triangle → square → circle → triangle → square …\n\nHe said, **\"It's repeating!\"**\n\nShe replied:\n\n**\"Yes! That is called a pattern.\"**\n\nPatterns help us:\n\n- decorate\n- remember\n- count\n- design\n\n*Image suggestion: Simple repeating patterns; kolam/rangoli dot grids.*"
+          },
+          {
+            "type": "text",
+            "title": "🌼 Symmetry (Same on Both Sides)",
+            "content": "# Symmetry (Same on Both Sides)\n\nAarav folded a paper in half.\n\nHis mother said:\n\n**\"If both sides look the same, it is symmetry.\"**\n\nMany rangoli designs are symmetrical.\n\n*Image suggestion: Symmetrical flower, symmetrical rangoli designs.*"
+          },
+          {
+            "type": "text",
+            "title": "🌟 Big Idea",
+            "content": "# Big Idea\n\n**Rangoli mixes math + art in a joyful way.**"
+          },
+          {
+            "type": "text",
+            "title": "🎨 Activity: Create Your Own Dot Rangoli",
+            "content": "# Create Your Own Dot Rangoli\n\n**Instructions:**\n\n1. Draw 9 dots (3 × 3) on clean paper.\n2. Join the dots using:\n   - lines\n   - curves\n   - triangles\n   - circles\n3. Colour your design.\n4. Add a repeating pattern — like circle → triangle.\n\n*Image suggestion: 3×3 dot grid; sample kid-friendly rangoli.*\n\n📌 **CBSE Connection Note:**\n\nConnects to Math: Drawing lines, identifying shapes, repeating patterns"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_1",
+            "questions": [
+              {
+                "id": "Q1_3_1",
+                "question": "A round shape is called:",
+                "options": ["Triangle", "Circle", "Square"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_3_1",
+                "question": "A pattern is something that:",
+                "options": ["Is random", "Repeats again and again", "Has no shapes"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_3_1",
+                "question": "A shape with three sides is called:",
+                "options": ["Square", "Triangle", "Circle"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_3_1",
+                "question": "Rangoli often uses:",
+                "options": ["Shapes", "Colours", "Patterns", "All of these"],
+                "correct": 3
+              },
+              {
+                "id": "Q5_3_1",
+                "question": "If both sides of a picture look the same, it has:",
+                "options": ["Symmetry", "Confusion", "Noise"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_1",
+          "title": "My Rangoli Creation",
+          "description": "Create one small rangoli using: at least 2 shapes, 1 repeating pattern, some colours. Take a photo and upload it.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Shapes → circle, triangle, square",
+            "Patterns → repeat again and again",
+            "Symmetry → both sides same",
+            "Indian rangoli uses math + art",
+            "We made our own dot rangoli!",
+            "\"When shapes meet colours, learning becomes fun.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD003_2",
+        "title": "Water Matters — Where Water Comes From",
+        "order": 2,
+        "subModule": "3.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Young Explorers!",
+            "content": "# Hello Young Explorers!\n\nToday we will learn about water — the gift of nature that keeps all living things alive.\n\nWe will discover:\n\n- where water comes from\n- why water is precious\n- how Indian wisdom teaches us to protect it\n\nLet's begin our water journey!"
+          },
+          {
+            "type": "text",
+            "title": "💧 Mira and the Tiny Drop",
+            "content": "# Mira and the Tiny Drop\n\nOne rainy day, Mira saw a drop of water fall on her hand.\n\n**\"Where do you come from?\"** she asked playfully.\n\nThe tiny drop whispered:\n\n**\"I come from the clouds, the rivers, the seas… I travel everywhere!\"**\n\nMira smiled.\n\nLet's learn about this journey!"
+          },
+          {
+            "type": "text",
+            "title": "🌦️ Clouds Make Water Fall (Rain)",
+            "content": "# Clouds Make Water Fall (Rain)\n\nClouds hold tiny drops of water.\n\nWhen they become heavy, rain falls.\n\nThis water fills:\n\n- rivers\n- lakes\n- ponds\n- wells\n\n*Image suggestion: Simple diagram of clouds → rain → rivers → ponds.*\n\n📌 **CBSE Connection Note:**\n\nMatches Class 3 EVS: \"Water—Where does it come from?\""
+          },
+          {
+            "type": "text",
+            "title": "🏞️ Rivers Flow Across the Land",
+            "content": "# Rivers Flow Across the Land\n\nRivers like Ganga, Yamuna, Godavari, Narmada carry water across India.\n\nPeople use rivers for:\n\n- drinking\n- farming\n- cleaning\n- travel (long ago)\n\n*Image suggestion: Simple cartoon map of Indian rivers.*"
+          },
+          {
+            "type": "text",
+            "title": "🌱 Plants and Animals Need Water",
+            "content": "# Plants and Animals Need Water\n\nPlants drink water through roots.\n\nAnimals drink water from ponds, streams, and bowls humans keep.\n\nWithout water, nothing can live.\n\n*Image suggestion: Plants drinking water; animals near a pond.*"
+          },
+          {
+            "type": "text",
+            "title": "⚱️ Ancient Indian Water Wisdom",
+            "content": "# Ancient Indian Water Wisdom\n\nLong ago, Indians built:\n\n- stepwells (bāoli)\n- tanks (kere, cheruvu)\n- small check dams\n- rainwater harvesting pits\n\nThese helped save water for hot summers.\n\n*Image suggestion: Stepwell with colourful details; simple kid-friendly sketch.*"
+          },
+          {
+            "type": "text",
+            "title": "🌏 Why We Must Save Water",
+            "content": "# Why We Must Save Water\n\nMira said, **\"Water is everywhere!\"**\n\nThe tiny drop replied:\n\n**\"Yes, but clean water is limited. Don't waste me!\"**\n\nWe save water by:\n\n- closing taps\n- storing rainwater\n- using only what we need"
+          },
+          {
+            "type": "text",
+            "title": "💧 Activity: My Water Diary — 1-Day Activity",
+            "content": "# My Water Diary — 1-Day Activity\n\n**Instructions:**\n\nMake a small table with 3 columns:\n\n1. When did I use water?\n2. How much did I use?\n3. Could I save some?\n\n**Examples:**\n\n| Activity | Water Used | Can I Save? |\n|----------|------------|-------------|\n| Brushing | little | yes—use a mug |\n| Bathing | medium | yes—use a bucket |\n| Drinking | small | no—important |\n\nFill it for one day.\n\n*Image suggestion: Water diary chart template.*\n\n📌 **CBSE Connection Note:**\n\nSupports EVS: \"Water use & saving\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ003_3_2",
+            "questions": [
+              {
+                "id": "Q1_3_2",
+                "question": "Where does rain come from?",
+                "options": ["Trees", "Clouds", "Mountains"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_3_2",
+                "question": "Rivers carry water to:",
+                "options": ["The sky", "Different places on land", "Outer space"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_3_2",
+                "question": "Which of these needs water?",
+                "options": ["Plants", "Animals", "Humans", "All of these"],
+                "correct": 3
+              },
+              {
+                "id": "Q4_3_2",
+                "question": "What is a stepwell?",
+                "options": ["A house", "A special well for storing water", "A toy"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_3_2",
+                "question": "Which action saves water?",
+                "options": ["Leaving tap open", "Taking long showers", "Using just what we need"],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN003_3_2",
+          "title": "Water Drawing",
+          "description": "Draw any one: a river, a rain cloud, a stepwell, a pond with animals. Write two simple lines about why water is important. Upload your drawing/photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Rain comes from clouds",
+            "Rivers carry water across the land",
+            "All living things need water",
+            "Ancient India saved water using stepwells and tanks",
+            "We should save water every day",
+            "\"Every drop is precious. Let us protect our water.\""
+          ]
+        }
+      }
+    ],
+    "COURSE004": [
+      {
+        "id": "MOD004_1",
+        "title": "Rasa — Understanding Emotions Through Art",
+        "order": 1,
+        "subModule": "4.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Namaste Young Artists!",
+            "content": "# Namaste Young Artists!\n\nToday we will learn something very special from Indian arts called Rasa.\n\nRasa means \"feelings\" or \"emotions\" shown through:\n\n- face\n- hands\n- voice\n- colours\n- music\n\nIndian art speaks to our heart, not just our eyes.\n\nLet's meet the rasas!"
+          },
+          {
+            "type": "text",
+            "title": "🎭 The Day of Feelings",
+            "content": "# The Day of Feelings\n\nDuring an art class, the teacher said,\n\n**\"Today we will learn emotions through the magic of Rasa!\"**\n\nMira and her friends became excited.\n\nThere are nine rasas in Indian art, but today we will learn five simple ones."
+          },
+          {
+            "type": "text",
+            "title": "😊 Hāsya — The Happy Rasa",
+            "content": "# Hāsya — The Happy Rasa\n\nThis is the rasa of laughter and joy.\n\nWe show it when:\n\n- we giggle\n- we smile\n- we hear a funny joke\n\n*Image suggestion: Cartoon child laughing, bright yellow colour.*"
+          },
+          {
+            "type": "text",
+            "title": "😡 Raudra — The Angry Rasa",
+            "content": "# Raudra — The Angry Rasa\n\nThis is the rasa of anger.\n\nShown when:\n\n- eyes get wide\n- eyebrows go down\n- face becomes red\n\n*Image suggestion: Angry face emoji-style, red tone.*"
+          },
+          {
+            "type": "text",
+            "title": "😱 Bhayānaka — The Fear Rasa",
+            "content": "# Bhayānaka — The Fear Rasa\n\nThis is the fear rasa.\n\nShown when:\n\n- eyes open wide\n- mouth becomes small\n- body shakes a little\n\n*Image suggestion: Scared cartoon child with shadow behind.*"
+          },
+          {
+            "type": "text",
+            "title": "😢 Karuṇā — The Sad Rasa",
+            "content": "# Karuṇā — The Sad Rasa\n\nThis is the rasa of sadness.\n\nShown when:\n\n- eyes look down\n- tears come\n- voice becomes soft\n\n*Image suggestion: Crying cartoon child, rain or blue colour.*"
+          },
+          {
+            "type": "text",
+            "title": "😍 Śṛṅgāra — The Love/Care Rasa",
+            "content": "# Śṛṅgāra — The Love/Care Rasa\n\nThis is the rasa of love, care, kindness.\n\nShown when:\n\n- we hug\n- we help a friend\n- we feel warm and gentle inside\n\n*Image suggestion: Two children hugging; heart symbols.*"
+          },
+          {
+            "type": "text",
+            "title": "📌 CBSE Connection",
+            "content": "# CBSE Connection Note\n\nConnects to Class 3 EVS: \"Feelings & How We Show Them\"\n\nAlso supports Art Education: facial expressions, mood colours"
+          },
+          {
+            "type": "text",
+            "title": "🌟 Big Idea",
+            "content": "# Big Idea\n\nDifferent emotions have different faces, colours, and actions.\n\nIndian art helps us understand and express them."
+          },
+          {
+            "type": "text",
+            "title": "🎨 Activity: Rasa Faces Art Sheet",
+            "content": "# Rasa Faces Art Sheet\n\n**Instructions:**\n\n1. On a paper, draw 5 circles.\n2. Inside each, draw a face showing:\n   - Happy\n   - Angry\n   - Scared\n   - Sad\n   - Caring\n3. Colour them:\n   - Yellow → Happy\n   - Red → Angry\n   - Blue → Sad\n   - Grey → Scared\n   - Pink → Caring\n\n*Image suggestion: Simple 5-face worksheet with emotion names.*\n\n📌 **CBSE Connection Note:**\n\nSupports English & Art: \"Describing pictures + colours & moods\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_1",
+            "questions": [
+              {
+                "id": "Q1_4_1",
+                "question": "Which rasa means \"happy\"?",
+                "options": ["Hāsya", "Raudra", "Karuṇā"],
+                "correct": 0
+              },
+              {
+                "id": "Q2_4_1",
+                "question": "Which rasa shows anger?",
+                "options": ["Śṛṅgāra", "Raudra", "Hāsya"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_4_1",
+                "question": "Which rasa shows fear or being scared?",
+                "options": ["Bhayānaka", "Hāsya", "Karuṇā"],
+                "correct": 0
+              },
+              {
+                "id": "Q4_4_1",
+                "question": "The colour blue is used for which rasa?",
+                "options": ["Angry", "Sad", "Happy"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_4_1",
+                "question": "Which rasa shows love and care?",
+                "options": ["Śṛṅgāra", "Raudra", "Bhayānaka"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_1",
+          "title": "My Rasa Scene",
+          "description": "Draw one scene from your life showing any one rasa. Examples: laughing with a friend, being scared of a dog, hugging your parent, crying after losing a toy. Upload a photo of your drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Rasa means emotions",
+            "We explored 5 main rasas:",
+            "Hāsya → happy",
+            "Raudra → angry",
+            "Bhayānaka → scared",
+            "Karuṇā → sad",
+            "Śṛṅgāra → caring/loving",
+            "Indian art uses face, body, and colours to show feelings",
+            "\"Knowing our emotions helps us understand ourselves and others.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD004_2",
+        "title": "Festivals of India — Culture Through Seasons",
+        "order": 2,
+        "subModule": "4.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Learners!",
+            "content": "# Hello Dear Learners!\n\nIndia is a land of colours, lights, music, and celebrations.\n\nToday we will learn about five important Indian festivals, celebrated across seasons and different parts of India.\n\nLet's start our festive journey!"
+          },
+          {
+            "type": "text",
+            "title": "🌟 Mira's Classroom Festival Day",
+            "content": "# Mira's Classroom Festival Day\n\nOne day, Mira's teacher wrote on the board:\n\n**\"India celebrates many festivals because we have many cultures.\"**\n\nMira smiled — she loved festivals!\n\nLet's learn about a few."
+          },
+          {
+            "type": "text",
+            "title": "🪔 Diwali — Festival of Lights",
+            "content": "# Diwali — Festival of Lights\n\n- Homes are decorated with diyas (lamps)\n- People wear new clothes\n- Families do Lakshmi puja\n- Firecrackers (in moderation)\n- Rangoli outside homes\n\n**Message:**\n\nLight wins over darkness.\n\n*Image suggestion: Diyas, rangoli, home lit up.*"
+          },
+          {
+            "type": "text",
+            "title": "🏹 Dussehra — Victory of Good Over Evil",
+            "content": "# Dussehra — Victory of Good Over Evil\n\n- Celebrated after Navratri\n- Ramlila plays show the story of Rama\n- Effigies of Ravana are burnt\n- People pray for strength and courage\n\n**Message:**\n\nGood always wins in the end.\n\n*Image suggestion: Ramlila stage, Ravana effigy.*"
+          },
+          {
+            "type": "text",
+            "title": "🌾 Pongal / Makar Sankranti — Harvest Festival",
+            "content": "# Pongal / Makar Sankranti — Harvest Festival\n\n- Celebrated when crops are harvested\n- People cook sweet pongal\n- Cows are decorated\n- Families fly colourful kites\n\n**Message:**\n\nBe grateful for food and nature.\n\n*Image suggestion: Kites, sugarcane, decorated cow.*"
+          },
+          {
+            "type": "text",
+            "title": "🎨 Holi — Festival of Colours",
+            "content": "# Holi — Festival of Colours\n\n- People play with dry colours\n- Music and dancing\n- \"Happy Holi!\" everywhere!\n- Friends forgive each other\n\n**Message:**\n\nCelebrate joy and friendship.\n\n*Image suggestion: Kids with safe colours; water buckets avoided.*"
+          },
+          {
+            "type": "text",
+            "title": "🪶 Gurpurab — Birth Anniversary of Guru Nanak Dev Ji",
+            "content": "# Gurpurab — Birth Anniversary of Guru Nanak Dev Ji\n\n- Prayers in Gurudwaras\n- Langar (community meal)\n- People sing hymns\n- Light decorations everywhere\n\n**Message:**\n\nServe everyone with love.\n\n*Image suggestion: Gurudwara with lights and people sharing food.*"
+          },
+          {
+            "type": "text",
+            "title": "📌 CBSE Connection",
+            "content": "# CBSE Connection Note\n\nLinks to Class 3 EVS: \"Our Festivals\"\n\nAlso supports English: \"Short paragraph understanding\""
+          },
+          {
+            "type": "text",
+            "title": "🎉 Activity: Festival Wheel Craft",
+            "content": "# Festival Wheel Craft\n\n**Instructions:**\n\n1. Draw a big circle on paper.\n2. Divide it into 5 parts (like pizza slices).\n3. Write one festival in each:\n   - Diwali\n   - Dussehra\n   - Pongal/Makar Sankranti\n   - Holi\n   - Gurpurab\n4. Draw a symbol for each:\n   - Diya\n   - Bow and arrow\n   - Kite\n   - Colour splash\n   - Lantern/Gurudwara\n5. Colour your wheel.\n\n*Image suggestion: Colourful wheel with festival symbols.*\n\n📌 **CBSE Connection Note:**\n\nSupports Art & EVS: drawing, symbols, culture awareness"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ004_4_2",
+            "questions": [
+              {
+                "id": "Q1_4_2",
+                "question": "Which festival is the Festival of Lights?",
+                "options": ["Holi", "Diwali", "Gurpurab"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_4_2",
+                "question": "Ramlila is performed during:",
+                "options": ["Pongal", "Dussehra", "Holi"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_4_2",
+                "question": "Which festival uses colourful kites?",
+                "options": ["Gurpurab", "Makar Sankranti / Pongal", "Diwali"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_4_2",
+                "question": "Which festival is about colours and joy?",
+                "options": ["Holi", "Diwali", "Dussehra"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_4_2",
+                "question": "During Gurpurab, people share food in:",
+                "options": ["Langar", "Mandir", "Market"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN004_4_2",
+          "title": "My Favorite Festival",
+          "description": "Choose one festival you like the most. Draw a picture showing: how people celebrate, a symbol of the festival, one thing you enjoy about it. Upload a photo of your drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned about:",
+            "Diwali → lights",
+            "Dussehra → victory of good",
+            "Pongal / Sankranti → harvest and gratitude",
+            "Holi → colours and joy",
+            "Gurpurab → service and love",
+            "\"Festivals bring families and friends together. They make life colourful.\""
+          ]
+        }
+      }
+    ],
+    "COURSE005": [
+      {
+        "id": "MOD005_1",
+        "title": "Panchatantra Tales — Wisdom Through Stories",
+        "order": 1,
+        "subModule": "5.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Story-Lovers!",
+            "content": "# Hello Dear Story-Lovers!\n\nToday we will enter the world of Panchatantra — one of India's oldest and smartest story collections.\n\nPanchatantra stories use:\n\n- animals\n- fun adventures\n- simple messages\n\nto teach us how to think wisely.\n\nLet's enjoy one famous story!"
+          },
+          {
+            "type": "text",
+            "title": "🦊 Story: The Clever Rabbit and the Lion",
+            "content": "# Story: The Clever Rabbit and the Lion\n\nOnce there was a big lion who lived in the forest.\n\nHe was strong and proud.\n\nAll the animals were scared of him.\n\nOne day, the lion roared:\n\n**\"Every day, one animal must come to me. Otherwise, I will catch anyone I find!\"**\n\nAll the animals were sad.\n\nThey agreed because they were afraid.\n\nOne day, it was the rabbit's turn.\n\nHe was small but very clever.\n\nThe rabbit thought:\n\n**\"I cannot fight the lion, but I can use my brain.\"**\n\nHe walked slowly to the lion's cave.\n\nThe lion shouted,\n\n**\"Why are you late?\"**\n\nThe rabbit said,\n\n**\"Another lion stopped me! He said he is the real king.\"**\n\nThe lion became very angry.\n\n**\"Another lion? Take me to him!\"**\n\nThe rabbit led him to a deep well.\n\n**\"Look inside,\"** he said. **\"You will see him.\"**\n\nThe lion looked into the well…\n\nHe saw his own face in the water!\n\nHe thought it was another lion.\n\nHe roared loudly and jumped inside…\n\n… and fell deep into the water.\n\nThe animals were safe again!"
+          },
+          {
+            "type": "text",
+            "title": "🌟 Moral of the Story",
+            "content": "# Moral of the Story\n\n**\"Smart thinking is stronger than anger.\"**\n\n**\"Brains are more powerful than size.\"**\n\n📌 **CBSE Connection Note:**\n\nSupports English: \"Moral stories, sequencing events\""
+          },
+          {
+            "type": "text",
+            "title": "📝 Activity: Story Map — Beginning – Middle – End",
+            "content": "# Story Map: Beginning – Middle – End\n\n**Instructions:**\n\nDraw three boxes on paper:\n\n**Box 1 — Beginning**\n\nThe lion scares the animals.\n\n**Box 2 — Middle**\n\nThe rabbit gets a clever idea.\n\n**Box 3 — End**\n\nThe lion jumps into the well.\n\nDraw simple pictures inside each box.\n\n*Image suggestion: 3-box story map template.*\n\n📌 **CBSE Connection Note:**\n\nMatches English: \"Understanding story structure\""
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_1",
+            "questions": [
+              {
+                "id": "Q1_5_1",
+                "question": "How did the animals feel about the lion?",
+                "options": ["Happy", "Afraid", "Angry"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_1",
+                "question": "Who had to go to the lion that day?",
+                "options": ["A monkey", "A deer", "A rabbit"],
+                "correct": 2
+              },
+              {
+                "id": "Q3_5_1",
+                "question": "What did the rabbit tell the lion?",
+                "options": ["\"I am lost.\"", "\"Another lion stopped me.\"", "\"I want food.\""],
+                "correct": 1
+              },
+              {
+                "id": "Q4_5_1",
+                "question": "Where did the rabbit take the lion?",
+                "options": ["To a tree", "To a river", "To a deep well"],
+                "correct": 2
+              },
+              {
+                "id": "Q5_5_1",
+                "question": "What is the moral of the story?",
+                "options": ["Power wins every time", "Anger is good", "Smart thinking wins over strength"],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_1",
+          "title": "My Story Character",
+          "description": "Choose any animal from the story. Draw it and write one line: What did this animal do in the story? What did you learn from it? Upload a photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Panchatantra stories teach wisdom",
+            "The clever rabbit saved everyone using his mind",
+            "Anger can make us foolish",
+            "Smart ideas solve big problems",
+            "\"The strongest person is the one who uses their mind well.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD005_2",
+        "title": "Riddles & Proverbs — Fun With Words",
+        "order": 2,
+        "subModule": "5.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Word-Magicians!",
+            "content": "# Hello Word-Magicians!\n\nToday we will play with:\n\n- **Riddles** → small questions with hidden answers\n- **Proverbs** → short sayings full of wisdom\n\nThese come from India's long tradition of folk learning.\n\nLet's enjoy them!"
+          },
+          {
+            "type": "text",
+            "title": "🤔 A. Riddles — Let's Guess!",
+            "content": "# Riddles — Let's Guess!\n\n**Riddle 1:**\n\nI have hands but cannot hold anything.\n\nI have a face but cannot smile.\n\nI tell you the time.\n\n**Answer:** A clock\n\n*Image suggestion: Simple clock drawing.*\n\n---\n\n**Riddle 2:**\n\nI fly without wings.\n\nI cry without eyes.\n\nPeople open umbrellas when I come.\n\n**Answer:** Rain\n\n*Image suggestion: Raindrops falling from cloud.*\n\n---\n\n**Riddle 3:**\n\nYou take me out when it is dark.\n\nI give you light.\n\nI can burn or glow.\n\n**Answer:** A lamp\n\n*Image suggestion: Diya or small lamp.*\n\n---\n\n**Riddle 4:**\n\nI grow on trees.\n\nMonkeys love me.\n\nI am long and yellow.\n\n**Answer:** Banana\n\n*Image suggestion: Banana bunch.*\n\n---\n\n**Riddle 5:**\n\nI am round like a ball.\n\nI shine in the sky.\n\nYou see me at night.\n\n**Answer:** The moon\n\n*Image suggestion: Cartoon moon.*"
+          },
+          {
+            "type": "text",
+            "title": "🪔 B. Proverbs — Short Sayings with Big Meaning",
+            "content": "# Proverbs — Short Sayings with Big Meaning\n\n**Proverb 1:**\n\n**\"Slow and steady wins the race.\"**\n\n**Meaning:** Work patiently; don't rush.\n\n---\n\n**Proverb 2:**\n\n**\"Honesty is the best policy.\"**\n\n**Meaning:** Always tell the truth.\n\n---\n\n**Proverb 3:**\n\n**\"Where there is a will, there is a way.\"**\n\n**Meaning:** If you try hard, you can do it.\n\n---\n\n**Proverb 4:**\n\n**\"A friend in need is a friend indeed.\"**\n\n**Meaning:** A true friend helps when you need them.\n\n---\n\n**Proverb 5:**\n\n**\"Actions speak louder than words.\"**\n\n**Meaning:** What you do is more important than what you say.\n\n📌 **CBSE Connection Note:**\n\nMatches Class 3 English:\n\n- Language Games\n- Word Power\n- Short sayings & meanings"
+          },
+          {
+            "type": "text",
+            "title": "🎭 Activity: Make Your Own Riddle",
+            "content": "# Make Your Own Riddle\n\n**Instructions:**\n\n1. Choose an object (book, bottle, mango, cloud).\n2. Write three clues about it without saying its name.\n3. Ask your family or friends to guess.\n4. Write the answer at the bottom.\n\n*Image suggestion: Simple riddle template with 3 clues + answer box.*\n\n📌 **CBSE Connection Note:**\n\nSupports creative writing + descriptive sentences."
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ005_5_2",
+            "questions": [
+              {
+                "id": "Q1_5_2",
+                "question": "What is a riddle?",
+                "options": ["A long story", "A question with a hidden answer", "A drawing"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_5_2",
+                "question": "Which riddle answer gives light?",
+                "options": ["Banana", "Lamp", "Moon"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_5_2",
+                "question": "Which proverb tells us to be truthful?",
+                "options": ["Actions speak louder than words", "Honesty is the best policy", "Slow and steady wins the race"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_5_2",
+                "question": "The moon appears in the:",
+                "options": ["Morning", "Night", "Evening only"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_5_2",
+                "question": "\"Slow and steady wins the race\" means:",
+                "options": ["Run very fast", "Work patiently", "Do nothing"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN005_5_2",
+          "title": "My Riddle or Proverb Poster",
+          "description": "Choose one: Option A — Riddle: Make one new riddle about anything you like. Write clues and answer. Upload a photo. OR Option B — Proverb Poster: Choose one proverb (example: \"Honesty is the best policy\"). Make a colourful poster explaining it. Upload a photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Riddles → fun questions with tricky answers",
+            "Proverbs → short sayings with wisdom",
+            "These come from India's folk and language traditions",
+            "They help us think, guess, and understand life",
+            "\"Words can be simple… but full of wisdom!\""
+          ]
+        }
+      }
+    ],
+    "COURSE006": [
+      {
+        "id": "MOD006_1",
+        "title": "Class Duties as Dharma — Responsibility Time",
+        "order": 1,
+        "subModule": "6.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Responsible Leaders!",
+            "content": "# Hello Responsible Leaders!\n\nToday we will learn about duty — called Dharma in Indian knowledge.\n\nDharma means:\n\n- doing the right thing\n- helping others\n- taking care of shared spaces\n\nLet's learn how children can practice Dharma in school and at home."
+          },
+          {
+            "type": "text",
+            "title": "🌼 Mira's Happy Classroom",
+            "content": "# Mira's Happy Classroom\n\nEvery morning, Mira's class looked clean, bright, and peaceful.\n\nBut this did not happen by magic!\n\nHer teacher, Ms. Anjali, said:\n\n**\"Each one of you has a duty. When we all do our duties, our classroom becomes happy.\"**\n\nMira wondered,\n\n**\"What are my duties?\"**\n\nLet's learn about the five simple duties for all children."
+          },
+          {
+            "type": "text",
+            "title": "⭐ 1. Be on Time",
+            "content": "# 1. Be on Time\n\nComing to class on time shows respect.\n\n- You start the day calm\n- You don't disturb others\n- You feel ready to learn\n\n*Image suggestion: Child entering classroom with bag, clock showing time.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ 2. Keep the Classroom Clean",
+            "content": "# 2. Keep the Classroom Clean\n\n- Throw waste in the dustbin\n- Keep books in place\n- Keep the floor tidy\n\n**Dharma idea:**\n\nClean surroundings lead to a clean mind.\n\n*Image suggestion: Kids putting papers in dustbin, arranging shelves.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ 3. Share and Help Others",
+            "content": "# 3. Share and Help Others\n\n- Share pencils\n- Help a friend find a book\n- Explain homework kindly\n\n**Dharma idea:**\n\nHelping others brings joy.\n\n*Image suggestion: Kids sharing stationery, helping each other.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ 4. Listen When Someone Speaks",
+            "content": "# 4. Listen When Someone Speaks\n\n- Look at the speaker\n- Do not interrupt\n- Answer politely\n\n**Dharma idea:**\n\nRespectful listening builds friendship.\n\n*Image suggestion: Kids sitting attentively, speech bubble.*"
+          },
+          {
+            "type": "text",
+            "title": "⭐ 5. Take Care of School Things",
+            "content": "# 5. Take Care of School Things\n\n- Handle books carefully\n- Close taps properly\n- Do not waste paper\n\n**Dharma idea:**\n\nTake care of what helps you learn.\n\n*Image suggestion: Turning tap off, closing books properly.*"
+          },
+          {
+            "type": "text",
+            "title": "📌 CBSE Connection",
+            "content": "# CBSE Connection Note\n\nMatches Class 3 EVS: \"Our Environment & Responsibilities\"\n\nAlso links to Moral Science: \"Good habits, classroom rules\""
+          },
+          {
+            "type": "text",
+            "title": "🌟 Activity: My Duty Star Chart",
+            "content": "# My Duty Star Chart\n\n**Instructions:**\n\nMake a star chart with 5 stars:\n\n1. On time\n2. Clean desk\n3. Sharing\n4. Listening\n5. Care for things\n\nEvery day, colour the star if you did your duty.\n\n*Image suggestion: Colourful 5-star duty chart template.*\n\n📌 **CBSE Connection Note:**\n\nSupports EVS: daily routine & responsibility-building"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_1",
+            "questions": [
+              {
+                "id": "Q1_6_1",
+                "question": "What does Dharma mean?",
+                "options": ["Fun", "Doing the right thing", "Sleeping"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_6_1",
+                "question": "Which duty shows respect?",
+                "options": ["Coming late", "Shouting", "Being on time"],
+                "correct": 2
+              },
+              {
+                "id": "Q3_6_1",
+                "question": "Throwing waste in the dustbin helps us keep:",
+                "options": ["The classroom clean", "The floor dirty", "The books lost"],
+                "correct": 0
+              },
+              {
+                "id": "Q4_6_1",
+                "question": "Sharing pencils is an example of:",
+                "options": ["Anger", "Kindness", "Laziness"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_6_1",
+                "question": "Turning off taps saves:",
+                "options": ["Time", "Colours", "Water"],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_1",
+          "title": "My Class Duty Promise",
+          "description": "Choose one class duty: cleanliness, sharing, listening, caring for things, being on time. Write two simple sentences about how you will do this duty every day. Upload your write-up and a small drawing.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Dharma means doing the right thing",
+            "We can practice Dharma in class by:",
+            "Being on time",
+            "Keeping things clean",
+            "Helping and sharing",
+            "Listening with respect",
+            "Caring for school things",
+            "\"Small duties make big differences.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD006_2",
+        "title": "How to Solve Fights — The Peace Toolkit",
+        "order": 2,
+        "subModule": "6.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Peace-Makers!",
+            "content": "# Hello Peace-Makers!\n\nSometimes children fight.\n\nThat is normal — but we must learn how to solve fights the right way.\n\nToday we will learn The Peace Toolkit, a simple way to:\n\n- stay calm\n- talk nicely\n- solve problems with friends\n\nLet's begin!"
+          },
+          {
+            "type": "text",
+            "title": "🧒👧 The Ball Fight",
+            "content": "# The Ball Fight\n\nDuring the lunch break, Mira and her friend Aarav were playing with a ball.\n\nSuddenly Aarav shouted:\n\n**\"You took the ball from me! That's not fair!\"**\n\nMira said angrily,\n\n**\"No! I was just catching it!\"**\n\nBoth felt upset.\n\nTheir teacher, Ms. Meera, came and said:\n\n**\"Let's use our Peace Toolkit.\"**\n\nMira and Aarav looked curious."
+          },
+          {
+            "type": "text",
+            "title": "⭐ The Peace Toolkit Has 4 Steps",
+            "content": "# The Peace Toolkit Has 4 Steps\n\nLet's learn each step:"
+          },
+          {
+            "type": "text",
+            "title": "🌬️ Step 1: Breathe and Calm Down",
+            "content": "# Step 1: Breathe and Calm Down\n\nMs. Meera said,\n\n**\"First, take a deep breath.\"**\n\nMira and Aarav breathed slowly.\n\n**Why?**\n\nWhen we calm down, we can think better.\n\n*Image suggestion: Kids breathing slowly, hands on belly.*\n\n📌 **CBSE Connection Note:**\n\nLinks to EVS: \"Feelings & self-control\""
+          },
+          {
+            "type": "text",
+            "title": "👂 Step 2: Listen to Each Other",
+            "content": "# Step 2: Listen to Each Other\n\nAarav spoke first:\n\n**\"I felt bad because I thought you grabbed the ball.\"**\n\nThen Mira spoke:\n\n**\"I wasn't trying to grab it. I just wanted to catch it.\"**\n\nListening shows respect.\n\n*Image suggestion: Two kids facing each other, one speaking, one listening.*"
+          },
+          {
+            "type": "text",
+            "title": "💬 Step 3: Use Kind Words",
+            "content": "# Step 3: Use Kind Words\n\nMs. Meera said,\n\n**\"Now speak kindly.\"**\n\nMira said, **\"I am sorry if I hurt you.\"**\n\nAarav said, **\"I am sorry for shouting.\"**\n\nKind words make peace.\n\n*Image suggestion: Two children saying \"sorry\" with soft expressions.*"
+          },
+          {
+            "type": "text",
+            "title": "🤝 Step 4: Find a Happy Solution",
+            "content": "# Step 4: Find a Happy Solution\n\nThey decided:\n\n- take turns with the ball\n- count to 20 for each turn\n- then pass it to the next player\n\nThey smiled and started playing again.\n\n*Image suggestion: Kids sharing a ball, happy faces.*"
+          },
+          {
+            "type": "text",
+            "title": "🌟 Moral",
+            "content": "# Moral\n\n**\"Talking and listening can solve almost any fight.\"**"
+          },
+          {
+            "type": "text",
+            "title": "🕊️ Activity: Peace Pledge Card",
+            "content": "# Peace Pledge Card\n\n**Instructions:**\n\nMake a small card and write:\n\n**I promise to:**\n\n- stay calm\n- listen\n- use kind words\n- share\n- solve fights peacefully\n\nDecorate your card with peace symbols (dove, heart, smiley).\n\n*Image suggestion: Peace pledge card template.*\n\n📌 **CBSE Connection Note:**\n\nSupports English: short writing + values education"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ006_6_2",
+            "questions": [
+              {
+                "id": "Q1_6_2",
+                "question": "What is the first step in solving a fight?",
+                "options": ["Shout loudly", "Breathe and calm down", "Run away"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_6_2",
+                "question": "Listening to each other shows:",
+                "options": ["Anger", "Respect", "Fear"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_6_2",
+                "question": "Which words help to make peace?",
+                "options": ["\"Go away!\"", "\"I don't care!\"", "\"I am sorry.\""],
+                "correct": 2
+              },
+              {
+                "id": "Q4_6_2",
+                "question": "Mira and Aarav solved their fight by:",
+                "options": ["Pushing each other", "Taking turns", "Fighting more"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_6_2",
+                "question": "The Peace Toolkit teaches us:",
+                "options": ["How to hide", "How to win every argument", "How to solve fights kindly"],
+                "correct": 2
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN006_6_2",
+          "title": "Peace Drawing",
+          "description": "Draw a picture showing two friends solving a fight by: breathing, talking, listening, saying sorry. Write one sentence: \"Peace makes friendships stronger.\" Upload your drawing/photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Fighting happens — but we can solve it kindly",
+            "The Peace Toolkit has 4 steps:",
+            "Breathe",
+            "Listen",
+            "Use kind words",
+            "Find a happy solution",
+            "Kindness and respect make strong friendships",
+            "\"Peace begins with you.\""
+          ]
+        }
+      }
+    ],
+    "COURSE007": [
+      {
+        "id": "MOD007_1",
+        "title": "Map of India — Directions, Regions & Landforms",
+        "order": 1,
+        "subModule": "7.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Young Explorers!",
+            "content": "# Hello Young Explorers!\n\nToday we will learn about India's map — our country's beautiful shape, directions, and some special places.\n\nA map is like a picture of the Earth from above.\n\nLet's discover it together!"
+          },
+          {
+            "type": "text",
+            "title": "🗺️ Aarav Finds India on the Map",
+            "content": "# Aarav Finds India on the Map\n\nAarav saw a big map in his classroom.\n\nHe pointed and said,\n\n**\"This shape looks like a kite turned sideways!\"**\n\nHis teacher smiled:\n\n**\"Yes! India's map looks like a big kite or a triangle.\"**\n\nLet's learn some simple map ideas."
+          },
+          {
+            "type": "text",
+            "title": "🧭 The Four Directions",
+            "content": "# The Four Directions\n\n- **North** → Up\n- **South** → Down\n- **East** → Right (where the sun rises)\n- **West** → Left\n\n**Easy Tip:**\n\nStand facing the rising sun → that is East.\n\n*Image suggestion: Simple compass rose (N, S, E, W).*\n\n📌 **CBSE Connection Note:**\n\nMatches Class 3 EVS: \"Directions, Maps & Symbols\""
+          },
+          {
+            "type": "text",
+            "title": "🇮🇳 India's Shape & Location",
+            "content": "# India's Shape & Location\n\nIndia is in South Asia.\n\nIt has:\n\n- tall Himalayan mountains in the North\n- long Indian Ocean in the South\n- desert in the West\n- forests and rivers in the East\n\n*Image suggestion: Simple child-friendly outline map of India.*"
+          },
+          {
+            "type": "text",
+            "title": "🌄 Important Landforms of India",
+            "content": "# Important Landforms of India\n\n**🏔️ Himalayas (North)**\n\nThe tallest mountains in the world.\n\nVery cold and snowy.\n\n---\n\n**🏜️ Thar Desert (West)**\n\nSandy, dry, hot.\n\nCamel rides!\n\n---\n\n**🌳 Forests (East & South)**\n\nGreen, full of animals and birds.\n\n---\n\n**🌊 Coastlines (East & West)**\n\nLong beaches and fishing villages.\n\n*Image suggestion: 4 small icons — mountain, desert, forest, beach.*"
+          },
+          {
+            "type": "text",
+            "title": "🏙️ Our Capital — New Delhi",
+            "content": "# Our Capital — New Delhi\n\nNew Delhi is where:\n\n- the Prime Minister works\n- the Parliament is\n- many important buildings are located\n\n*Image suggestion: India Gate or Parliament silhouette (simple).*"
+          },
+          {
+            "type": "text",
+            "title": "🌆 Our Home State",
+            "content": "# Our Home State\n\nAsk the student:\n\n- Which state do you live in?\n- Can you find it on the map?\n\n(For Mandi-region users → Himachal Pradesh.)\n\n*Image suggestion: Highlight HP on Indian map (optional).*"
+          },
+          {
+            "type": "text",
+            "title": "✏️ Activity: Colour India Map Worksheet",
+            "content": "# Colour India Map Worksheet\n\n**Instructions:**\n\nDraw or print a simple India outline.\n\nColour:\n\n- **Blue** → Indian Ocean\n- **Brown** → Himalayas\n- **Yellow** → Thar Desert\n- **Green** → Forest areas\n\nMark New Delhi with a small red dot.\n\n*Image suggestion: India outline map template.*\n\n📌 **CBSE Connection Note:**\n\nSupports EVS: map reading, colouring landforms"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ007_7_1",
+            "questions": [
+              {
+                "id": "Q1_7_1",
+                "question": "Which direction is \"up\" on a map?",
+                "options": ["West", "South", "North"],
+                "correct": 2
+              },
+              {
+                "id": "Q2_7_1",
+                "question": "Where are the Himalayas located?",
+                "options": ["North", "South", "West"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_7_1",
+                "question": "What large water body is in the South of India?",
+                "options": ["River Ganga", "Indian Ocean", "Pacific Ocean"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_7_1",
+                "question": "The Thar Desert is in which direction of India?",
+                "options": ["East", "West", "South"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_7_1",
+                "question": "What is the capital of India?",
+                "options": ["Mumbai", "New Delhi", "Chennai"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN007_7_1",
+          "title": "My India Map",
+          "description": "Take any outline of India (drawn or printed). Mark the following with colours or symbols: Himalayas, Thar Desert, Indian Ocean, New Delhi. Upload a photo of your map.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "The four directions (N, S, E, W)",
+            "India's kite-like shape",
+            "Major landforms: mountains, desert, forests, ocean",
+            "India's capital: New Delhi",
+            "How to read a simple map",
+            "\"Maps help us see our beautiful country from above.\""
+          ]
+        }
+      },
+      {
+        "id": "MOD007_2",
+        "title": "Sacred Places — Temples, Caves & Cultural Sites",
+        "order": 2,
+        "subModule": "7.2",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Young Travellers!",
+            "content": "# Hello Young Travellers!\n\nToday we will take a journey to some of India's oldest and most beautiful sacred places.\n\nThese are places where:\n\n- people prayed\n- learned many arts\n- lived together in peace\n- created beautiful carvings and paintings\n\nLet's explore four famous heritage sites of India."
+          },
+          {
+            "type": "text",
+            "title": "🏞️ Mira's Magical Map",
+            "content": "# Mira's Magical Map\n\nMira's teacher showed a map with shining stars on it.\n\n**\"What are these stars?\"** Mira asked.\n\nHer teacher smiled:\n\n**\"These stars show India's sacred places — old temples, caves, and monuments made thousands of years ago!\"**\n\nLet's visit them one by one."
+          },
+          {
+            "type": "text",
+            "title": "🕉️ Brihadeeswara Temple (Tamil Nadu)",
+            "content": "# Brihadeeswara Temple (Tamil Nadu)\n\n- More than 1,000 years old\n- Made from huge stone blocks\n- A tall tower called vimāna\n- Built by King Rajaraja Chola\n- Famous Nandi (bull) carved from one single stone\n\n**Why it is special:**\n\nShows amazing engineering and devotion.\n\n*Image suggestion: Big temple tower with Nandi statue.*\n\n📌 **CBSE Connection Note:**\n\nFits Class 3 EVS: \"Our Buildings & Places Around Us\" and Culture Awareness."
+          },
+          {
+            "type": "text",
+            "title": "🕳️ Ajanta Caves (Maharashtra)",
+            "content": "# Ajanta Caves (Maharashtra)\n\n- About 2,000 years old\n- Buddhist monks lived and studied here\n- Walls are covered with beautiful paintings\n- Stories of the Buddha shown on cave walls\n\n**Why it is special:**\n\nSome of the oldest paintings in the world.\n\n*Image suggestion: Ajanta cave entrance + simple mural inside.*"
+          },
+          {
+            "type": "text",
+            "title": "🏛️ Ellora Caves (Maharashtra)",
+            "content": "# Ellora Caves (Maharashtra)\n\n- 34 caves carved from one big hill\n- Contains Hindu, Buddhist, and Jain temples\n- The famous Kailasa Temple carved from a single mountain\n- Carved from top to bottom!\n\n**Why it is special:**\n\nShows unity of different cultures and amazing stone work.\n\n*Image suggestion: Kailasa temple front view (simplified).*"
+          },
+          {
+            "type": "text",
+            "title": "☀️ Sun Temple, Konark (Odisha)",
+            "content": "# Sun Temple, Konark (Odisha)\n\n- Shaped like a giant stone chariot\n- 12 huge stone wheels\n- Horses carved in stone\n- Dedicated to Surya, the Sun God\n\n**Why it is special:**\n\nShows how people understood nature, time, movement, and art.\n\n*Image suggestion: Wheel of Konark temple; stone horses.*"
+          },
+          {
+            "type": "text",
+            "title": "🌟 Big Idea",
+            "content": "# Big Idea\n\nIndia's sacred places show:\n\n- art\n- science\n- devotion\n- community\n- history\n\nThey are treasures we should protect."
+          },
+          {
+            "type": "text",
+            "title": "✏️ Activity: Heritage Sketchbook",
+            "content": "# Heritage Sketchbook\n\n**Instructions:**\n\nChoose one sacred place from today's lesson:\n\n- Brihadeeswara Temple\n- Ajanta Caves\n- Ellora Caves\n- Sun Temple (Konark)\n\nDraw one simple part of it such as:\n\n- a tower\n- a cave entrance\n- a lotus design\n- a wheel\n- a stone carving\n\nLabel your drawing with the name of the place.\n\n*Image suggestion: Child-friendly outline sketches of temple tower, cave entrance, chariot wheel.*\n\n📌 **CBSE Connection Note:**\n\nSupports EVS + Art: drawing monuments, noticing shapes & patterns"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ007_7_2",
+            "questions": [
+              {
+                "id": "Q1_7_2",
+                "question": "The Brihadeeswara Temple is how old?",
+                "options": ["10 years", "1,000 years", "5 years"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_7_2",
+                "question": "Ajanta caves are famous for:",
+                "options": ["Big markets", "Old paintings", "Toy shops"],
+                "correct": 1
+              },
+              {
+                "id": "Q3_7_2",
+                "question": "The Kailasa Temple at Ellora was carved from:",
+                "options": ["Brick", "A single mountain", "Wood"],
+                "correct": 1
+              },
+              {
+                "id": "Q4_7_2",
+                "question": "What shape is the Sun Temple at Konark?",
+                "options": ["A boat", "A stone chariot", "A balloon"],
+                "correct": 1
+              },
+              {
+                "id": "Q5_7_2",
+                "question": "Sacred places teach us about:",
+                "options": ["Art and history", "Only sports", "Only food"],
+                "correct": 0
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN007_7_2",
+          "title": "My Sacred Place Drawing",
+          "description": "Choose one sacred place. Write two simple sentences, for example: \"This place is very old.\" \"People made beautiful carvings here.\" Draw one part of it and upload a photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Brihadeeswara Temple → tall stone tower",
+            "Ajanta Caves → old paintings",
+            "Ellora Caves → temples carved in a hill",
+            "Sun Temple → stone chariot with wheels",
+            "These places show India's great art, science, and devotion",
+            "\"Our heritage reminds us who we are and what we can create.\""
+          ]
+        }
+      }
+    ],
+    "COURSE008": [
+      {
+        "id": "MOD008_1",
+        "title": "Karuṇā & Calmness — The Kindness Garden",
+        "order": 1,
+        "subModule": "8.1",
+        "videoUrl": "",
+        "materials": [
+          {
+            "type": "text",
+            "title": "Introduction — Hello Dear Kind Hearts!",
+            "content": "# Hello Dear Kind Hearts!\n\nToday we will learn about Karuṇā, which means kindness and compassion, and about calmness, which keeps our mind peaceful.\n\nWhen we are kind and calm:\n\n- we feel happy\n- others feel safe\n- our day becomes beautiful\n\nLet's create a \"Kindness Garden\" inside us!"
+          },
+          {
+            "type": "text",
+            "title": "🌼 Mira's Magic Garden",
+            "content": "# Mira's Magic Garden\n\nOne morning, Mira's grandmother said:\n\n**\"Kindness is like a seed. If you plant it, it grows into a beautiful garden.\"**\n\nMira wondered,\n\n**\"How can kindness grow inside me?\"**\n\nGrandma smiled:\n\n**\"Let me show you.\"**"
+          },
+          {
+            "type": "text",
+            "title": "🌱 Seed of Kind Words",
+            "content": "# Seed of Kind Words\n\nSaying:\n\n- \"Please\"\n- \"Thank you\"\n- \"I am sorry\"\n- \"Are you okay?\"\n\nis like planting a kindness seed.\n\nEvery kind word helps a small flower bloom inside your heart.\n\n*Image suggestion: Flowers with words like \"Thank you,\" \"Please,\" \"Sorry.\"*\n\n📌 **CBSE Connection Note:**\n\nLinks to Class 3 EVS & English: good manners, polite expressions"
+          },
+          {
+            "type": "text",
+            "title": "🍃 Leaf of Helping Hands",
+            "content": "# Leaf of Helping Hands\n\nHelping someone:\n\n- tie their shoelace\n- pick up dropped pencils\n- carry books\n- share food\n\nadds a new green leaf to your kindness plant.\n\n*Image suggestion: Child helping another child pick books.*"
+          },
+          {
+            "type": "text",
+            "title": "🌸 Flower of Calm Breathing",
+            "content": "# Flower of Calm Breathing\n\nGrandma said,\n\n**\"When you feel angry or upset, breathe slowly.\"**\n\nMira tried:\n\n- Breathe in for 3 counts\n- Breathe out for 3 counts\n\nHer face became peaceful.\n\nCalm breathing helps the flower of peace open.\n\n*Image suggestion: Child sitting cross-legged breathing slowly.*\n\n📌 **CBSE Connection Note:**\n\nFits EVS: understanding emotions, and Health & Well-being."
+          },
+          {
+            "type": "text",
+            "title": "🌳 Tree of Patience",
+            "content": "# Tree of Patience\n\nWaiting for your turn\n\nNOT pushing\n\nNOT shouting\n\nNOT interrupting\n\nmakes your kindness tree tall and strong.\n\n*Image suggestion: Tall tree with smiling face.*"
+          },
+          {
+            "type": "text",
+            "title": "🕊️ Fruit of Compassion",
+            "content": "# Fruit of Compassion\n\nCompassion means caring when someone is sad or hurt.\n\n- giving a hug\n- sharing a toy\n- asking \"Do you need help?\"\n\nThese are the fruits your kindness tree gives to the world.\n\n*Image suggestion: Two children comforting a sad friend.*"
+          },
+          {
+            "type": "text",
+            "title": "🎨 Activity: My Kindness Garden Craft",
+            "content": "# My Kindness Garden Craft\n\n**Instructions:**\n\n1. Draw a big plant with roots, stem, leaves, flowers, fruits.\n2. Write inside:\n   - **Roots** → \"Good thoughts\"\n   - **Stem** → \"Good words\"\n   - **Leaves** → \"Helping others\"\n   - **Flowers** → \"Calm breathing\"\n   - **Fruits** → \"Compassion\"\n3. Colour the whole garden brightly.\n\n*Image suggestion: A simple plant diagram with labels for roots, stem, leaves, flowers, fruits.*\n\n📌 **CBSE Connection Note:**\n\nSupports Art + EVS + emotional learning"
+          }
+        ],
+        "quizzes": [
+          {
+            "id": "QUIZ008_8_1",
+            "questions": [
+              {
+                "id": "Q1_8_1",
+                "question": "What does Karuṇā mean?",
+                "options": ["Anger", "Kindness", "Laughing"],
+                "correct": 1
+              },
+              {
+                "id": "Q2_8_1",
+                "question": "Saying \"Thank you\" is a:",
+                "options": ["Kind word", "Joke", "Shout"],
+                "correct": 0
+              },
+              {
+                "id": "Q3_8_1",
+                "question": "What helps us feel calm?",
+                "options": ["Running fast", "Shouting loudly", "Slow breathing"],
+                "correct": 2
+              },
+              {
+                "id": "Q4_8_1",
+                "question": "Helping a friend adds a:",
+                "options": ["Leaf to your kindness plant", "Stone", "Cloud"],
+                "correct": 0
+              },
+              {
+                "id": "Q5_8_1",
+                "question": "Compassion means:",
+                "options": ["Ignoring someone", "Caring when someone is sad", "Taking their toys"],
+                "correct": 1
+              }
+            ]
+          }
+        ],
+        "assignment": {
+          "id": "ASSIGN008_8_1",
+          "title": "My Kindness Garden",
+          "description": "Make your \"Kindness Garden\" drawing. Write two simple sentences: \"I show kindness by _______.\" \"I feel calm when I _______.\" Upload a photo.",
+          "dueDate": "2024-12-31T23:59:59Z"
+        },
+        "summary": {
+          "title": "Module Summary",
+          "points": [
+            "Today we learned:",
+            "Kindness (Karuṇā) is like planting seeds in our heart",
+            "Helping, sharing, polite words make our garden grow",
+            "Calm breathing makes the mind peaceful",
+            "Patience and compassion make strong friendship",
+            "A kindness garden makes the world more beautiful",
+            "\"Be the sunshine that helps someone's flower bloom.\""
+          ]
+        }
+      }
+    ]
+  }
+}
+
